@@ -1,0 +1,6 @@
+# Scientific environment, independent of npm. Exact Windows resolution: requirements.lock.
+numpy>=2,<3
+pandas>=2,<4
+pyproj>=3.6,<4
+matplotlib>=3.8,<4
+jupyterlab>=4,<5

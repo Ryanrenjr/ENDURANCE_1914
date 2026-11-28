@@ -1,0 +1,15 @@
+node_modules/
+.next/
+out/
+.tools/
+.venv/
+__pycache__/
+*.pyc
+*.tsbuildinfo
+test-results/
+playwright-report/
+.env*
+!.env.example
+research/data/*
+!research/data/README.md
+!research/data/.gitkeep

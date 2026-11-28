@@ -1,0 +1,15 @@
+# 来源登记
+
+本阶段未导入任何历史或科学观测数据。public/data/sources.json 只登记技术与未来研究入口，不能作为已核验航线数据。
+
+| 来源 | 目的 | 状态 |
+|---|---|---|
+| https://openlayers.org/en/latest/apidoc/module-ol_proj_proj4.html | 投影注册接口 | 技术文档已查阅 |
+| https://nextjs.org/docs/app/getting-started/installation | 工程运行环境 | 技术文档已查阅 |
+| https://epsg.io/3031 | EPSG:3031 定义入口 | 定义需与权威 EPSG 数据集复核 |
+| https://www.spri.cam.ac.uk/ | 未来历史档案检索入口 | 未导入，unverified |
+| https://nsidc.org/ | 未来现代海冰数据入口 | 未导入，unverified |
+
+每个数据集必须记录：来源 URL/机构、版本、获取时间、许可、时间覆盖、CRS、处理脚本、局限性和校验和。资料入口不等于具体数据来源。
+
+Observed=历史观测；Reconstructed=科学重建；Interpolated=插值估计；Illustrative=科普示意；Modern Observation=现代观测。现代卫星数据不能冒充 1915 年海冰。
