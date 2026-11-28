@@ -31,3 +31,7 @@ CSS/Tailwind v4 tokens，共享布局和字典；不引入 i18n 服务。字体�
 ## Phase 02
 
 Static bilingual routes have independent root layouts with valid html/body boundaries. ScrollSequence uses gsap.context and matchMedia cleanup. ChapterProgress uses a disconnected-on-unmount IntersectionObserver. Scene navigation never changes ExpeditionStore time. Camera planes provide parallax; adjacent full-screen sections provide transitions. Production tests use port 3100 to preserve the user preview.
+
+## Phase 02.5
+
+章节同步改为 passive scroll + requestAnimationFrame，按视口 45% 阅读线判定场景，并清理监听。VisualAssetFrame 处理响应式本地图像、核验门禁、懒加载、照片详情及 hydration 前失败回退。首页地图 compact 模式隐藏科学控件，Explore 保留投影、网格与时间轴。GeographicCamera 为世界平面/南极/威德尔海使用真实坐标和适当投影，世界尺度不是三维地球。切换投影重载 GeoJSON；极地只加载南纬 60° 以南的完整陆地多边形，避免北极奇点污染渲染。衍生脚本及来源沿用 Natural Earth；尚无历史路线。satellite、historical 素材槽通过统一 manifest 预留，未引入影像服务。

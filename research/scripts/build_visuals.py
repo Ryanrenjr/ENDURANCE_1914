@@ -15,12 +15,14 @@ sky += '<path d="M0 900L460 846 900 895 1400 810 1800 850" stroke="#d2d9d6" fill
 geo = json.loads((ROOT / 'public/data/land-110m.geojson').read_text())
 transform = Transformer.from_crs(4326, 3031, always_xy=True)
 paths = []
+antarctic_features = []
 for feature in geo['features']:
     geom = feature['geometry']
     polygons = geom['coordinates'] if geom['type'] == 'MultiPolygon' else [geom['coordinates']]
     for polygon in polygons:
         if not all(p[1] < -60 for p in polygon[0]):
             continue
+        antarctic_features.append({'type': 'Feature', 'properties': {}, 'geometry': {'type': 'Polygon', 'coordinates': polygon}})
         for ring in polygon:
             points = [transform.transform(*p[:2]) for p in ring]
             paths.append('M' + 'L'.join(f'{500+x/8500:.2f},{500-y/8500:.2f}' for x,y in points) + 'Z')
@@ -30,3 +32,4 @@ for a in range(0,360,15):
     svg += f'<path d="M500 500L{500+480*math.cos(math.radians(a)):.2f} {500+480*math.sin(math.radians(a)):.2f}"/>'
 svg += '</g><path d="' + ''.join(paths) + '" fill="#a5bec9" fill-opacity=".2" stroke="#a5bec9" stroke-width="1.5"/><circle cx="500" cy="500" r="3" fill="#c5a16a"/></svg>'
 (images / 'antarctica-overview.svg').write_text(svg, encoding='utf-8')
+(ROOT / 'public/data/antarctica-110m.geojson').write_text(json.dumps({'type': 'FeatureCollection', 'features': antarctic_features}, separators=(',', ':')), encoding='utf-8')

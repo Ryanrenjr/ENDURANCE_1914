@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "assets": [
+    {"id":"polar-atmosphere","category":"cinematic","src":"/images/cinematic/atmosphere.svg","alt":"Original atmospheric ocean and fog study, not a photograph","author":"ENDURANCE 1914 project","date":"2026-11-28","license":"Project original","authenticity":"Illustrative atmospheric placeholder; not photography","verification":"verified"},
+    {"id":"endurance-photo","category":"historical","alt":"Historical Endurance photograph pending source and rights verification","author":"Unverified","collection":"Collection pending verification","date":"Unverified","license":"Unverified; do not publish photography","authenticity":"Historical photograph slot; no image supplied","verification":"placeholder"},
+    {"id":"satellite","category":"satellite","alt":"Future modern satellite context; never 1915 ice","author":"Unverified","date":"Unverified","license":"Unverified","authenticity":"Modern observation slot; no imagery supplied","verification":"placeholder"},
+    {"id":"natural-earth","category":"geography","src":"/data/land-110m.geojson","alt":"Modern generalized world land geometry","author":"Natural Earth contributors","date":"Dataset date unverified; retrieved 2026-11-28","sourceUrl":"https://www.naturalearthdata.com/about/terms-of-use/","license":"Public domain","authenticity":"Modern generalized geography, not historical sea ice","verification":"verified"}
+  ]
+}

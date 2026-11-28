@@ -5,6 +5,7 @@ test('bilingual navigation, polar map, layers and timeline', async ({ page }) =>
   await page.goto('/zh/');
   await expect(page.locator('html')).toHaveAttribute('lang', 'zh-CN');
   await expect(page.locator('h1')).toContainText('未知边缘');
+  await page.goto('/zh/explore/');
   await expect(page.locator('.polar-map canvas')).toBeVisible();
   await page.locator('#polar-map').scrollIntoViewIfNeeded();
   await page.getByRole('checkbox').uncheck();
@@ -17,6 +18,7 @@ test('bilingual navigation, polar map, layers and timeline', async ({ page }) =>
   await expect(page.locator('output')).toHaveText('75%');
   await expect(page.locator('.timeline')).toContainText('METHODOLOGY');
   await page.screenshot({ path: 'test-results/desktop-map.png', fullPage: true });
+  await page.goto('/zh/');
   await page.getByRole('link', { name: 'English', exact: true }).click();
   await expect(page.locator('html')).toHaveAttribute('lang', 'en');
   await expect(page.locator('h1')).toContainText('At the edge');

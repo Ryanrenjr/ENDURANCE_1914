@@ -17,3 +17,7 @@
 ## Phase 02
 
 Five scenes: Unknown, Edge, Ship, Human Story, Begin. Slow scroll-scrub zoom, parallax, text clipping and archive mask reveal. No wheel interception, sound or blocking loader. Reduced motion removes transforms and clipping. Landscape and ship drawings are explicitly illustrative. Fonts still use system fallback.
+
+## Phase 02.5
+
+首幕移除几何山峰，使用明确标注的空气/海平线占位；真实摄影接口支持独立移动构图。标题对比度、说明字号、英文行高已调整。人物幕改为独立档案色场与 14×2 / 7×4 人形排列。移动导航采用两行结构，章节热区扩大并留出底部安全区。场景边缘暗场衔接，镜头和前景雾层不同速度推进；不劫持滚动。所有说明必须保留真实性标签。视觉真实感仍取决于正式影像，不能以空气纹理替代摄影验收。
