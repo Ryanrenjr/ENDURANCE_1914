@@ -1,9 +1,304 @@
 {
-  "version": 1,
+  "version": 2,
   "assets": [
-    {"id":"polar-atmosphere","category":"cinematic","src":"/images/cinematic/atmosphere.svg","alt":"Original atmospheric ocean and fog study, not a photograph","author":"ENDURANCE 1914 project","date":"2026-11-28","license":"Project original","authenticity":"Illustrative atmospheric placeholder; not photography","verification":"verified"},
-    {"id":"endurance-photo","category":"historical","alt":"Historical Endurance photograph pending source and rights verification","author":"Unverified","collection":"Collection pending verification","date":"Unverified","license":"Unverified; do not publish photography","authenticity":"Historical photograph slot; no image supplied","verification":"placeholder"},
-    {"id":"satellite","category":"satellite","alt":"Future modern satellite context; never 1915 ice","author":"Unverified","date":"Unverified","license":"Unverified","authenticity":"Modern observation slot; no imagery supplied","verification":"placeholder"},
-    {"id":"natural-earth","category":"geography","src":"/data/land-110m.geojson","alt":"Modern generalized world land geometry","author":"Natural Earth contributors","date":"Dataset date unverified; retrieved 2026-11-28","sourceUrl":"https://www.naturalearthdata.com/about/terms-of-use/","license":"Public domain","authenticity":"Modern generalized geography, not historical sea ice","verification":"verified"}
-  ]
+    {
+      "id": "polar-photograph",
+      "category": "cinematic",
+      "src": "/images/cinematic/iceberg-2400.webp",
+      "alt": "A sculpted Antarctic iceberg beneath a cloudy sky; modern photograph",
+      "author": "Matthew Stephenson",
+      "date": "Published 2025-04-24; capture date unverified",
+      "license": "Unsplash License",
+      "authenticity": "Modern photography / not 1915 observation",
+      "verification": "verified",
+      "mobileSrc": "/images/cinematic/iceberg-1000.webp",
+      "srcSet": "/images/cinematic/iceberg-1000.webp 1000w, /images/cinematic/iceberg-1600.webp 1600w, /images/cinematic/iceberg-2400.webp 2400w",
+      "sourceUrl": "https://unsplash.com/photos/a-large-iceberg-floats-on-a-dark-cloudy-day-k7QeY11OHks",
+      "licenseUrl": "https://unsplash.com/license",
+      "width": 5639,
+      "height": 3759,
+      "originalDownloadUrl": "https://images.unsplash.com/photo-1745514522955-de14fad0867d",
+      "originalFile": "research/data/photography-originals/hero-a.jpg",
+      "originalSha256": "fdb723bc0c2658d89afaf3560032aa0bfa79a1c1f4c8370ecadb198b5c41f87c",
+      "originalDimensions": [
+        5639,
+        3759
+      ],
+      "retrievedAt": "2026-11-28",
+      "outputs": [
+        {
+          "file": "public/images/cinematic/iceberg-1000.webp",
+          "dimensions": [
+            1000,
+            667
+          ],
+          "bytes": 41222
+        },
+        {
+          "file": "public/images/cinematic/iceberg-1600.webp",
+          "dimensions": [
+            1600,
+            1067
+          ],
+          "bytes": 95800
+        },
+        {
+          "file": "public/images/cinematic/iceberg-2400.webp",
+          "dimensions": [
+            2400,
+            1600
+          ],
+          "bytes": 233930
+        }
+      ]
+    },
+    {
+      "id": "endurance-photo",
+      "category": "historical",
+      "alt": "Endurance under full sail in the Weddell Sea, 1915; original colour Paget plate",
+      "author": "Frank Hurley",
+      "collection": "Mitchell Library, State Library of New South Wales / ON 26-12 / a090012h",
+      "date": "1915; exact day unverified",
+      "license": "Public domain Australia and USA per Commons; acknowledge Mitchell Library, State Library of NSW",
+      "authenticity": "Historical colour photography / original Paget plate",
+      "verification": "verified",
+      "src": "/images/historical/endurance-1400.webp",
+      "mobileSrc": "/images/historical/endurance-700.webp",
+      "srcSet": "/images/historical/endurance-700.webp 700w, /images/historical/endurance-1400.webp 1400w, /images/historical/endurance-2200.webp 2200w",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Endurance_under_full_sail_Frank_Hurley_State_Library_NSW_a090012h.jpg",
+      "width": 2828,
+      "height": 3912,
+      "originalDownloadUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Endurance_under_full_sail_Frank_Hurley_State_Library_NSW_a090012h.jpg",
+      "originalFile": "research/data/photography-originals/endurance.jpg",
+      "originalSha256": "00e4319fbe7b9f214243ed00a466980a931b9f100621c105cd69799d204c020d",
+      "originalDimensions": [
+        2828,
+        3912
+      ],
+      "retrievedAt": "2026-11-28",
+      "outputs": [
+        {
+          "file": "public/images/historical/endurance-700.webp",
+          "dimensions": [
+            700,
+            968
+          ],
+          "bytes": 56176
+        },
+        {
+          "file": "public/images/historical/endurance-1400.webp",
+          "dimensions": [
+            1400,
+            1937
+          ],
+          "bytes": 585866
+        },
+        {
+          "file": "public/images/historical/endurance-2200.webp",
+          "dimensions": [
+            2200,
+            3043
+          ],
+          "bytes": 1694360
+        }
+      ]
+    },
+    {
+      "id": "satellite",
+      "category": "satellite",
+      "alt": "Weddell Sea multi-channel radar composite; false colour; 1994-10-03; not 1915 sea ice",
+      "author": "NASA/JPL",
+      "date": "Observed 1994-10-03; added to Photojournal 1999-04-15",
+      "license": "NASA media usage guidelines / factual educational use; credit NASA/JPL; no endorsement",
+      "authenticity": "Modern Observation / multi-channel false-colour radar",
+      "verification": "verified",
+      "src": "/images/satellite/weddell-radar-2000.webp",
+      "mobileSrc": "/images/satellite/weddell-radar-1000.webp",
+      "srcSet": "/images/satellite/weddell-radar-1000.webp 1000w, /images/satellite/weddell-radar-2000.webp 2000w, /images/satellite/weddell-radar-3500.webp 3500w",
+      "sourceUrl": "https://science.nasa.gov/photojournal/space-radar-image-of-weddell-sea-ice/",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "width": 3500,
+      "height": 1436,
+      "originalDownloadUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia01/pia01786/PIA01786.jpg?fit=clip&w=3500&h=1436",
+      "originalFile": "research/data/photography-originals/radar.jpg",
+      "originalSha256": "4da4b96d809fb90902262f0f65cf9086c2b83f1b372f303bfb589db0f1e7e65a",
+      "originalDimensions": [
+        3500,
+        1436
+      ],
+      "retrievedAt": "2026-11-28",
+      "outputs": [
+        {
+          "file": "public/images/satellite/weddell-radar-1000.webp",
+          "dimensions": [
+            1000,
+            410
+          ],
+          "bytes": 246528
+        },
+        {
+          "file": "public/images/satellite/weddell-radar-2000.webp",
+          "dimensions": [
+            2000,
+            821
+          ],
+          "bytes": 737808
+        },
+        {
+          "file": "public/images/satellite/weddell-radar-3500.webp",
+          "dimensions": [
+            3500,
+            1436
+          ],
+          "bytes": 1384844
+        }
+      ]
+    },
+    {
+      "id": "natural-earth",
+      "category": "geography",
+      "src": "/data/land-110m.geojson",
+      "alt": "Modern generalized world land geometry",
+      "author": "Natural Earth contributors",
+      "date": "Dataset date unverified; retrieved 2026-11-28",
+      "sourceUrl": "https://www.naturalearthdata.com/about/terms-of-use/",
+      "license": "Public domain",
+      "authenticity": "Modern generalized geography, not historical sea ice",
+      "verification": "verified"
+    },
+    {
+      "id": "elephant-island-party",
+      "category": "historical",
+      "src": "/images/historical/elephant-island-1348.webp",
+      "mobileSrc": "/images/historical/elephant-island-700.webp",
+      "srcSet": "/images/historical/elephant-island-700.webp 700w, /images/historical/elephant-island-1348.webp 1348w",
+      "alt": "Endurance expedition members on Elephant Island, 10 May 1916; not the full 28-person party",
+      "author": "Frank Hurley",
+      "collection": "Source reproduction: James Caird Society via Wikimedia Commons",
+      "date": "1916-05-10 per source record",
+      "license": "Public domain Australia per Commons; first published Australia 1918 per source; pre-1931 publication in USA",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elephant_island_party.jpg",
+      "authenticity": "Historical photograph / original monochrome reproduction",
+      "verification": "verified",
+      "width": 1348,
+      "height": 945,
+      "originalDownloadUrl": "https://upload.wikimedia.org/wikipedia/commons/d/de/Elephant_island_party.jpg",
+      "originalFile": "research/data/photography-originals/crew.jpg",
+      "originalSha256": "9c8689b83b2df809b599177c10cae26846ae8b754c183f33f91cc4c7cffe27ca",
+      "originalDimensions": [
+        1348,
+        945
+      ],
+      "retrievedAt": "2026-11-28",
+      "outputs": [
+        {
+          "file": "public/images/historical/elephant-island-700.webp",
+          "dimensions": [
+            700,
+            491
+          ],
+          "bytes": 66366
+        },
+        {
+          "file": "public/images/historical/elephant-island-1348.webp",
+          "dimensions": [
+            1348,
+            945
+          ],
+          "bytes": 167268
+        }
+      ]
+    },
+    {
+      "id": "hero-alternative-b",
+      "category": "cinematic",
+      "src": "/images/cinematic/alternative-b-1200.webp",
+      "alt": "Modern Antarctic landscape candidate b",
+      "author": "DD Wido",
+      "date": "Published 2025-12-17; capture date unverified",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/snow-covered-mountains-and-icebergs-in-the-ocean-bu183EEgaVY",
+      "licenseUrl": "https://unsplash.com/license",
+      "originalDownloadUrl": "https://images.unsplash.com/photo-1765936153040-880a183bd592",
+      "originalDimensions": [
+        3785,
+        2326
+      ],
+      "originalSha256": "2e3afd5abf3422c7453f6767e1e02e52b41fd3f6b9a20d8785b23007ecebb851",
+      "outputs": [
+        {
+          "file": "public/images/cinematic/alternative-b-1200.webp",
+          "dimensions": [
+            1200,
+            737
+          ],
+          "bytes": 76218
+        }
+      ],
+      "authenticity": "Modern photography / review alternative",
+      "verification": "verified",
+      "reviewOnly": true
+    },
+    {
+      "id": "hero-alternative-c",
+      "category": "cinematic",
+      "src": "/images/cinematic/alternative-c-1200.webp",
+      "alt": "Modern Antarctic landscape candidate c",
+      "author": "Matthew Stephenson",
+      "date": "Published 2025-04-22; capture date unverified",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/a-massive-iceberg-floats-in-the-ocean-IXN9JARdjhY",
+      "licenseUrl": "https://unsplash.com/license",
+      "originalDownloadUrl": "https://images.unsplash.com/photo-1745282278287-dfd16c049198",
+      "originalDimensions": [
+        4594,
+        3063
+      ],
+      "originalSha256": "324e0d526f69a2d1eb35cefef3ec20e6e6a364a5c97a0ef5fdfa44b6e92b09b1",
+      "outputs": [
+        {
+          "file": "public/images/cinematic/alternative-c-1200.webp",
+          "dimensions": [
+            1200,
+            800
+          ],
+          "bytes": 80462
+        }
+      ],
+      "authenticity": "Modern photography / review alternative",
+      "verification": "verified",
+      "reviewOnly": true
+    },
+    {
+      "id": "hero-alternative-d",
+      "category": "cinematic",
+      "src": "/images/cinematic/alternative-d-1200.webp",
+      "alt": "Modern Antarctic landscape candidate d",
+      "author": "Matthew Stephenson",
+      "date": "Published 2025-04-24; capture date unverified",
+      "license": "Unsplash License",
+      "sourceUrl": "https://unsplash.com/photos/iceberg-floats-in-the-cold-dark-ocean-water-fqYZdYo1NgI",
+      "licenseUrl": "https://unsplash.com/license",
+      "originalDownloadUrl": "https://images.unsplash.com/photo-1745512784210-d40da9abe158",
+      "originalDimensions": [
+        6351,
+        4234
+      ],
+      "originalSha256": "59d10ae2ca55de63977e606dadde0cbd5bbefd28aacbe1d904e582d45fa5e170",
+      "outputs": [
+        {
+          "file": "public/images/cinematic/alternative-d-1200.webp",
+          "dimensions": [
+            1200,
+            800
+          ],
+          "bytes": 74682
+        }
+      ],
+      "authenticity": "Modern photography / review alternative",
+      "verification": "verified",
+      "reviewOnly": true
+    }
+  ],
+  "reviewDate": "2026-11-28"
 }

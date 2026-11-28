@@ -9,3 +9,7 @@
 ## Phase 02
 
 Natural Earth geometry is public domain per https://www.naturalearthdata.com/about/terms-of-use/ . Landscape and ship vectors are project-original illustrations. Crew marks are not portraits. No historical photography, documentary footage or AI reconstruction is used.
+
+## Phase 02.6
+
+本阶段已引入真实摄影。旧阶段“未使用照片”的描述仅为当时记录。当前逐图版权、馆藏署名、原件 URL、原始尺寸及地区判断见 PHOTOGRAPHY_SOURCES.md 与 assets-manifest.json；不得将 Unsplash License、NASA 媒体指南和历史公有领域记录混为同一许可。没有使用 AI 修改图像内容，也没有使用来源不明替代图。

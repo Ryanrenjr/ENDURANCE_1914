@@ -1,0 +1,184 @@
+{
+  "hero-a.jpg": {
+    "originalDimensions": [
+      5639,
+      3759
+    ],
+    "originalBytes": 4526962,
+    "sha256": "fdb723bc0c2658d89afaf3560032aa0bfa79a1c1f4c8370ecadb198b5c41f87c",
+    "outputs": [
+      {
+        "file": "public/images/cinematic/iceberg-1000.webp",
+        "dimensions": [
+          1000,
+          667
+        ],
+        "bytes": 41222
+      },
+      {
+        "file": "public/images/cinematic/iceberg-1600.webp",
+        "dimensions": [
+          1600,
+          1067
+        ],
+        "bytes": 95800
+      },
+      {
+        "file": "public/images/cinematic/iceberg-2400.webp",
+        "dimensions": [
+          2400,
+          1600
+        ],
+        "bytes": 233930
+      }
+    ]
+  },
+  "hero-b.jpg": {
+    "originalDimensions": [
+      3785,
+      2326
+    ],
+    "originalBytes": 1144989,
+    "sha256": "2e3afd5abf3422c7453f6767e1e02e52b41fd3f6b9a20d8785b23007ecebb851",
+    "outputs": [
+      {
+        "file": "public/images/cinematic/alternative-b-1200.webp",
+        "dimensions": [
+          1200,
+          737
+        ],
+        "bytes": 76218
+      }
+    ]
+  },
+  "hero-c.jpg": {
+    "originalDimensions": [
+      4594,
+      3063
+    ],
+    "originalBytes": 2563139,
+    "sha256": "324e0d526f69a2d1eb35cefef3ec20e6e6a364a5c97a0ef5fdfa44b6e92b09b1",
+    "outputs": [
+      {
+        "file": "public/images/cinematic/alternative-c-1200.webp",
+        "dimensions": [
+          1200,
+          800
+        ],
+        "bytes": 80462
+      }
+    ]
+  },
+  "hero-d.jpg": {
+    "originalDimensions": [
+      6351,
+      4234
+    ],
+    "originalBytes": 4129567,
+    "sha256": "59d10ae2ca55de63977e606dadde0cbd5bbefd28aacbe1d904e582d45fa5e170",
+    "outputs": [
+      {
+        "file": "public/images/cinematic/alternative-d-1200.webp",
+        "dimensions": [
+          1200,
+          800
+        ],
+        "bytes": 74682
+      }
+    ]
+  },
+  "endurance.jpg": {
+    "originalDimensions": [
+      2828,
+      3912
+    ],
+    "originalBytes": 13636682,
+    "sha256": "00e4319fbe7b9f214243ed00a466980a931b9f100621c105cd69799d204c020d",
+    "outputs": [
+      {
+        "file": "public/images/historical/endurance-700.webp",
+        "dimensions": [
+          700,
+          968
+        ],
+        "bytes": 56176
+      },
+      {
+        "file": "public/images/historical/endurance-1400.webp",
+        "dimensions": [
+          1400,
+          1937
+        ],
+        "bytes": 585866
+      },
+      {
+        "file": "public/images/historical/endurance-2200.webp",
+        "dimensions": [
+          2200,
+          3043
+        ],
+        "bytes": 1694360
+      }
+    ]
+  },
+  "crew.jpg": {
+    "originalDimensions": [
+      1348,
+      945
+    ],
+    "originalBytes": 413855,
+    "sha256": "9c8689b83b2df809b599177c10cae26846ae8b754c183f33f91cc4c7cffe27ca",
+    "outputs": [
+      {
+        "file": "public/images/historical/elephant-island-700.webp",
+        "dimensions": [
+          700,
+          491
+        ],
+        "bytes": 66366
+      },
+      {
+        "file": "public/images/historical/elephant-island-1348.webp",
+        "dimensions": [
+          1348,
+          945
+        ],
+        "bytes": 167268
+      }
+    ]
+  },
+  "radar.jpg": {
+    "originalDimensions": [
+      3500,
+      1436
+    ],
+    "originalBytes": 1376183,
+    "sha256": "4da4b96d809fb90902262f0f65cf9086c2b83f1b372f303bfb589db0f1e7e65a",
+    "outputs": [
+      {
+        "file": "public/images/satellite/weddell-radar-1000.webp",
+        "dimensions": [
+          1000,
+          410
+        ],
+        "bytes": 246528
+      },
+      {
+        "file": "public/images/satellite/weddell-radar-2000.webp",
+        "dimensions": [
+          2000,
+          821
+        ],
+        "bytes": 737808
+      },
+      {
+        "file": "public/images/satellite/weddell-radar-3500.webp",
+        "dimensions": [
+          3500,
+          1436
+        ],
+        "bytes": 1384844
+      }
+    ]
+  }
+}

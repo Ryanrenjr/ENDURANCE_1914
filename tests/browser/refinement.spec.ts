@@ -1,6 +1,6 @@
 import { test, expect } from '@playwright/test';
 test('real geography scales and image failure fallback', async ({ page }) => {
-  await page.route('**/images/cinematic/atmosphere.svg', route => route.abort());
+  await page.route('**/images/cinematic/iceberg-*.webp', route => route.abort());
   await page.goto('/en/');
   await expect(page.locator('.atmospheric-background [data-asset-state]')).toHaveAttribute('data-asset-state', 'placeholder');
   await expect(page.locator('.asset-placeholder').first()).toContainText('PHOTOGRAPHY PENDING');

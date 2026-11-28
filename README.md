@@ -45,3 +45,7 @@ $env:UV_CACHE_DIR = "$PWD\.tools\uv-cache"
 ## Phase 02
 
 Five-scene cinematic homepage. Source registry: public/data/assets.json. Screenshots: docs/screenshots/. Existing polar map and Story/Explore remain available. No historical route or sea ice reconstruction.
+
+## Phase 02.6
+
+Real natural and historical photographs plus dated NASA/JPL radar imagery now replace the main visual placeholders. Current registry: public/data/assets-manifest.json. Copyright/source report: docs/PHOTOGRAPHY_SOURCES.md. Screenshot delivery: docs/screenshots/phase-02-6/. Large downloaded originals remain in ignored research/data/photography-originals/; reproducible WebP conversion is in research/scripts/prepare_photography.py.

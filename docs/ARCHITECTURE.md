@@ -35,3 +35,7 @@ Static bilingual routes have independent root layouts with valid html/body bound
 ## Phase 02.5
 
 章节同步改为 passive scroll + requestAnimationFrame，按视口 45% 阅读线判定场景，并清理监听。VisualAssetFrame 处理响应式本地图像、核验门禁、懒加载、照片详情及 hydration 前失败回退。首页地图 compact 模式隐藏科学控件，Explore 保留投影、网格与时间轴。GeographicCamera 为世界平面/南极/威德尔海使用真实坐标和适当投影，世界尺度不是三维地球。切换投影重载 GeoJSON；极地只加载南纬 60° 以南的完整陆地多边形，避免北极奇点污染渲染。衍生脚本及来源沿用 Natural Earth；尚无历史路线。satellite、historical 素材槽通过统一 manifest 预留，未引入影像服务。
+
+## Phase 02.6
+
+本地 WebP 从下载原件等比例派生，原件不入 Git；manifest 保存来源/许可/尺寸/校验和/派生信息。原始照片方向与颜色保持不变，无 AI 修复。VisualAssetFrame 采用原始比例、srcSet、移动 source 与可访问 details；摄影解码后才拍截图。科学雷达是独立图版，不把未配准图像当作地图底图。图片加载记录是本地验证，不是网络性能承诺。

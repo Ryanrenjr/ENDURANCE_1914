@@ -6,4 +6,6 @@
 
 Phase 02.5: visual refinement, responsive asset contracts, image failure fallback, geographic scale camera, documentary/scientific map separation and updated screenshots. Official photography remains pending; see ASSET_REQUIREMENTS.md.
 
-Stop after Phase 02.5. No deployment.
+Phase 02.6: real natural photography, Frank Hurley historical photographs, dated NASA/JPL radar imagery, local WebP variants, alternatives and provenance report. No invented route or historical sea ice.
+
+Stop after Phase 02.6. No deployment.

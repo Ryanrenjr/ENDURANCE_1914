@@ -12,4 +12,6 @@ export interface VisualAsset {
   license: string;
   authenticity: string;
   verification: 'verified' | 'placeholder' | 'unverified';
+  width?: number;
+  height?: number;
 }
