@@ -1,7 +1,7 @@
-# 路线图
+# Roadmap
 
-- Phase 01：当前基础工程、双语路由、投影与共享时钟、设计 tokens、证据规范、质量检查。
-- Phase 02（待另行授权）：核验历史事件与来源、引入有许可底图、构建首段正式故事。
-- 后续候选：科学数据管线与不确定性表达；D3 图表；视需要评估 Xarray / CesiumJS / Three.js；档案版权清单；性能与无障碍专项审计。
+- Phase 01: foundation complete.
+- Phase 02: cinematic five-scene entrance, scroll camera, provenance registry, responsive and reduced-motion checks complete.
+- Future, requires authorization: historical image rights review, self-hosted fonts, real-device and screen-reader audit, verified route and scientific data.
 
-当前不实施后续阶段，也不部署。
+Stop after Phase 02. No deployment.

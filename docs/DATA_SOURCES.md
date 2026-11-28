@@ -13,3 +13,7 @@
 每个数据集必须记录：来源 URL/机构、版本、获取时间、许可、时间覆盖、CRS、处理脚本、局限性和校验和。资料入口不等于具体数据来源。
 
 Observed=历史观测；Reconstructed=科学重建；Interpolated=插值估计；Illustrative=科普示意；Modern Observation=现代观测。现代卫星数据不能冒充 1915 年海冰。
+
+## Phase 02
+
+Asset registry: public/data/assets.json. Natural Earth public-domain 1:110m land geometry is projected to EPSG:3031 by research/scripts/build_visuals.py; original URL and SHA-256 recorded. Modern generalized cartography, never 1915 ice. Crew count source: https://www.rgs.org/media/y5mnwknn/endurance22-infographic-final.pdf . Historical photo candidate https://commons.wikimedia.org/wiki/File:Endurance_trapped_in_pack_ice.jpg is NOT used; original and jurisdictional rights review pending.

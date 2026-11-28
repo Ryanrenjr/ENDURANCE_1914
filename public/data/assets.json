@@ -1,0 +1,37 @@
+[
+  {
+    "filename": "polar-landscape.svg",
+    "author": "ENDURANCE 1914 project",
+    "source": "research/scripts/build_visuals.py",
+    "originalUrl": null,
+    "date": "2026-11-28",
+    "license": "Project original; no third-party imagery",
+    "category": "Illustrative",
+    "historical": false,
+    "verification": "verified"
+  },
+  {
+    "filename": "antarctica-overview.svg",
+    "author": "Natural Earth contributors; project projection",
+    "source": "Natural Earth 1:110m land",
+    "originalUrl": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_110m_land.geojson",
+    "date": "dataset date unverified; retrieved 2026-11-28",
+    "license": "Public domain",
+    "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/",
+    "category": "Modern generalized cartography",
+    "historical": false,
+    "verification": "verified",
+    "sha256": "9e0729ee253ca7d7a5c4ae9395fb1902264c5377c52e224d13dd85010e2835d9"
+  },
+  {
+    "filename": "inline ship study",
+    "author": "ENDURANCE 1914 project",
+    "source": "cinematic-home.tsx",
+    "originalUrl": null,
+    "date": "2026-11-28",
+    "license": "Project original",
+    "category": "Illustrative placeholder",
+    "historical": false,
+    "verification": "placeholder"
+  }
+]

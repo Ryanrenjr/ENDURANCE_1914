@@ -1,3 +1,5 @@
+import '../globals.css';
+export const metadata = { title: 'ENDURANCE 1914 ? EARTH NOTES', icons: { icon: '/icon.svg' } };
 import { notFound } from 'next/navigation';
 import { isLocale, locales } from '@/lib/i18n';
 export function generateStaticParams() { return locales.map((locale) => ({ locale })); }

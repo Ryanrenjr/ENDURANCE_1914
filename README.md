@@ -41,3 +41,7 @@ $env:UV_CACHE_DIR = "$PWD\.tools\uv-cache"
 ```
 
 本阶段不下载原始科学数据。请先阅读 AGENTS.md 及 docs/。
+
+## Phase 02
+
+Five-scene cinematic homepage. Source registry: public/data/assets.json. Screenshots: docs/screenshots/. Existing polar map and Story/Explore remain available. No historical route or sea ice reconstruction.

@@ -27,3 +27,7 @@ CSS/Tailwind v4 tokens，共享布局和字典；不引入 i18n 服务。字体�
 ## ADR-006 · 工具链兼容性
 
 保留 ESLint 9：当前 Next 配置依赖的 import / jsx-a11y / react 插件声明支持至 9，ESLint 10 会产生 peer dependency 冲突。虽然 9 有维护状态警告，现阶段优先保持兼容；后续随插件升级整体更新，不能通过强制覆盖掩盖冲突。
+
+## Phase 02
+
+Static bilingual routes have independent root layouts with valid html/body boundaries. ScrollSequence uses gsap.context and matchMedia cleanup. ChapterProgress uses a disconnected-on-unmount IntersectionObserver. Scene navigation never changes ExpeditionStore time. Camera planes provide parallax; adjacent full-screen sections provide transitions. Production tests use port 3100 to preserve the user preview.

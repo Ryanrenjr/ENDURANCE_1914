@@ -13,3 +13,7 @@
 画面优先全屏、极大衬线标题、留白、细线分隔和地图。没有仪表盘卡片、霓虹或廉价渐变。首页同心线是抽象构图，不代表地理数据。
 
 移动断点 900px，导航允许横向滚动，地图保留触控；键盘焦点清晰、跳过导航、语义标题、表单标签。GSAP 仅在 no-preference 启用，减少动态时保留时间轴。尚需真实设备、屏幕阅读器及对比度工具复核。
+
+## Phase 02
+
+Five scenes: Unknown, Edge, Ship, Human Story, Begin. Slow scroll-scrub zoom, parallax, text clipping and archive mask reveal. No wheel interception, sound or blocking loader. Reduced motion removes transforms and clipping. Landscape and ship drawings are explicitly illustrative. Fonts still use system fallback.
