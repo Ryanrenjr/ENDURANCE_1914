@@ -1,0 +1,363 @@
+[
+  {
+    "id": "polar-photograph",
+    "category": "cinematic",
+    "src": "/images/cinematic/iceberg-2400.webp",
+    "alt": "A sculpted Antarctic iceberg beneath a cloudy sky; modern photograph",
+    "author": "Matthew Stephenson",
+    "date": "Published 2025-04-24; capture date unverified",
+    "license": "Unsplash License",
+    "authenticity": "Modern photography / not 1915 observation",
+    "verification": "verified",
+    "mobileSrc": "/images/cinematic/iceberg-1000.webp",
+    "srcSet": "/images/cinematic/iceberg-1000.webp 1000w, /images/cinematic/iceberg-1600.webp 1600w, /images/cinematic/iceberg-2400.webp 2400w",
+    "sourceUrl": "https://unsplash.com/photos/a-large-iceberg-floats-on-a-dark-cloudy-day-k7QeY11OHks",
+    "licenseUrl": "https://unsplash.com/license",
+    "width": 5639,
+    "height": 3759,
+    "originalDownloadUrl": "https://images.unsplash.com/photo-1745514522955-de14fad0867d",
+    "originalFile": "research/data/photography-originals/hero-a.jpg",
+    "originalSha256": "fdb723bc0c2658d89afaf3560032aa0bfa79a1c1f4c8370ecadb198b5c41f87c",
+    "originalDimensions": [
+      5639,
+      3759
+    ],
+    "retrievedAt": "2026-11-28",
+    "outputs": [
+      {
+        "file": "public/images/cinematic/iceberg-1000.webp",
+        "dimensions": [
+          1000,
+          667
+        ],
+        "bytes": 41222
+      },
+      {
+        "file": "public/images/cinematic/iceberg-1600.webp",
+        "dimensions": [
+          1600,
+          1067
+        ],
+        "bytes": 95800
+      },
+      {
+        "file": "public/images/cinematic/iceberg-2400.webp",
+        "dimensions": [
+          2400,
+          1600
+        ],
+        "bytes": 233930
+      }
+    ]
+  },
+  {
+    "id": "endurance-photo",
+    "category": "historical",
+    "alt": "Endurance under full sail in the Weddell Sea, 1915; original colour Paget plate",
+    "author": "Frank Hurley",
+    "collection": "Mitchell Library, State Library of New South Wales / ON 26-12 / a090012h",
+    "date": "1915; exact day unverified",
+    "license": "Public domain Australia and USA per Commons; acknowledge Mitchell Library, State Library of NSW",
+    "authenticity": "Historical colour photography / original Paget plate",
+    "verification": "verified",
+    "src": "/images/historical/endurance-1400.webp",
+    "mobileSrc": "/images/historical/endurance-700.webp",
+    "srcSet": "/images/historical/endurance-700.webp 700w, /images/historical/endurance-1400.webp 1400w, /images/historical/endurance-2200.webp 2200w",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Endurance_under_full_sail_Frank_Hurley_State_Library_NSW_a090012h.jpg",
+    "width": 2828,
+    "height": 3912,
+    "originalDownloadUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Endurance_under_full_sail_Frank_Hurley_State_Library_NSW_a090012h.jpg",
+    "originalFile": "research/data/photography-originals/endurance.jpg",
+    "originalSha256": "00e4319fbe7b9f214243ed00a466980a931b9f100621c105cd69799d204c020d",
+    "originalDimensions": [
+      2828,
+      3912
+    ],
+    "retrievedAt": "2026-11-28",
+    "outputs": [
+      {
+        "file": "public/images/historical/endurance-700.webp",
+        "dimensions": [
+          700,
+          968
+        ],
+        "bytes": 56176
+      },
+      {
+        "file": "public/images/historical/endurance-1400.webp",
+        "dimensions": [
+          1400,
+          1937
+        ],
+        "bytes": 585866
+      },
+      {
+        "file": "public/images/historical/endurance-2200.webp",
+        "dimensions": [
+          2200,
+          3043
+        ],
+        "bytes": 1694360
+      }
+    ]
+  },
+  {
+    "id": "elephant-island-party",
+    "category": "historical",
+    "src": "/images/historical/elephant-island-1348.webp",
+    "mobileSrc": "/images/historical/elephant-island-700.webp",
+    "srcSet": "/images/historical/elephant-island-700.webp 700w, /images/historical/elephant-island-1348.webp 1348w",
+    "alt": "Endurance expedition members on Elephant Island, 10 May 1916; not the full 28-person party",
+    "author": "Frank Hurley",
+    "collection": "Source reproduction: James Caird Society via Wikimedia Commons",
+    "date": "1916-05-10 per source record",
+    "license": "Public domain Australia per Commons; first published Australia 1918 per source; pre-1931 publication in USA",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elephant_island_party.jpg",
+    "authenticity": "Historical photograph / original monochrome reproduction",
+    "verification": "verified",
+    "width": 1348,
+    "height": 945,
+    "originalDownloadUrl": "https://upload.wikimedia.org/wikipedia/commons/d/de/Elephant_island_party.jpg",
+    "originalFile": "research/data/photography-originals/crew.jpg",
+    "originalSha256": "9c8689b83b2df809b599177c10cae26846ae8b754c183f33f91cc4c7cffe27ca",
+    "originalDimensions": [
+      1348,
+      945
+    ],
+    "retrievedAt": "2026-11-28",
+    "outputs": [
+      {
+        "file": "public/images/historical/elephant-island-700.webp",
+        "dimensions": [
+          700,
+          491
+        ],
+        "bytes": 66366
+      },
+      {
+        "file": "public/images/historical/elephant-island-1348.webp",
+        "dimensions": [
+          1348,
+          945
+        ],
+        "bytes": 167268
+      }
+    ]
+  },
+  {
+    "id": "winter",
+    "category": "historical",
+    "src": "/images/documentary/winter-2200.webp",
+    "mobileSrc": "/images/documentary/winter-700.webp",
+    "srcSet": "/images/documentary/winter-700.webp 700w, /images/documentary/winter-1400.webp 1400w, /images/documentary/winter-2200.webp 2200w",
+    "alt": "Endurance illuminated at night, 1915. Historical flashlight photograph, not continuous natural lighting.",
+    "author": "Frank Hurley",
+    "date": "1915",
+    "collection": "State Library of New South Wales / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Endurance_night_1915_SLNSW.jpg",
+    "license": "Public domain per Commons (Australian historical photograph and US publication status); acknowledge State Library of NSW",
+    "verification": "verified",
+    "authenticity": "Historical photography; no AI alteration",
+    "width": 2590,
+    "height": 3502,
+    "originalDownloadUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Endurance_night_1915_SLNSW.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "originalSha256": "37ceaa866db8b3b93f59715bc054eb8c6bdfffabc7177ddbd553b6a64b1d69e1",
+    "originalDimensions": [
+      2590,
+      3502
+    ],
+    "processing": "Proportional resize and WebP only; source colours preserved",
+    "retrievedAt": "2026-11-28",
+    "originalFile": "research/data/photography-originals/phase-04/winter.jpg",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Endurance_night_1915_SLNSW.jpg#Licensing",
+    "rightsJurisdictions": [
+      "Australia",
+      "United States"
+    ],
+    "verificationScope": "Source description, author, dimensions and Commons rights tags checked; not a worldwide copyright determination",
+    "outputs": [
+      {
+        "file": "public/images/documentary/winter-1400.webp",
+        "dimensions": [
+          1400,
+          1893
+        ],
+        "bytes": 368028
+      },
+      {
+        "file": "public/images/documentary/winter-2200.webp",
+        "dimensions": [
+          2200,
+          2975
+        ],
+        "bytes": 696520
+      },
+      {
+        "file": "public/images/documentary/winter-700.webp",
+        "dimensions": [
+          700,
+          946
+        ],
+        "bytes": 109460
+      }
+    ]
+  },
+  {
+    "id": "wreck",
+    "category": "historical",
+    "src": "/images/documentary/wreck-2200.webp",
+    "mobileSrc": "/images/documentary/wreck-700.webp",
+    "srcSet": "/images/documentary/wreck-700.webp 700w, /images/documentary/wreck-1400.webp 1400w, /images/documentary/wreck-2200.webp 2200w",
+    "alt": "Dogs and the crushed Endurance near Ocean Camp, November 1915; after abandonment.",
+    "author": "Frank Hurley",
+    "date": "1915-11",
+    "collection": "State Library of New South Wales / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Endurance_Final_Sinking.jpg",
+    "license": "Public domain per Commons (Australian historical photograph and US publication status); acknowledge State Library of NSW",
+    "verification": "verified",
+    "authenticity": "Historical photography; no AI alteration",
+    "width": 2230,
+    "height": 2973,
+    "originalDownloadUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Endurance_Final_Sinking.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "originalSha256": "e2204bf1a56cde04f578a102b71fb30808475c2648dfd592997bf1c6fa96ff1a",
+    "originalDimensions": [
+      2230,
+      2973
+    ],
+    "processing": "Proportional resize and WebP only; source colours preserved",
+    "retrievedAt": "2026-11-28",
+    "originalFile": "research/data/photography-originals/phase-04/wreck.jpg",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Endurance_Final_Sinking.jpg#Licensing",
+    "rightsJurisdictions": [
+      "Australia",
+      "United States"
+    ],
+    "verificationScope": "Source description, author, dimensions and Commons rights tags checked; not a worldwide copyright determination",
+    "outputs": [
+      {
+        "file": "public/images/documentary/wreck-1400.webp",
+        "dimensions": [
+          1400,
+          1866
+        ],
+        "bytes": 181182
+      },
+      {
+        "file": "public/images/documentary/wreck-2200.webp",
+        "dimensions": [
+          2200,
+          2933
+        ],
+        "bytes": 307496
+      },
+      {
+        "file": "public/images/documentary/wreck-700.webp",
+        "dimensions": [
+          700,
+          933
+        ],
+        "bytes": 74194
+      }
+    ]
+  },
+  {
+    "id": "departure",
+    "category": "historical",
+    "src": "/images/documentary/departure-1400.webp",
+    "mobileSrc": "/images/documentary/departure-700.webp",
+    "srcSet": "/images/documentary/departure-700.webp 700w, /images/documentary/departure-1400.webp 1400w",
+    "alt": "Elephant Island party waving goodbye to the James Caird, 24 April 1916.",
+    "author": "Frank Hurley",
+    "date": "1916-04-24 per source record",
+    "collection": "State Library of New South Wales / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elephant_Island_party_waving_goodbye_to_James_Caird_state_library_nsw_a423041h.jpg",
+    "license": "Public domain per Commons (Australian historical photograph and US publication status); acknowledge State Library of NSW",
+    "verification": "verified",
+    "authenticity": "Historical photography; no AI alteration",
+    "width": 1400,
+    "height": 1043,
+    "originalDownloadUrl": "https://upload.wikimedia.org/wikipedia/commons/9/98/Elephant_Island_party_waving_goodbye_to_James_Caird_state_library_nsw_a423041h.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "originalSha256": "6df673c63a5eb12e55dd778ba92e87d78f32cde622ad6801d0f46b4e0bfd4095",
+    "originalDimensions": [
+      1400,
+      1043
+    ],
+    "processing": "Proportional resize and WebP only; source colours preserved",
+    "retrievedAt": "2026-11-28",
+    "originalFile": "research/data/photography-originals/phase-04/departure.jpg",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Elephant_Island_party_waving_goodbye_to_James_Caird_state_library_nsw_a423041h.jpg#Licensing",
+    "rightsJurisdictions": [
+      "Australia",
+      "United States"
+    ],
+    "verificationScope": "Source description, author, dimensions and Commons rights tags checked; not a worldwide copyright determination",
+    "outputs": [
+      {
+        "file": "public/images/documentary/departure-1400.webp",
+        "dimensions": [
+          1400,
+          1043
+        ],
+        "bytes": 136604
+      },
+      {
+        "file": "public/images/documentary/departure-700.webp",
+        "dimensions": [
+          700,
+          522
+        ],
+        "bytes": 53482
+      }
+    ]
+  },
+  {
+    "id": "rescue",
+    "category": "historical",
+    "src": "/images/documentary/rescue-1115.webp",
+    "mobileSrc": "/images/documentary/rescue-700.webp",
+    "srcSet": "/images/documentary/rescue-700.webp 700w, /images/documentary/rescue-1115.webp 1115w",
+    "alt": "Elephant Island party being rescued by Yelcho, 1916.",
+    "author": "Frank Hurley",
+    "date": "1916",
+    "collection": "State Library of New South Wales / Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elephant_Isle_party_being_rescued_by_the_tug_Yelcho.jpg",
+    "license": "Public domain per Commons (Australian historical photograph and US publication status); acknowledge State Library of NSW",
+    "verification": "verified",
+    "authenticity": "Historical photography; no AI alteration",
+    "width": 1115,
+    "height": 724,
+    "originalDownloadUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Elephant_Isle_party_being_rescued_by_the_tug_Yelcho.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "originalSha256": "51036cfd2116b2974b3156aec9ed3a239b29a2033fda3ccab0ffb311ae07bdb0",
+    "originalDimensions": [
+      1115,
+      724
+    ],
+    "processing": "Proportional resize and WebP only; source colours preserved",
+    "retrievedAt": "2026-11-28",
+    "originalFile": "research/data/photography-originals/phase-04/rescue.jpg",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Elephant_Isle_party_being_rescued_by_the_tug_Yelcho.jpg#Licensing",
+    "rightsJurisdictions": [
+      "Australia",
+      "United States"
+    ],
+    "verificationScope": "Source description, author, dimensions and Commons rights tags checked; not a worldwide copyright determination",
+    "outputs": [
+      {
+        "file": "public/images/documentary/rescue-1115.webp",
+        "dimensions": [
+          1115,
+          724
+        ],
+        "bytes": 69074
+      },
+      {
+        "file": "public/images/documentary/rescue-700.webp",
+        "dimensions": [
+          700,
+          455
+        ],
+        "bytes": 38740
+      }
+    ]
+  }
+]

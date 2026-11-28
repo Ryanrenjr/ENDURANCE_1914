@@ -13,3 +13,6 @@ playwright-report/
 research/data/*
 !research/data/README.md
 !research/data/.gitkeep
+# Phase 03B outputs contain licence-unconfirmed derived coordinates/plots.
+research/notebooks/02_data_processing_and_quality.ipynb
+research/notebooks/03_historical_position_verification.ipynb

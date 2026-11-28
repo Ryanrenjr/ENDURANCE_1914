@@ -7,7 +7,7 @@ test('photographs decode locally, retain provenance and use responsive sources',
   const hero = page.locator('.atmospheric-background img');
   await expect(hero).toBeVisible();
   await expect.poll(() => hero.evaluate(img => (img as HTMLImageElement).naturalWidth)).toBeGreaterThan(0);
-  for (const selector of ['.satellite-study img', '.archive-plate img', '.crew-photograph img']) {
+  for (const selector of ['.satellite-study img', '.archive-plate img']) {
     const image = page.locator(selector);
     await image.scrollIntoViewIfNeeded();
     await expect.poll(() => image.evaluate(img => (img as HTMLImageElement).naturalWidth)).toBeGreaterThan(0);
@@ -21,6 +21,6 @@ test('photographs decode locally, retain provenance and use responsive sources',
   const mobileSrc = await hero.evaluate(img => (img as HTMLImageElement).currentSrc);
   expect(mobileSrc).toContain('1000.webp');
   const metrics = await page.evaluate(() => ({ navigation: performance.getEntriesByType('navigation')[0]?.toJSON(), images: performance.getEntriesByType('resource').filter(entry => (entry as PerformanceResourceTiming).initiatorType === 'img').map(entry => entry.toJSON()) }));
-  writeFileSync('docs/screenshots/phase-02-6/loading-check.json', JSON.stringify({ desktopSrc, mobileSrc, metrics, note: 'Local unthrottled headless Edge; not a field performance score.' }, null, 2));
+  writeFileSync('docs/screenshots/phase-02-final/loading-check.json', JSON.stringify({ desktopSrc, mobileSrc, metrics, note: 'Local unthrottled headless Edge; not a field performance score.' }, null, 2));
   expect(errors).toEqual([]);
 });

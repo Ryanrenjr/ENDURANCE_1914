@@ -1,0 +1,356 @@
+[
+  {
+    "id": "into-the-unknown",
+    "number": 1,
+    "title": {
+      "en": "Into the Unknown",
+      "zh": "驶向未知"
+    },
+    "dateLabel": {
+      "en": "5 DEC 1914",
+      "zh": "1914 年 12 月 5 日"
+    },
+    "lead": {
+      "en": "The plan was a crossing. The story became a return.",
+      "zh": "最初的目标是穿越。最后的目标，是回家。"
+    },
+    "paragraphs": {
+      "en": [
+        "In December 1914, Endurance left South Georgia for the Weddell Sea. Ernest Shackleton hoped to land a party on the Antarctic coast and cross the continent. The ship carried twenty-eight men, dogs, equipment and a confidence that the next horizon could be reached.",
+        "This story follows the Endurance party. A separate expedition group worked on the Ross Sea side of Antarctica; their experiences were different. Here, the first threshold is the Southern Ocean. South Georgia falls behind. Ahead lies pack ice: a surface that can open into water, or close around a ship.",
+        "In the next chapter, a map opens onto this wider geography. The islands are modern reference points: a way to understand the scale of the world these men entered, without pretending to show every mile they sailed."
+      ],
+      "zh": [
+        "1914 年 12 月，坚忍号从南乔治亚岛驶向威德尔海。沙克尔顿希望在南极海岸登陆，再穿越整片大陆。船上有 28 名成员、雪橇犬、装备，以及对下一片地平线的期待。",
+        "这里讲述的是坚忍号队伍。另一支队伍在罗斯海一侧工作，他们的经历不能与这 28 人混为一谈。南乔治亚岛渐渐落在身后，南大洋在前方展开；再往南，是会开裂、会合拢，也会困住船舶的海冰。",
+        "下一章，地图将展开这片海域。岛屿标记提供现代地理参照，帮助理解远征的尺度，并不假装记录了船航行的每一英里。"
+      ]
+    },
+    "photoId": "endurance-photo",
+    "eventId": "departure",
+    "locationId": "grytviken",
+    "camera": {
+      "center": [
+        -36,
+        -62
+      ],
+      "zoom": 1.6,
+      "contextOnly": true
+    },
+    "sourceIds": [
+      "south",
+      "sght"
+    ],
+    "futureModules": []
+  },
+  {
+    "id": "trapped",
+    "number": 2,
+    "title": {
+      "en": "Trapped",
+      "zh": "被冰封的世界"
+    },
+    "dateLabel": {
+      "en": "JAN 1915",
+      "zh": "1915 年 1 月"
+    },
+    "lead": {
+      "en": "The ship stopped. The ice did not.",
+      "zh": "船停下了，冰却没有。"
+    },
+    "paragraphs": {
+      "en": [
+        "During January 1915, the pack closed around Endurance. Attempts to find a way through gave way to the recognition that the ship would have to wait. The ice was no longer an obstacle ahead of the bow. It had become the ground beneath their lives.",
+        "Sea ice is frozen seawater, not the Antarctic continent. Wind and ocean motion can carry it across the sea. A ship held in that pack can change position without sailing. That distinction matters: the expedition was moving, while losing the ability to choose its direction.",
+        "Move between the continent and the wider sea using the map. No boundary shown here is a reconstruction of the ice in 1915. The exact course of the drift remains a separate research question."
+      ],
+      "zh": [
+        "1915 年 1 月，浮冰在坚忍号周围合拢。寻找通路的努力，逐渐变成等待。海冰不再只是船首前方的一道障碍，而成了他们生活的地面。",
+        "海冰是冻结的海水，并不是南极大陆。风和海洋运动会带着它漂移。困在冰中的船，即使没有航行，也可能不断改变位置。远征仍在移动，却失去了选择方向的能力。",
+        "在地图上比较大陆与海洋。这里没有展示 1915 年海冰边界的重建，也没有将概略地理轮廓冒充当时的实测冰况。逐日漂移轨迹仍属于独立科研路线。"
+      ]
+    },
+    "photoId": null,
+    "eventId": "beset",
+    "locationId": "weddell-sea",
+    "camera": {
+      "center": [
+        -35,
+        -73
+      ],
+      "zoom": 2.7,
+      "contextOnly": true
+    },
+    "sourceIds": [
+      "south",
+      "sght",
+      "nsidc"
+    ],
+    "futureModules": []
+  },
+  {
+    "id": "the-long-winter",
+    "number": 3,
+    "title": {
+      "en": "The Long Winter",
+      "zh": "漫长的极夜"
+    },
+    "dateLabel": {
+      "en": "WINTER 1915",
+      "zh": "1915 年冬季"
+    },
+    "lead": {
+      "en": "A world reduced to the reach of a lamp.",
+      "zh": "世界缩小到一盏灯能照见的距离。"
+    },
+    "paragraphs": {
+      "en": [
+        "The southern winter changed the expedition’s rhythm. With the ship immobilised, ordinary tasks became a structure for living: tending the dogs, maintaining equipment, preparing food and observing the world outside. The intended march across a continent had become a long season of waiting.",
+        "Frank Hurley photographed Endurance in darkness with artificial light. The illuminated rigging makes the ship seem almost suspended in the night. It is a made photograph of a real situation, not a view of how the scene would have appeared continuously to the eye.",
+        "The darkness was seasonal; the ice was not still. Under the routines of shipboard life, pressure and drift continued. The same frozen surface that offered a place to stand could begin to move against the hull."
+      ],
+      "zh": [
+        "南半球的冬季改变了远征的节奏。船不能自由移动，照料雪橇犬、维护装备、准备食物、观察外界，便成为生活的秩序。穿越大陆的计划，暂时变成漫长的等待。",
+        "弗兰克·赫尔利用人工照明，在黑暗中拍下坚忍号。被照亮的桅杆与索具仿佛悬在夜里。这是真实处境中的摄影创作，并不意味着人眼始终能看见这样的光线。",
+        "黑暗随季节而来，冰却从未静止。船上日常生活继续的同时，漂移与挤压也在继续。让人能够站立的冰面，同样可能向船体合拢。"
+      ]
+    },
+    "photoId": "winter",
+    "eventId": "winter",
+    "locationId": "weddell-sea",
+    "camera": {
+      "center": [
+        -40,
+        -73
+      ],
+      "zoom": 2.8,
+      "contextOnly": true
+    },
+    "sourceIds": [
+      "south",
+      "sght"
+    ],
+    "futureModules": []
+  },
+  {
+    "id": "abandon-ship",
+    "number": 4,
+    "title": {
+      "en": "Abandon Ship",
+      "zh": "弃船"
+    },
+    "dateLabel": {
+      "en": "27 OCT 1915",
+      "zh": "1915 年 10 月 27 日"
+    },
+    "lead": {
+      "en": "Leave the ship. Carry what keeps you alive.",
+      "zh": "离开船，把能让人活下去的东西带走。"
+    },
+    "paragraphs": {
+      "en": [
+        "In late October, pressure in the pack damaged Endurance beyond saving. On 27 October 1915, Shackleton ordered the men onto the ice. Their vessel had been transport, shelter and a connection to the world they had left. Now it could no longer keep them safe.",
+        "The photograph in this chapter shows the damaged ship and dogs in November, after the abandonment. It does not depict the exact moment the order was given. Endurance finally sank on 21 November. A single image and a single date cannot stand in for that whole sequence.",
+        "The expedition’s purpose had changed. Getting across Antarctica was no longer the task. Getting every member of this party home was. Food, boats and the ability to keep working together became more valuable than the plan that had brought them south."
+      ],
+      "zh": [
+        "10 月下旬，浮冰的挤压让坚忍号遭到无法挽回的破坏。1915 年 10 月 27 日，沙克尔顿下令弃船。它曾是交通工具、住所，也是通往熟悉世界的联系，如今已无法保证安全。",
+        "本章照片摄于弃船之后的 11 月，画面中的残船与雪橇犬，并不是下令弃船的那个瞬间。坚忍号最终于 11 月 21 日沉没。不能用一张照片、一个日期，代替整个过程。",
+        "远征的目的已经改变。接下来的任务不再是横穿南极，而是让这支队伍的每个人回家。食物、小艇，以及继续共同生活与行动的能力，比原来的计划更重要。"
+      ]
+    },
+    "photoId": "wreck",
+    "eventId": "abandon",
+    "locationId": "weddell-sea",
+    "camera": {
+      "center": [
+        -48,
+        -69
+      ],
+      "zoom": 3,
+      "contextOnly": true
+    },
+    "sourceIds": [
+      "south",
+      "sght"
+    ],
+    "futureModules": []
+  },
+  {
+    "id": "survival-on-ice",
+    "number": 5,
+    "title": {
+      "en": "Survival on Ice",
+      "zh": "浮冰上的家园"
+    },
+    "dateLabel": {
+      "en": "OCT 1915 — APR 1916",
+      "zh": "1915 年 10 月 — 1916 年 4 月"
+    },
+    "lead": {
+      "en": "A camp with no fixed address.",
+      "zh": "一个没有固定地址的营地。"
+    },
+    "paragraphs": {
+      "en": [
+        "After leaving the ship, the men established camps on the sea ice. Their shelter moved with the floe. Attempts to haul boats and supplies over the broken surface showed how different this was from travelling over stable land. Progress could be painfully small while the ice carried them elsewhere.",
+        "Ocean Camp and later Patience Camp were stages of a changing effort to survive. Hunting supplemented supplies. Clothing, meals and daily work held the group together. They watched for the moment when the boats could offer a better chance than the ice.",
+        "The twenty-eight marks below represent the party as a whole. They are not portraits or individual tracks. Their shared problem was brutally simple: the surface beneath them was temporary, and the open sea would demand an entirely different kind of journey."
+      ],
+      "zh": [
+        "离开船后，队员在海冰上扎营。住所随着浮冰移动。拖着小艇和物资穿过破碎冰面，让他们明白这与在稳定陆地上旅行完全不同：辛苦前进了一小段，冰却可能把整支队伍带往别处。",
+        "Ocean Camp 与后来的 Patience Camp，是这场求生努力中的不同阶段。狩猎补充食物；衣物、饭食和每日工作维系着群体。他们等待一个时机：当乘艇航行的机会，终于胜过继续留在冰上。",
+        "下方 28 个符号代表队伍整体，并非人物肖像，也不是每个人的移动轨迹。他们面对同一个问题：脚下的地面不会长久存在，而开阔海面将要求另一种生存方式。"
+      ]
+    },
+    "photoId": null,
+    "eventId": "camp",
+    "locationId": "weddell-sea",
+    "camera": {
+      "center": [
+        -50,
+        -66
+      ],
+      "zoom": 3,
+      "contextOnly": true
+    },
+    "sourceIds": [
+      "south",
+      "sght"
+    ],
+    "futureModules": []
+  },
+  {
+    "id": "elephant-island",
+    "number": 6,
+    "title": {
+      "en": "Elephant Island",
+      "zh": "孤岛"
+    },
+    "dateLabel": {
+      "en": "15 APR 1916",
+      "zh": "1916 年 4 月 15 日"
+    },
+    "lead": {
+      "en": "Land at last. Rescue still out of reach.",
+      "zh": "终于踏上陆地，救援仍遥不可及。"
+    },
+    "paragraphs": {
+      "en": [
+        "On 9 April 1916, the party took to three small boats. After days exposed to the sea, they reached Elephant Island on 15 April. Rock beneath their feet ended one danger, but it did not put them on a regular shipping route or bring a rescue ship over the horizon.",
+        "The group found shelter on a remote shore. They could not simply wait for someone to discover where they were. Shackleton decided that a small party must try to reach South Georgia, where help could be found. Frank Wild would lead those remaining on the island.",
+        "This photograph records life on Elephant Island in May, after the James Caird had departed. It is not a portrait of all twenty-eight men together. The story now divides into two groups, each living through the same uncertainty from a different shore."
+      ],
+      "zh": [
+        "1916 年 4 月 9 日，队伍乘三艘小艇离开冰面。经历数日海上暴露与艰难航行后，他们于 4 月 15 日到达象岛。脚下的岩石结束了一种危险，却没有带来常规航线上的船舶。",
+        "他们在偏远海岸寻找庇护，但不能指望有人偶然发现自己。沙克尔顿决定带一小队人前往南乔治亚岛求援，由弗兰克·怀尔德带领留守者。",
+        "这张照片记录的是 5 月的象岛生活，彼时 James Caird 已经出发。它并非 28 人的完整合影。故事从此分为两组人：他们站在不同的海岸，面对同样未知的明天。"
+      ]
+    },
+    "photoId": "elephant-island-party",
+    "eventId": "landfall",
+    "locationId": "elephant-island",
+    "camera": {
+      "center": [
+        -55.12,
+        -61.14
+      ],
+      "zoom": 5.2,
+      "contextOnly": true
+    },
+    "sourceIds": [
+      "south",
+      "sght"
+    ],
+    "futureModules": []
+  },
+  {
+    "id": "the-impossible-voyage",
+    "number": 7,
+    "title": {
+      "en": "The Impossible Voyage",
+      "zh": "跨越南大洋"
+    },
+    "dateLabel": {
+      "en": "24 APR — 10 MAY 1916",
+      "zh": "1916 年 4 月 24 日 — 5 月 10 日"
+    },
+    "lead": {
+      "en": "Six men. One small boat. An ocean between.",
+      "zh": "六个人，一艘小艇，中间隔着南大洋。"
+    },
+    "paragraphs": {
+      "en": [
+        "On 24 April, Shackleton and five companions left Elephant Island in the James Caird. Harry McNish had adapted the boat for the crossing. Frank Worsley navigated toward South Georgia, a small target beyond a wide reach of the Southern Ocean. Those left behind could do little but trust the attempt.",
+        "On 10 May they reached South Georgia. Reaching the island was not the same as reaching help. Shackleton, Worsley and Tom Crean then crossed its mountainous interior to Stromness. The effort linked a boat journey, a land crossing and the people still waiting far to the south.",
+        "The moving line on the map is a schematic connection between islands. It is not Worsley’s day-by-day track and does not measure the distance actually sailed. Compare the two shores, then return to the faces watching the boat leave."
+      ],
+      "zh": [
+        "4 月 24 日，沙克尔顿与五名同伴乘 James Caird 离开象岛。木匠哈里·麦克尼什为渡海改装了小艇，弗兰克·沃斯利负责导航。南乔治亚岛是辽阔海面另一端的一个小目标。留守者能做的，是相信这次尝试。",
+        "他们于 5 月 10 日到达南乔治亚岛，但抵达岛屿，并不等于找到救援。随后沙克尔顿、沃斯利与汤姆·克里恩穿越山区，抵达斯特罗姆内斯。一次小艇航行、一次陆路穿越，与遥远南方仍在等待的人们，由此连接起来。",
+        "地图上的动态线只是两座岛屿之间的示意连接，不是沃斯利逐日航迹，也不用于计算实际航程。比较两岸的尺度，再回到那些目送小艇离去的面孔。"
+      ]
+    },
+    "photoId": "departure",
+    "eventId": "caird",
+    "locationId": "south-georgia",
+    "camera": {
+      "center": [
+        -43,
+        -58
+      ],
+      "zoom": 2.8,
+      "contextOnly": true
+    },
+    "sourceIds": [
+      "south",
+      "sght"
+    ],
+    "futureModules": []
+  },
+  {
+    "id": "after-a-century",
+    "number": 8,
+    "title": {
+      "en": "After a Century",
+      "zh": "救援与百年后的重逢"
+    },
+    "dateLabel": {
+      "en": "1916 / 2022",
+      "zh": "1916 年 / 2022 年"
+    },
+    "lead": {
+      "en": "A return for the living. A return to the ship.",
+      "zh": "一次归来，为了活着的人；一次重逢，为了沉没的船。"
+    },
+    "paragraphs": {
+      "en": [
+        "Several rescue attempts were defeated by the ice. On 30 August 1916, the Chilean vessel Yelcho, commanded by Luis Pardo, reached Elephant Island with Shackleton aboard. All twenty-eight members of the Endurance party survived. This outcome belongs to this party; it must not erase the different losses experienced by the Ross Sea group.",
+        "The ship remained below the Weddell Sea. On 5 March 2022, the Endurance22 expedition found the wreck. The official announcement reported a depth of 3,008 metres. The discovery brought the vessel back into view, but the protected wreck was not raised.",
+        "This ending joins two kinds of return: the rescue of people in 1916, and a modern encounter with the place where their ship came to rest. The photograph shows the historical rescue, not the modern wreck. No unlicensed deep-sea images are used here. The voices, objects and uncertain records of the expedition still leave room for careful study."
+      ],
+      "zh": [
+        "几次救援尝试都受到海冰阻挡。1916 年 8 月 30 日，由路易斯·帕尔多指挥的智利船 Yelcho 载着沙克尔顿抵达象岛。坚忍号队伍的 28 人全部生还。这个结局属于这支队伍，不能因此抹去罗斯海一侧另一支队伍遭遇的损失。",
+        "船留在了威德尔海深处。2022 年 3 月 5 日，Endurance22 远征发现沉船，官方公告报告深度为 3,008 米。这让坚忍号重新进入人类视野，但受保护的沉船并未被打捞。",
+        "故事在此连接两种归来：1916 年的人员获救，以及现代远征与沉船的重逢。照片展示的是历史救援，并非现代沉船影像；这里没有使用未经授权的深海画面。远征留下的物件、记录与未解之处，仍值得继续研究。"
+      ]
+    },
+    "photoId": "rescue",
+    "eventId": "rescue",
+    "locationId": "weddell-sea",
+    "camera": {
+      "center": [
+        -45,
+        -68
+      ],
+      "zoom": 2.6,
+      "contextOnly": true
+    },
+    "sourceIds": [
+      "south",
+      "rgs",
+      "endurance22"
+    ],
+    "futureModules": []
+  }
+]

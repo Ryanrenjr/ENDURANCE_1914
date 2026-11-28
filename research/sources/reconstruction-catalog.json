@@ -1,0 +1,1680 @@
+[
+  {
+    "id": 23802657,
+    "version": 1,
+    "title": "Fogt and Connolly (2021) Seasonal Antarctic Pressure Reconstruction merged with NOAA 20CRv3",
+    "doi": "10.6084/m9.figshare.23802657.v1",
+    "source_url": "https://api.figshare.com/v2/articles/23802657",
+    "retrieved_at_utc": "2026-11-28T22:44:16.280356+00:00",
+    "metadata_sha256": "b8b1fe93ba863a6927cca41ad33bb645e75f582ce92c648b9e5dfd27b1107867",
+    "license": {
+      "value": 1,
+      "name": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "evidence": "unclassified; separate reconstruction, observation and code per item before use",
+    "files": [
+      {
+        "name": "merged_20crv3_recon_djf_0513_1degx1deg.nc",
+        "bytes": 28414724,
+        "download_url": "https://ndownloader.figshare.com/files/41749272"
+      },
+      {
+        "name": "merged_20crv3_recon_jja_0513_1degx1deg.nc",
+        "bytes": 28414724,
+        "download_url": "https://ndownloader.figshare.com/files/41749215"
+      },
+      {
+        "name": "merged_20crv3_recon_mam_0513_1degx1deg.nc",
+        "bytes": 28414724,
+        "download_url": "https://ndownloader.figshare.com/files/41749218"
+      },
+      {
+        "name": "merged_20crv3_recon_son_0513_1degx1deg.nc",
+        "bytes": 28414724,
+        "download_url": "https://ndownloader.figshare.com/files/41749221"
+      }
+    ],
+    "data_downloaded": false
+  },
+  {
+    "id": 5716270,
+    "version": 1,
+    "title": "60-90S Monthly Pressure Reconstruction",
+    "doi": "10.6084/m9.figshare.5716270.v1",
+    "source_url": "https://api.figshare.com/v2/articles/5716270",
+    "retrieved_at_utc": "2026-11-28T22:44:16.279610+00:00",
+    "metadata_sha256": "ab2902814732f6f2156c7af2f448d8d41d31940f3cfb12ed31661b09ec19c0cc",
+    "license": {
+      "value": 1,
+      "name": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "evidence": "unclassified; separate reconstruction, observation and code per item before use",
+    "files": [
+      {
+        "name": "final_recon.psfc.anom.nc",
+        "bytes": 28806100,
+        "download_url": "https://ndownloader.figshare.com/files/10036123"
+      },
+      {
+        "name": "wrf_latlon_80km.nc",
+        "bytes": 122912,
+        "download_url": "https://ndownloader.figshare.com/files/10036126"
+      }
+    ],
+    "data_downloaded": false
+  },
+  {
+    "id": 5325541,
+    "version": 3,
+    "title": "Antarctic Seasonal Spatial Pressure Reconstructions, 1905-2013",
+    "doi": "10.6084/m9.figshare.5325541.v3",
+    "source_url": "https://api.figshare.com/v2/articles/5325541",
+    "retrieved_at_utc": "2026-11-28T22:44:16.280115+00:00",
+    "metadata_sha256": "96632ce77fb9d2517ed3284984873483bce808f2357cd97865269bc2aca874a6",
+    "license": {
+      "value": 1,
+      "name": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "evidence": "unclassified; separate reconstruction, observation and code per item before use",
+    "files": [
+      {
+        "name": "orig_spatial_recons.zip",
+        "bytes": 14856027,
+        "download_url": "https://ndownloader.figshare.com/files/9132433"
+      },
+      {
+        "name": "pseudo_spatial_recons.zip",
+        "bytes": 14885860,
+        "download_url": "https://ndownloader.figshare.com/files/9132436"
+      },
+      {
+        "name": "wrf_latlon_80km.nc",
+        "bytes": 122912,
+        "download_url": "https://ndownloader.figshare.com/files/9132502"
+      }
+    ],
+    "data_downloaded": false
+  },
+  {
+    "id": 3412813,
+    "version": 1,
+    "title": "Antarctic Seasonal Pressure Reconstructions 1905-2013",
+    "doi": "10.6084/m9.figshare.3412813.v1",
+    "source_url": "https://api.figshare.com/v2/articles/3412813",
+    "retrieved_at_utc": "2026-11-28T22:44:16.280761+00:00",
+    "metadata_sha256": "ea44cc1912a3960f0f09cd44e8d5c62558299314a81bcd6eb51cda6b192d7dba",
+    "license": {
+      "value": 2,
+      "name": "CC0",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "evidence": "unclassified; separate reconstruction, observation and code per item before use",
+    "files": [
+      {
+        "name": "best_recons_all.xlsx",
+        "bytes": 322213,
+        "download_url": "https://ndownloader.figshare.com/files/5333128"
+      },
+      {
+        "name": "recon_stations.gif",
+        "bytes": 549531,
+        "download_url": "https://ndownloader.figshare.com/files/5333146"
+      },
+      {
+        "name": "amundsen_scott_orig_best.txt",
+        "bytes": 3992,
+        "download_url": "https://ndownloader.figshare.com/files/5333170"
+      },
+      {
+        "name": "amundsen_scott_orig.xlsx",
+        "bytes": 320518,
+        "download_url": "https://ndownloader.figshare.com/files/5333185"
+      },
+      {
+        "name": "amundsen_scott_pseudo_best.txt",
+        "bytes": 3924,
+        "download_url": "https://ndownloader.figshare.com/files/5333179"
+      },
+      {
+        "name": "amundsen_scott_pseudo.xlsx",
+        "bytes": 1823644,
+        "download_url": "https://ndownloader.figshare.com/files/5333188"
+      },
+      {
+        "name": "bellingshausen_orig_best.txt",
+        "bytes": 3766,
+        "download_url": "https://ndownloader.figshare.com/files/5333176"
+      },
+      {
+        "name": "bellingshausen_orig.xlsx",
+        "bytes": 305576,
+        "download_url": "https://ndownloader.figshare.com/files/5333182"
+      },
+      {
+        "name": "bellingshausen_pseudo_best.txt",
+        "bytes": 3923,
+        "download_url": "https://ndownloader.figshare.com/files/5333173"
+      },
+      {
+        "name": "bellingshausen_pseudo.xlsx",
+        "bytes": 97968,
+        "download_url": "https://ndownloader.figshare.com/files/5333191"
+      },
+      {
+        "name": "byrd_orig_best.txt",
+        "bytes": 4005,
+        "download_url": "https://ndownloader.figshare.com/files/5333194"
+      },
+      {
+        "name": "byrd_orig.xlsx",
+        "bytes": 314661,
+        "download_url": "https://ndownloader.figshare.com/files/5333197"
+      },
+      {
+        "name": "byrd_pseudo_best.txt",
+        "bytes": 4002,
+        "download_url": "https://ndownloader.figshare.com/files/5333230"
+      },
+      {
+        "name": "byrd_pseudo.xlsx",
+        "bytes": 83612,
+        "download_url": "https://ndownloader.figshare.com/files/5333200"
+      },
+      {
+        "name": "casey_orig_best.txt",
+        "bytes": 3560,
+        "download_url": "https://ndownloader.figshare.com/files/5333224"
+      },
+      {
+        "name": "casey_orig.xlsx",
+        "bytes": 315620,
+        "download_url": "https://ndownloader.figshare.com/files/5333203"
+      },
+      {
+        "name": "casey_pseudo_best.txt",
+        "bytes": 3915,
+        "download_url": "https://ndownloader.figshare.com/files/5333227"
+      },
+      {
+        "name": "casey_pseudo.xlsx",
+        "bytes": 98109,
+        "download_url": "https://ndownloader.figshare.com/files/5333206"
+      },
+      {
+        "name": "davis_orig_best.txt",
+        "bytes": 3728,
+        "download_url": "https://ndownloader.figshare.com/files/5333209"
+      },
+      {
+        "name": "davis_orig.xlsx",
+        "bytes": 314852,
+        "download_url": "https://ndownloader.figshare.com/files/5333212"
+      },
+      {
+        "name": "davis_pseudo_best.txt",
+        "bytes": 3913,
+        "download_url": "https://ndownloader.figshare.com/files/5333215"
+      },
+      {
+        "name": "davis_pseudo.xlsx",
+        "bytes": 103217,
+        "download_url": "https://ndownloader.figshare.com/files/5333218"
+      },
+      {
+        "name": "dumont_orig_best.txt",
+        "bytes": 3956,
+        "download_url": "https://ndownloader.figshare.com/files/5333221"
+      },
+      {
+        "name": "dumont_orig.xlsx",
+        "bytes": 320791,
+        "download_url": "https://ndownloader.figshare.com/files/5333233"
+      },
+      {
+        "name": "dumont_pseudo_best.txt",
+        "bytes": 3917,
+        "download_url": "https://ndownloader.figshare.com/files/5333236"
+      },
+      {
+        "name": "dumont_pseudo.xlsx",
+        "bytes": 102941,
+        "download_url": "https://ndownloader.figshare.com/files/5333263"
+      },
+      {
+        "name": "esperanza_orig_best.txt",
+        "bytes": 3972,
+        "download_url": "https://ndownloader.figshare.com/files/5333239"
+      },
+      {
+        "name": "esperanza_orig.xlsx",
+        "bytes": 316523,
+        "download_url": "https://ndownloader.figshare.com/files/5333260"
+      },
+      {
+        "name": "esperanza_pseudo_best.txt",
+        "bytes": 3917,
+        "download_url": "https://ndownloader.figshare.com/files/5333242"
+      },
+      {
+        "name": "esperanza_pseudo.xlsx",
+        "bytes": 97829,
+        "download_url": "https://ndownloader.figshare.com/files/5333245"
+      },
+      {
+        "name": "faraday_orig_best.txt",
+        "bytes": 3979,
+        "download_url": "https://ndownloader.figshare.com/files/5333248"
+      },
+      {
+        "name": "faraday_orig.xlsx",
+        "bytes": 309670,
+        "download_url": "https://ndownloader.figshare.com/files/5333251"
+      },
+      {
+        "name": "faraday_pseudo_best.txt",
+        "bytes": 3921,
+        "download_url": "https://ndownloader.figshare.com/files/5333254"
+      },
+      {
+        "name": "faraday_pseudo.xlsx",
+        "bytes": 93318,
+        "download_url": "https://ndownloader.figshare.com/files/5333257"
+      },
+      {
+        "name": "halley_orig_best.txt",
+        "bytes": 3987,
+        "download_url": "https://ndownloader.figshare.com/files/5333266"
+      },
+      {
+        "name": "halley_orig.xlsx",
+        "bytes": 316160,
+        "download_url": "https://ndownloader.figshare.com/files/5333269"
+      },
+      {
+        "name": "halley_pseudo_best.txt",
+        "bytes": 3931,
+        "download_url": "https://ndownloader.figshare.com/files/5333272"
+      },
+      {
+        "name": "halley_pseudo.xlsx",
+        "bytes": 81878,
+        "download_url": "https://ndownloader.figshare.com/files/5333275"
+      },
+      {
+        "name": "marambio_orig_best.txt",
+        "bytes": 3782,
+        "download_url": "https://ndownloader.figshare.com/files/5333311"
+      },
+      {
+        "name": "marambio_orig.xlsx",
+        "bytes": 315649,
+        "download_url": "https://ndownloader.figshare.com/files/5333278"
+      },
+      {
+        "name": "marambio_pseudo_best.txt",
+        "bytes": 3913,
+        "download_url": "https://ndownloader.figshare.com/files/5333281"
+      },
+      {
+        "name": "marambio_pseudo.xlsx",
+        "bytes": 98199,
+        "download_url": "https://ndownloader.figshare.com/files/5333284"
+      },
+      {
+        "name": "marsh_ohiggins_orig_best.txt",
+        "bytes": 4007,
+        "download_url": "https://ndownloader.figshare.com/files/5333287"
+      },
+      {
+        "name": "marsh_ohiggins_orig.xlsx",
+        "bytes": 318333,
+        "download_url": "https://ndownloader.figshare.com/files/5333290"
+      },
+      {
+        "name": "marsh_ohiggins_pseudo_best.txt",
+        "bytes": 3918,
+        "download_url": "https://ndownloader.figshare.com/files/5333296"
+      },
+      {
+        "name": "marsh_ohiggins_pseudo.xlsx",
+        "bytes": 98669,
+        "download_url": "https://ndownloader.figshare.com/files/5333293"
+      },
+      {
+        "name": "mawson_orig_best.txt",
+        "bytes": 3768,
+        "download_url": "https://ndownloader.figshare.com/files/5333299"
+      },
+      {
+        "name": "mawson_orig.xlsx",
+        "bytes": 318952,
+        "download_url": "https://ndownloader.figshare.com/files/5333302"
+      },
+      {
+        "name": "mawson_pseudo_best.txt",
+        "bytes": 3934,
+        "download_url": "https://ndownloader.figshare.com/files/5333305"
+      },
+      {
+        "name": "mawson_pseudo.xlsx",
+        "bytes": 99564,
+        "download_url": "https://ndownloader.figshare.com/files/5333308"
+      },
+      {
+        "name": "mcmurdo_scott_orig_best.txt",
+        "bytes": 3995,
+        "download_url": "https://ndownloader.figshare.com/files/5333335"
+      },
+      {
+        "name": "mcmurdo_scott_orig.xlsx",
+        "bytes": 321493,
+        "download_url": "https://ndownloader.figshare.com/files/5333317"
+      },
+      {
+        "name": "mcmurdo_scott_pseudo_best.txt",
+        "bytes": 3921,
+        "download_url": "https://ndownloader.figshare.com/files/5333332"
+      },
+      {
+        "name": "mcmurdo_scott_pseudo.xlsx",
+        "bytes": 103594,
+        "download_url": "https://ndownloader.figshare.com/files/5333314"
+      },
+      {
+        "name": "mirny_orig_best.txt",
+        "bytes": 3769,
+        "download_url": "https://ndownloader.figshare.com/files/5333329"
+      },
+      {
+        "name": "mirny_orig.xlsx",
+        "bytes": 318111,
+        "download_url": "https://ndownloader.figshare.com/files/5333320"
+      },
+      {
+        "name": "mirny_pseudo_best.txt",
+        "bytes": 3915,
+        "download_url": "https://ndownloader.figshare.com/files/5333323"
+      },
+      {
+        "name": "mirny_pseudo.xlsx",
+        "bytes": 99615,
+        "download_url": "https://ndownloader.figshare.com/files/5333326"
+      },
+      {
+        "name": "novo_orig_best.txt",
+        "bytes": 3777,
+        "download_url": "https://ndownloader.figshare.com/files/5333341"
+      },
+      {
+        "name": "novo_pseudo_best.txt",
+        "bytes": 3922,
+        "download_url": "https://ndownloader.figshare.com/files/5333338"
+      },
+      {
+        "name": "novolazarevskaya_orig.xlsx",
+        "bytes": 314012,
+        "download_url": "https://ndownloader.figshare.com/files/5333344"
+      },
+      {
+        "name": "novolazarevskaya_pseudo.xlsx",
+        "bytes": 86839,
+        "download_url": "https://ndownloader.figshare.com/files/5333347"
+      },
+      {
+        "name": "rothera_orig_best.txt",
+        "bytes": 4007,
+        "download_url": "https://ndownloader.figshare.com/files/5333350"
+      },
+      {
+        "name": "rothera_orig.xlsx",
+        "bytes": 304351,
+        "download_url": "https://ndownloader.figshare.com/files/5333353"
+      },
+      {
+        "name": "rothera_pseudo_best.txt",
+        "bytes": 3921,
+        "download_url": "https://ndownloader.figshare.com/files/5333356"
+      },
+      {
+        "name": "rothera_pseudo.xlsx",
+        "bytes": 91042,
+        "download_url": "https://ndownloader.figshare.com/files/5333359"
+      },
+      {
+        "name": "syowa_orig_best.txt",
+        "bytes": 3758,
+        "download_url": "https://ndownloader.figshare.com/files/5333362"
+      },
+      {
+        "name": "syowa_orig.xlsx",
+        "bytes": 316698,
+        "download_url": "https://ndownloader.figshare.com/files/5333365"
+      },
+      {
+        "name": "syowa_pseudo_best.txt",
+        "bytes": 3912,
+        "download_url": "https://ndownloader.figshare.com/files/5333368"
+      },
+      {
+        "name": "syowa_pseudo.xlsx",
+        "bytes": 99449,
+        "download_url": "https://ndownloader.figshare.com/files/5333371"
+      },
+      {
+        "name": "vostok_orig_best.txt",
+        "bytes": 3977,
+        "download_url": "https://ndownloader.figshare.com/files/5333374"
+      },
+      {
+        "name": "vostok_orig.xlsx",
+        "bytes": 322634,
+        "download_url": "https://ndownloader.figshare.com/files/5333377"
+      },
+      {
+        "name": "vostok_pseudo_best.txt",
+        "bytes": 3930,
+        "download_url": "https://ndownloader.figshare.com/files/5333383"
+      },
+      {
+        "name": "vostok_pseudo.xlsx",
+        "bytes": 97311,
+        "download_url": "https://ndownloader.figshare.com/files/5333380"
+      }
+    ],
+    "data_downloaded": false
+  },
+  {
+    "id": 23737656,
+    "version": 1,
+    "title": "September - October Ensemble Mean and Standard Deviation Antarctic Sea Ice Concentration Reconstruction, 1905-2020",
+    "doi": "10.6084/m9.figshare.23737656.v1",
+    "source_url": "https://api.figshare.com/v2/articles/23737656",
+    "retrieved_at_utc": "2026-11-28T22:44:16.280039+00:00",
+    "metadata_sha256": "1d12050bcf738c7756a37993af7a5d84c6d599d8bed4981e305036758e66d823",
+    "license": {
+      "value": 1,
+      "name": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "evidence": "unclassified; separate reconstruction, observation and code per item before use",
+    "files": [
+      {
+        "name": "conc_recon_ens_SON.nc",
+        "bytes": 98201580,
+        "download_url": "https://ndownloader.figshare.com/files/41676624"
+      }
+    ],
+    "data_downloaded": false
+  },
+  {
+    "id": 23737653,
+    "version": 1,
+    "title": "March - May Ensemble Mean and Standard Deviation Antarctic Sea Ice Concentration Reconstruction, 1905-2020",
+    "doi": "10.6084/m9.figshare.23737653.v1",
+    "source_url": "https://api.figshare.com/v2/articles/23737653",
+    "retrieved_at_utc": "2026-11-28T22:44:16.280501+00:00",
+    "metadata_sha256": "f0cbcbb2b60479103681eef00f11af322af822a728c51ed39591c73f44778096",
+    "license": {
+      "value": 1,
+      "name": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "evidence": "unclassified; separate reconstruction, observation and code per item before use",
+    "files": [
+      {
+        "name": "conc_recon_ens_MAM.nc",
+        "bytes": 98201580,
+        "download_url": "https://ndownloader.figshare.com/files/41674977"
+      }
+    ],
+    "data_downloaded": false
+  },
+  {
+    "id": 23737644,
+    "version": 1,
+    "title": "December - February Ensemble Mean and Standard Deviation Antarctic Sea Ice Concentration Reconstruction, 1905-2020",
+    "doi": "10.6084/m9.figshare.23737644.v1",
+    "source_url": "https://api.figshare.com/v2/articles/23737644",
+    "retrieved_at_utc": "2026-11-28T22:44:16.280290+00:00",
+    "metadata_sha256": "801155a012d2e2cd72a55ad408ea73b3147bf87e41bdf51fbfeba0b1ef193342",
+    "license": {
+      "value": 1,
+      "name": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "evidence": "unclassified; separate reconstruction, observation and code per item before use",
+    "files": [
+      {
+        "name": "conc_recon_ens_DJF.nc",
+        "bytes": 98201580,
+        "download_url": "https://ndownloader.figshare.com/files/41674974"
+      }
+    ],
+    "data_downloaded": false
+  },
+  {
+    "id": 23737662,
+    "version": 1,
+    "title": "June - August Ensemble Mean and Standard Deviation Antarctic Sea Ice Concentration Reconstruction, 1905- 2020",
+    "doi": "10.6084/m9.figshare.23737662.v1",
+    "source_url": "https://api.figshare.com/v2/articles/23737662",
+    "retrieved_at_utc": "2026-11-28T22:44:16.280568+00:00",
+    "metadata_sha256": "0e9043c277538facb5362671228ba916a61272d147594f02990822b7e81341b4",
+    "license": {
+      "value": 1,
+      "name": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "evidence": "unclassified; separate reconstruction, observation and code per item before use",
+    "files": [
+      {
+        "name": "conc_recon_ens_JJA.nc",
+        "bytes": 98201580,
+        "download_url": "https://ndownloader.figshare.com/files/41674845"
+      }
+    ],
+    "data_downloaded": false
+  },
+  {
+    "id": 23737641,
+    "version": 1,
+    "title": "Seasonal Sea Ice Concentration Best Fit, 1905-2020",
+    "doi": "10.6084/m9.figshare.23737641.v1",
+    "source_url": "https://api.figshare.com/v2/articles/23737641",
+    "retrieved_at_utc": "2026-11-28T22:44:16.280849+00:00",
+    "metadata_sha256": "3de28b949dae9e1a3fb7080c6e4ee65336c7f46151914a32166218833f4e594f",
+    "license": {
+      "value": 1,
+      "name": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "evidence": "unclassified; separate reconstruction, observation and code per item before use",
+    "files": [
+      {
+        "name": "bf_recon_ens_seas.nc",
+        "bytes": 842456,
+        "download_url": "https://ndownloader.figshare.com/files/41674830"
+      }
+    ],
+    "data_downloaded": false
+  },
+  {
+    "id": 17029631,
+    "version": 3,
+    "title": "Best Fit, Ensemble Mean Seasonal Antarctic Sea Ice Extent Reconstructions",
+    "doi": "10.6084/m9.figshare.17029631.v3",
+    "source_url": "https://api.figshare.com/v2/articles/17029631",
+    "retrieved_at_utc": "2026-11-28T22:44:16.281504+00:00",
+    "metadata_sha256": "5a1d65f0b95ba4c60fa2b9f80a775aac76487c1419bffee7a35bb27ea319fc0e",
+    "license": {
+      "value": 1,
+      "name": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "evidence": "unclassified; separate reconstruction, observation and code per item before use",
+    "files": [
+      {
+        "name": "Amundsen_Bellingshausen_best_fit_recons_DJF.nc",
+        "bytes": 3420,
+        "download_url": "https://ndownloader.figshare.com/files/39018608"
+      },
+      {
+        "name": "Amundsen_Bellingshausen_best_fit_recons_JJA.nc",
+        "bytes": 3420,
+        "download_url": "https://ndownloader.figshare.com/files/39018611"
+      },
+      {
+        "name": "Amundsen_Bellingshausen_best_fit_recons_MAM.nc",
+        "bytes": 3420,
+        "download_url": "https://ndownloader.figshare.com/files/39018614"
+      },
+      {
+        "name": "Amundsen_Bellingshausen_best_fit_recons_SON.nc",
+        "bytes": 3420,
+        "download_url": "https://ndownloader.figshare.com/files/39018617"
+      },
+      {
+        "name": "East_Antarctica_best_fit_recons_DJF.nc",
+        "bytes": 3420,
+        "download_url": "https://ndownloader.figshare.com/files/39018626"
+      },
+      {
+        "name": "East_Antarctica_best_fit_recons_JJA.nc",
+        "bytes": 3420,
+        "download_url": "https://ndownloader.figshare.com/files/39018629"
+      },
+      {
+        "name": "East_Antarctica_best_fit_recons_MAM.nc",
+        "bytes": 3420,
+        "download_url": "https://ndownloader.figshare.com/files/39018632"
+      },
+      {
+        "name": "East_Antarctica_best_fit_recons_SON.nc",
+        "bytes": 3420,
+        "download_url": "https://ndownloader.figshare.com/files/39018635"
+      },
+      {
+        "name": "King_Hakon_best_fit_recons_DJF.nc",
+        "bytes": 3420,
+        "download_url": "https://ndownloader.figshare.com/files/39018638"
+      },
+      {
+        "name": "King_Hakon_best_fit_recons_JJA.nc",
+        "bytes": 3420,
+        "download_url": "https://ndownloader.figshare.com/files/39018641"
+      },
+      {
+        "name": "King_Hakon_best_fit_recons_MAM.nc",
+        "bytes": 3420,
+        "download_url": "https://ndownloader.figshare.com/files/39018644"
+      },
+      {
+        "name": "King_Hakon_best_fit_recons_SON.nc",
+        "bytes": 3420,
+        "download_url": "https://ndownloader.figshare.com/files/39018647"
+      },
+      {
+        "name": "Ross_Amundsen_best_fit_recons_DJF.nc",
+        "bytes": 3420,
+        "download_url": "https://ndownloader.figshare.com/files/39018650"
+      },
+      {
+        "name": "Ross_Amundsen_best_fit_recons_JJA.nc",
+        "bytes": 3420,
+        "download_url": "https://ndownloader.figshare.com/files/39018653"
+      },
+      {
+        "name": "Ross_Amundsen_best_fit_recons_MAM.nc",
+        "bytes": 3420,
+        "download_url": "https://ndownloader.figshare.com/files/39018656"
+      },
+      {
+        "name": "Ross_Amundsen_best_fit_recons_SON.nc",
+        "bytes": 3420,
+        "download_url": "https://ndownloader.figshare.com/files/39018659"
+      },
+      {
+        "name": "Total_best_fit_recons_DJF.nc",
+        "bytes": 3420,
+        "download_url": "https://ndownloader.figshare.com/files/39018662"
+      },
+      {
+        "name": "Total_best_fit_recons_JJA.nc",
+        "bytes": 3420,
+        "download_url": "https://ndownloader.figshare.com/files/39018665"
+      },
+      {
+        "name": "Total_best_fit_recons_MAM.nc",
+        "bytes": 3420,
+        "download_url": "https://ndownloader.figshare.com/files/39018668"
+      },
+      {
+        "name": "Total_best_fit_recons_SON.nc",
+        "bytes": 3420,
+        "download_url": "https://ndownloader.figshare.com/files/39018671"
+      },
+      {
+        "name": "Weddell_best_fit_recons_DJF.nc",
+        "bytes": 3420,
+        "download_url": "https://ndownloader.figshare.com/files/39018674"
+      },
+      {
+        "name": "Weddell_best_fit_recons_JJA.nc",
+        "bytes": 3420,
+        "download_url": "https://ndownloader.figshare.com/files/39018677"
+      },
+      {
+        "name": "Weddell_best_fit_recons_MAM.nc",
+        "bytes": 3420,
+        "download_url": "https://ndownloader.figshare.com/files/39018680"
+      },
+      {
+        "name": "Weddell_best_fit_recons_SON.nc",
+        "bytes": 3420,
+        "download_url": "https://ndownloader.figshare.com/files/39018683"
+      },
+      {
+        "name": "Amundsen_Bellingshausen_best_fit_recons_DJF.txt",
+        "bytes": 5927,
+        "download_url": "https://ndownloader.figshare.com/files/39018764"
+      },
+      {
+        "name": "Amundsen_Bellingshausen_best_fit_recons_JJA.txt",
+        "bytes": 5927,
+        "download_url": "https://ndownloader.figshare.com/files/39018767"
+      },
+      {
+        "name": "Amundsen_Bellingshausen_best_fit_recons_MAM.txt",
+        "bytes": 5927,
+        "download_url": "https://ndownloader.figshare.com/files/39018770"
+      },
+      {
+        "name": "Amundsen_Bellingshausen_best_fit_recons_SON.txt",
+        "bytes": 5927,
+        "download_url": "https://ndownloader.figshare.com/files/39018773"
+      },
+      {
+        "name": "East_Antarctica_best_fit_recons_DJF.txt",
+        "bytes": 5927,
+        "download_url": "https://ndownloader.figshare.com/files/39018776"
+      },
+      {
+        "name": "East_Antarctica_best_fit_recons_JJA.txt",
+        "bytes": 5927,
+        "download_url": "https://ndownloader.figshare.com/files/39018779"
+      },
+      {
+        "name": "East_Antarctica_best_fit_recons_MAM.txt",
+        "bytes": 5927,
+        "download_url": "https://ndownloader.figshare.com/files/39018782"
+      },
+      {
+        "name": "East_Antarctica_best_fit_recons_SON.txt",
+        "bytes": 5927,
+        "download_url": "https://ndownloader.figshare.com/files/39018785"
+      },
+      {
+        "name": "King_Hakon_best_fit_recons_DJF.txt",
+        "bytes": 5927,
+        "download_url": "https://ndownloader.figshare.com/files/39018788"
+      },
+      {
+        "name": "King_Hakon_best_fit_recons_JJA.txt",
+        "bytes": 5927,
+        "download_url": "https://ndownloader.figshare.com/files/39018791"
+      },
+      {
+        "name": "King_Hakon_best_fit_recons_MAM.txt",
+        "bytes": 5927,
+        "download_url": "https://ndownloader.figshare.com/files/39018794"
+      },
+      {
+        "name": "King_Hakon_best_fit_recons_SON.txt",
+        "bytes": 5927,
+        "download_url": "https://ndownloader.figshare.com/files/39018797"
+      },
+      {
+        "name": "Ross_Amundsen_best_fit_recons_DJF.txt",
+        "bytes": 5927,
+        "download_url": "https://ndownloader.figshare.com/files/39018800"
+      },
+      {
+        "name": "Ross_Amundsen_best_fit_recons_JJA.txt",
+        "bytes": 5927,
+        "download_url": "https://ndownloader.figshare.com/files/39018803"
+      },
+      {
+        "name": "Ross_Amundsen_best_fit_recons_MAM.txt",
+        "bytes": 5927,
+        "download_url": "https://ndownloader.figshare.com/files/39018806"
+      },
+      {
+        "name": "Ross_Amundsen_best_fit_recons_SON.txt",
+        "bytes": 5927,
+        "download_url": "https://ndownloader.figshare.com/files/39018809"
+      },
+      {
+        "name": "Total_best_fit_recons_DJF.txt",
+        "bytes": 5927,
+        "download_url": "https://ndownloader.figshare.com/files/39018812"
+      },
+      {
+        "name": "Total_best_fit_recons_JJA.txt",
+        "bytes": 5927,
+        "download_url": "https://ndownloader.figshare.com/files/39018815"
+      },
+      {
+        "name": "Total_best_fit_recons_MAM.txt",
+        "bytes": 5927,
+        "download_url": "https://ndownloader.figshare.com/files/39018818"
+      },
+      {
+        "name": "Total_best_fit_recons_SON.txt",
+        "bytes": 5927,
+        "download_url": "https://ndownloader.figshare.com/files/39018821"
+      },
+      {
+        "name": "Weddell_best_fit_recons_DJF.txt",
+        "bytes": 5927,
+        "download_url": "https://ndownloader.figshare.com/files/39018827"
+      },
+      {
+        "name": "Weddell_best_fit_recons_JJA.txt",
+        "bytes": 5927,
+        "download_url": "https://ndownloader.figshare.com/files/39018824"
+      },
+      {
+        "name": "Weddell_best_fit_recons_MAM.txt",
+        "bytes": 5927,
+        "download_url": "https://ndownloader.figshare.com/files/39018830"
+      },
+      {
+        "name": "Weddell_best_fit_recons_SON.txt",
+        "bytes": 5927,
+        "download_url": "https://ndownloader.figshare.com/files/39018833"
+      }
+    ],
+    "data_downloaded": false
+  },
+  {
+    "id": 17035709,
+    "version": 2,
+    "title": "Total Reconstruction Ensembles",
+    "doi": "10.6084/m9.figshare.17035709.v2",
+    "source_url": "https://api.figshare.com/v2/articles/17035709",
+    "retrieved_at_utc": "2026-11-28T22:44:16.281268+00:00",
+    "metadata_sha256": "c099a1c05b6db7f6d4210a8baddab306ef57ab93017d795b5c51ce937a2b6e71",
+    "license": {
+      "value": 1,
+      "name": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "evidence": "unclassified; separate reconstruction, observation and code per item before use",
+    "files": [
+      {
+        "name": "total_sea_ice_ensembles_DJF_updated_helena.nc",
+        "bytes": 109933936,
+        "download_url": "https://ndownloader.figshare.com/files/31521680"
+      },
+      {
+        "name": "total_sea_ice_ensembles_MAM_updated_helena.nc",
+        "bytes": 339656372,
+        "download_url": "https://ndownloader.figshare.com/files/31521686"
+      },
+      {
+        "name": "total_sea_ice_ensembles_JJA_updated_helena.nc",
+        "bytes": 542506292,
+        "download_url": "https://ndownloader.figshare.com/files/31521689"
+      },
+      {
+        "name": "total_sea_ice_ensembles_SON_updated_helena.nc",
+        "bytes": 157529492,
+        "download_url": "https://ndownloader.figshare.com/files/31521692"
+      },
+      {
+        "name": "DJF_summed_total_recon_ensemble_data.txt",
+        "bytes": 5165,
+        "download_url": "https://ndownloader.figshare.com/files/39018575"
+      },
+      {
+        "name": "JJA_summed_total_recon_ensemble_data.txt",
+        "bytes": 5165,
+        "download_url": "https://ndownloader.figshare.com/files/39018578"
+      },
+      {
+        "name": "MAM_summed_total_recon_ensemble_data.txt",
+        "bytes": 5165,
+        "download_url": "https://ndownloader.figshare.com/files/39018581"
+      },
+      {
+        "name": "SON_summed_total_recon_ensemble_data.txt",
+        "bytes": 5165,
+        "download_url": "https://ndownloader.figshare.com/files/39018584"
+      }
+    ],
+    "data_downloaded": false
+  },
+  {
+    "id": 17029445,
+    "version": 3,
+    "title": "Seasonal Reconstructions (Excel)",
+    "doi": "10.6084/m9.figshare.17029445.v3",
+    "source_url": "https://api.figshare.com/v2/articles/17029445",
+    "retrieved_at_utc": "2026-11-28T22:44:16.281850+00:00",
+    "metadata_sha256": "163583d9e558d605d247d85749a165138e772539450819ec73f73515b506f6dd",
+    "license": {
+      "value": 1,
+      "name": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "evidence": "unclassified; separate reconstruction, observation and code per item before use",
+    "files": [
+      {
+        "name": "Amundsen_Bellingshausen.xlsx",
+        "bytes": 140552,
+        "download_url": "https://ndownloader.figshare.com/files/35076616"
+      },
+      {
+        "name": "East_Antarctica.xlsx",
+        "bytes": 108031,
+        "download_url": "https://ndownloader.figshare.com/files/35076619"
+      },
+      {
+        "name": "King_Hakon.xlsx",
+        "bytes": 153219,
+        "download_url": "https://ndownloader.figshare.com/files/35076622"
+      },
+      {
+        "name": "Ross_Amundsen.xlsx",
+        "bytes": 165262,
+        "download_url": "https://ndownloader.figshare.com/files/35076631"
+      },
+      {
+        "name": "Total.xlsx",
+        "bytes": 136622,
+        "download_url": "https://ndownloader.figshare.com/files/35076625"
+      },
+      {
+        "name": "Weddell.xlsx",
+        "bytes": 146721,
+        "download_url": "https://ndownloader.figshare.com/files/35076628"
+      }
+    ],
+    "data_downloaded": false
+  },
+  {
+    "id": 17029679,
+    "version": 1,
+    "title": "Sea Ice Observations",
+    "doi": "10.6084/m9.figshare.17029679.v1",
+    "source_url": "https://api.figshare.com/v2/articles/17029679",
+    "retrieved_at_utc": "2026-11-28T22:44:16.281148+00:00",
+    "metadata_sha256": "9489aa2f8cdadc2dd71d8b8ca8399ca2e90515fcab93d25fb319282365983c22",
+    "license": {
+      "value": 1,
+      "name": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "evidence": "unclassified; separate reconstruction, observation and code per item before use",
+    "files": [
+      {
+        "name": "Amundsen_Bellingshausen_observations_DJF.nc",
+        "bytes": 1112,
+        "download_url": "https://ndownloader.figshare.com/files/31496498"
+      },
+      {
+        "name": "Amundsen_Bellingshausen_observations_DJF.txt",
+        "bytes": 1666,
+        "download_url": "https://ndownloader.figshare.com/files/31496501"
+      },
+      {
+        "name": "Amundsen_Bellingshausen_observations_JJA.nc",
+        "bytes": 1112,
+        "download_url": "https://ndownloader.figshare.com/files/31496504"
+      },
+      {
+        "name": "Amundsen_Bellingshausen_observations_JJA.txt",
+        "bytes": 1666,
+        "download_url": "https://ndownloader.figshare.com/files/31496507"
+      },
+      {
+        "name": "Amundsen_Bellingshausen_observations_MAM.nc",
+        "bytes": 1112,
+        "download_url": "https://ndownloader.figshare.com/files/31496510"
+      },
+      {
+        "name": "Amundsen_Bellingshausen_observations_MAM.txt",
+        "bytes": 1666,
+        "download_url": "https://ndownloader.figshare.com/files/31496513"
+      },
+      {
+        "name": "Amundsen_Bellingshausen_observations_SON.nc",
+        "bytes": 1112,
+        "download_url": "https://ndownloader.figshare.com/files/31496516"
+      },
+      {
+        "name": "Amundsen_Bellingshausen_observations_SON.txt",
+        "bytes": 1666,
+        "download_url": "https://ndownloader.figshare.com/files/31496519"
+      },
+      {
+        "name": "East_Antarctica_observations_DJF.nc",
+        "bytes": 1112,
+        "download_url": "https://ndownloader.figshare.com/files/31496522"
+      },
+      {
+        "name": "East_Antarctica_observations_DJF.txt",
+        "bytes": 1666,
+        "download_url": "https://ndownloader.figshare.com/files/31496525"
+      },
+      {
+        "name": "East_Antarctica_observations_JJA.nc",
+        "bytes": 1112,
+        "download_url": "https://ndownloader.figshare.com/files/31496528"
+      },
+      {
+        "name": "East_Antarctica_observations_JJA.txt",
+        "bytes": 1666,
+        "download_url": "https://ndownloader.figshare.com/files/31496531"
+      },
+      {
+        "name": "East_Antarctica_observations_MAM.nc",
+        "bytes": 1112,
+        "download_url": "https://ndownloader.figshare.com/files/31496534"
+      },
+      {
+        "name": "East_Antarctica_observations_MAM.txt",
+        "bytes": 1666,
+        "download_url": "https://ndownloader.figshare.com/files/31496537"
+      },
+      {
+        "name": "East_Antarctica_observations_SON.nc",
+        "bytes": 1112,
+        "download_url": "https://ndownloader.figshare.com/files/31496540"
+      },
+      {
+        "name": "East_Antarctica_observations_SON.txt",
+        "bytes": 1666,
+        "download_url": "https://ndownloader.figshare.com/files/31496543"
+      },
+      {
+        "name": "King_Hakon_observations_DJF.nc",
+        "bytes": 1112,
+        "download_url": "https://ndownloader.figshare.com/files/31496546"
+      },
+      {
+        "name": "King_Hakon_observations_DJF.txt",
+        "bytes": 1666,
+        "download_url": "https://ndownloader.figshare.com/files/31496549"
+      },
+      {
+        "name": "King_Hakon_observations_JJA.nc",
+        "bytes": 1112,
+        "download_url": "https://ndownloader.figshare.com/files/31496552"
+      },
+      {
+        "name": "King_Hakon_observations_JJA.txt",
+        "bytes": 1666,
+        "download_url": "https://ndownloader.figshare.com/files/31496555"
+      },
+      {
+        "name": "King_Hakon_observations_MAM.nc",
+        "bytes": 1112,
+        "download_url": "https://ndownloader.figshare.com/files/31496558"
+      },
+      {
+        "name": "King_Hakon_observations_MAM.txt",
+        "bytes": 1666,
+        "download_url": "https://ndownloader.figshare.com/files/31496561"
+      },
+      {
+        "name": "King_Hakon_observations_SON.nc",
+        "bytes": 1112,
+        "download_url": "https://ndownloader.figshare.com/files/31496564"
+      },
+      {
+        "name": "King_Hakon_observations_SON.txt",
+        "bytes": 1666,
+        "download_url": "https://ndownloader.figshare.com/files/31496567"
+      },
+      {
+        "name": "Ross_Amundsen_observations_DJF.nc",
+        "bytes": 1112,
+        "download_url": "https://ndownloader.figshare.com/files/31496570"
+      },
+      {
+        "name": "Ross_Amundsen_observations_DJF.txt",
+        "bytes": 1666,
+        "download_url": "https://ndownloader.figshare.com/files/31496573"
+      },
+      {
+        "name": "Ross_Amundsen_observations_JJA.nc",
+        "bytes": 1112,
+        "download_url": "https://ndownloader.figshare.com/files/31496576"
+      },
+      {
+        "name": "Ross_Amundsen_observations_JJA.txt",
+        "bytes": 1666,
+        "download_url": "https://ndownloader.figshare.com/files/31496579"
+      },
+      {
+        "name": "Ross_Amundsen_observations_MAM.nc",
+        "bytes": 1112,
+        "download_url": "https://ndownloader.figshare.com/files/31496582"
+      },
+      {
+        "name": "Ross_Amundsen_observations_MAM.txt",
+        "bytes": 1666,
+        "download_url": "https://ndownloader.figshare.com/files/31496585"
+      },
+      {
+        "name": "Ross_Amundsen_observations_SON.nc",
+        "bytes": 1112,
+        "download_url": "https://ndownloader.figshare.com/files/31496588"
+      },
+      {
+        "name": "Ross_Amundsen_observations_SON.txt",
+        "bytes": 1666,
+        "download_url": "https://ndownloader.figshare.com/files/31496591"
+      },
+      {
+        "name": "Total_observations_DJF.nc",
+        "bytes": 1112,
+        "download_url": "https://ndownloader.figshare.com/files/31496594"
+      },
+      {
+        "name": "Total_observations_DJF.txt",
+        "bytes": 1666,
+        "download_url": "https://ndownloader.figshare.com/files/31496597"
+      },
+      {
+        "name": "Total_observations_JJA.nc",
+        "bytes": 1112,
+        "download_url": "https://ndownloader.figshare.com/files/31496600"
+      },
+      {
+        "name": "Total_observations_JJA.txt",
+        "bytes": 1666,
+        "download_url": "https://ndownloader.figshare.com/files/31496603"
+      },
+      {
+        "name": "Total_observations_MAM.nc",
+        "bytes": 1112,
+        "download_url": "https://ndownloader.figshare.com/files/31496606"
+      },
+      {
+        "name": "Total_observations_MAM.txt",
+        "bytes": 1666,
+        "download_url": "https://ndownloader.figshare.com/files/31496609"
+      },
+      {
+        "name": "Total_observations_SON.nc",
+        "bytes": 1112,
+        "download_url": "https://ndownloader.figshare.com/files/31496612"
+      },
+      {
+        "name": "Total_observations_SON.txt",
+        "bytes": 1666,
+        "download_url": "https://ndownloader.figshare.com/files/31496615"
+      },
+      {
+        "name": "Weddell_observations_DJF.nc",
+        "bytes": 1112,
+        "download_url": "https://ndownloader.figshare.com/files/31496618"
+      },
+      {
+        "name": "Weddell_observations_DJF.txt",
+        "bytes": 1666,
+        "download_url": "https://ndownloader.figshare.com/files/31496621"
+      },
+      {
+        "name": "Weddell_observations_JJA.nc",
+        "bytes": 1112,
+        "download_url": "https://ndownloader.figshare.com/files/31496624"
+      },
+      {
+        "name": "Weddell_observations_JJA.txt",
+        "bytes": 1666,
+        "download_url": "https://ndownloader.figshare.com/files/31496627"
+      },
+      {
+        "name": "Weddell_observations_MAM.nc",
+        "bytes": 1112,
+        "download_url": "https://ndownloader.figshare.com/files/31496630"
+      },
+      {
+        "name": "Weddell_observations_MAM.txt",
+        "bytes": 1666,
+        "download_url": "https://ndownloader.figshare.com/files/31496633"
+      },
+      {
+        "name": "Weddell_observations_SON.nc",
+        "bytes": 1112,
+        "download_url": "https://ndownloader.figshare.com/files/31496636"
+      },
+      {
+        "name": "Weddell_observations_SON.txt",
+        "bytes": 1666,
+        "download_url": "https://ndownloader.figshare.com/files/31496639"
+      },
+      {
+        "name": "nsidcV4_monthly_latest.nc",
+        "bytes": 45606,
+        "download_url": "https://ndownloader.figshare.com/files/31496645"
+      }
+    ],
+    "data_downloaded": false
+  },
+  {
+    "id": 17029457,
+    "version": 1,
+    "title": "Figure Code from Fogt et al. (2021), Nature Climate Change",
+    "doi": "10.6084/m9.figshare.17029457.v1",
+    "source_url": "https://api.figshare.com/v2/articles/17029457",
+    "retrieved_at_utc": "2026-11-28T22:44:16.281971+00:00",
+    "metadata_sha256": "297ad12d17a2ccf749d5cf3f5ca317e2b0a4c465da6ca6eccfac1a3dadb8de7c",
+    "license": {
+      "value": 1,
+      "name": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "evidence": "unclassified; separate reconstruction, observation and code per item before use",
+    "files": [
+      {
+        "name": "extended_fig2_plot.ncl",
+        "bytes": 8082,
+        "download_url": "https://ndownloader.figshare.com/files/31495304"
+      },
+      {
+        "name": "figure1_plot.ncl",
+        "bytes": 11430,
+        "download_url": "https://ndownloader.figshare.com/files/31495307"
+      },
+      {
+        "name": "figure2_plot.ncl",
+        "bytes": 10599,
+        "download_url": "https://ndownloader.figshare.com/files/31495310"
+      },
+      {
+        "name": "figure3_plot.ncl",
+        "bytes": 13766,
+        "download_url": "https://ndownloader.figshare.com/files/31495313"
+      },
+      {
+        "name": "figure4_plot.ncl",
+        "bytes": 13086,
+        "download_url": "https://ndownloader.figshare.com/files/31495316"
+      },
+      {
+        "name": "figure5_extended_fig3_plot.ncl",
+        "bytes": 8883,
+        "download_url": "https://ndownloader.figshare.com/files/31495319"
+      },
+      {
+        "name": "stations_map_extended_data_fig1.ncl",
+        "bytes": 9712,
+        "download_url": "https://ndownloader.figshare.com/files/31495322"
+      }
+    ],
+    "data_downloaded": false
+  },
+  {
+    "id": 17029637,
+    "version": 1,
+    "title": "Seasonal Antarctic Sea Ice Extent Reconstruction Metadata",
+    "doi": "10.6084/m9.figshare.17029637.v1",
+    "source_url": "https://api.figshare.com/v2/articles/17029637",
+    "retrieved_at_utc": "2026-11-28T22:44:16.282089+00:00",
+    "metadata_sha256": "e2fcb5418abce25d3e3947ee9a6f000be188ea1db0f8a65f37c08b6521b50ad6",
+    "license": {
+      "value": 1,
+      "name": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "evidence": "unclassified; separate reconstruction, observation and code per item before use",
+    "files": [
+      {
+        "name": "Amundsen_Bellingshausen_recon_master_stats_DJF.txt",
+        "bytes": 622,
+        "download_url": "https://ndownloader.figshare.com/files/31496240"
+      },
+      {
+        "name": "Amundsen_Bellingshausen_recon_master_stats_JJA.txt",
+        "bytes": 2340,
+        "download_url": "https://ndownloader.figshare.com/files/31496243"
+      },
+      {
+        "name": "Amundsen_Bellingshausen_recon_master_stats_MAM.txt",
+        "bytes": 2050,
+        "download_url": "https://ndownloader.figshare.com/files/31496246"
+      },
+      {
+        "name": "Amundsen_Bellingshausen_recon_master_stats_SON.txt",
+        "bytes": 2053,
+        "download_url": "https://ndownloader.figshare.com/files/31496249"
+      },
+      {
+        "name": "East_Antarctica_recon_master_stats_DJF.txt",
+        "bytes": 562,
+        "download_url": "https://ndownloader.figshare.com/files/31496252"
+      },
+      {
+        "name": "East_Antarctica_recon_master_stats_JJA.txt",
+        "bytes": 729,
+        "download_url": "https://ndownloader.figshare.com/files/31496255"
+      },
+      {
+        "name": "East_Antarctica_recon_master_stats_MAM.txt",
+        "bytes": 889,
+        "download_url": "https://ndownloader.figshare.com/files/31496258"
+      },
+      {
+        "name": "East_Antarctica_recon_master_stats_SON.txt",
+        "bytes": 648,
+        "download_url": "https://ndownloader.figshare.com/files/31496261"
+      },
+      {
+        "name": "King_Hakon_recon_master_stats_DJF.txt",
+        "bytes": 2257,
+        "download_url": "https://ndownloader.figshare.com/files/31496264"
+      },
+      {
+        "name": "King_Hakon_recon_master_stats_JJA.txt",
+        "bytes": 1084,
+        "download_url": "https://ndownloader.figshare.com/files/31496267"
+      },
+      {
+        "name": "King_Hakon_recon_master_stats_MAM.txt",
+        "bytes": 2961,
+        "download_url": "https://ndownloader.figshare.com/files/31496270"
+      },
+      {
+        "name": "King_Hakon_recon_master_stats_SON.txt",
+        "bytes": 537,
+        "download_url": "https://ndownloader.figshare.com/files/31496273"
+      },
+      {
+        "name": "Ross_Amundsen_recon_master_stats_DJF.txt",
+        "bytes": 2241,
+        "download_url": "https://ndownloader.figshare.com/files/31496276"
+      },
+      {
+        "name": "Ross_Amundsen_recon_master_stats_JJA.txt",
+        "bytes": 1949,
+        "download_url": "https://ndownloader.figshare.com/files/31496279"
+      },
+      {
+        "name": "Ross_Amundsen_recon_master_stats_MAM.txt",
+        "bytes": 725,
+        "download_url": "https://ndownloader.figshare.com/files/31496282"
+      },
+      {
+        "name": "Ross_Amundsen_recon_master_stats_SON.txt",
+        "bytes": 2536,
+        "download_url": "https://ndownloader.figshare.com/files/31496285"
+      },
+      {
+        "name": "Total_recon_master_stats_DJF.txt",
+        "bytes": 827,
+        "download_url": "https://ndownloader.figshare.com/files/31496288"
+      },
+      {
+        "name": "Total_recon_master_stats_JJA.txt",
+        "bytes": 832,
+        "download_url": "https://ndownloader.figshare.com/files/31496291"
+      },
+      {
+        "name": "Total_recon_master_stats_MAM.txt",
+        "bytes": 601,
+        "download_url": "https://ndownloader.figshare.com/files/31496294"
+      },
+      {
+        "name": "Total_recon_master_stats_SON.txt",
+        "bytes": 603,
+        "download_url": "https://ndownloader.figshare.com/files/31496297"
+      },
+      {
+        "name": "Weddell_recon_master_stats_DJF.txt",
+        "bytes": 1049,
+        "download_url": "https://ndownloader.figshare.com/files/31496300"
+      },
+      {
+        "name": "Weddell_recon_master_stats_JJA.txt",
+        "bytes": 1948,
+        "download_url": "https://ndownloader.figshare.com/files/31496303"
+      },
+      {
+        "name": "Weddell_recon_master_stats_MAM.txt",
+        "bytes": 1197,
+        "download_url": "https://ndownloader.figshare.com/files/31496306"
+      },
+      {
+        "name": "Weddell_recon_master_stats_SON.txt",
+        "bytes": 1425,
+        "download_url": "https://ndownloader.figshare.com/files/31496309"
+      }
+    ],
+    "data_downloaded": false
+  },
+  {
+    "id": 17029628,
+    "version": 1,
+    "title": "Seasonal Antarctic Sea Ice Extent Reconstruction Ensembles",
+    "doi": "10.6084/m9.figshare.17029628.v1",
+    "source_url": "https://api.figshare.com/v2/articles/17029628",
+    "retrieved_at_utc": "2026-11-28T22:44:16.282844+00:00",
+    "metadata_sha256": "8be45915220af1e978b6ef32c59a2233f644a4007885ccdeb82aa60f4ca41316",
+    "license": {
+      "value": 1,
+      "name": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "evidence": "unclassified; separate reconstruction, observation and code per item before use",
+    "files": [
+      {
+        "name": "Amundsen_Bellingshausen_recon_ensembles_DJF.nc",
+        "bytes": 3752,
+        "download_url": "https://ndownloader.figshare.com/files/31495907"
+      },
+      {
+        "name": "Amundsen_Bellingshausen_recon_ensembles_JJA.nc",
+        "bytes": 13060,
+        "download_url": "https://ndownloader.figshare.com/files/31495910"
+      },
+      {
+        "name": "Amundsen_Bellingshausen_recon_ensembles_MAM.nc",
+        "bytes": 11508,
+        "download_url": "https://ndownloader.figshare.com/files/31495913"
+      },
+      {
+        "name": "Amundsen_Bellingshausen_recon_ensembles_SON.nc",
+        "bytes": 11508,
+        "download_url": "https://ndownloader.figshare.com/files/31495916"
+      },
+      {
+        "name": "East_Antarctica_recon_ensembles_DJF.nc",
+        "bytes": 3692,
+        "download_url": "https://ndownloader.figshare.com/files/31495919"
+      },
+      {
+        "name": "East_Antarctica_recon_ensembles_JJA.nc",
+        "bytes": 4704,
+        "download_url": "https://ndownloader.figshare.com/files/31495922"
+      },
+      {
+        "name": "East_Antarctica_recon_ensembles_MAM.nc",
+        "bytes": 5712,
+        "download_url": "https://ndownloader.figshare.com/files/31495925"
+      },
+      {
+        "name": "East_Antarctica_recon_ensembles_SON.nc",
+        "bytes": 4200,
+        "download_url": "https://ndownloader.figshare.com/files/31495928"
+      },
+      {
+        "name": "King_Hakon_recon_ensembles_DJF.nc",
+        "bytes": 14668,
+        "download_url": "https://ndownloader.figshare.com/files/31495931"
+      },
+      {
+        "name": "King_Hakon_recon_ensembles_JJA.nc",
+        "bytes": 7168,
+        "download_url": "https://ndownloader.figshare.com/files/31495934"
+      },
+      {
+        "name": "King_Hakon_recon_ensembles_MAM.nc",
+        "bytes": 19168,
+        "download_url": "https://ndownloader.figshare.com/files/31495937"
+      },
+      {
+        "name": "King_Hakon_recon_ensembles_SON.nc",
+        "bytes": 3668,
+        "download_url": "https://ndownloader.figshare.com/files/31495940"
+      },
+      {
+        "name": "Ross_Amundsen_recon_ensembles_DJF.nc",
+        "bytes": 15496,
+        "download_url": "https://ndownloader.figshare.com/files/31495943"
+      },
+      {
+        "name": "Ross_Amundsen_recon_ensembles_JJA.nc",
+        "bytes": 13520,
+        "download_url": "https://ndownloader.figshare.com/files/31495946"
+      },
+      {
+        "name": "Ross_Amundsen_recon_ensembles_MAM.nc",
+        "bytes": 5120,
+        "download_url": "https://ndownloader.figshare.com/files/31495949"
+      },
+      {
+        "name": "Ross_Amundsen_recon_ensembles_SON.nc",
+        "bytes": 17472,
+        "download_url": "https://ndownloader.figshare.com/files/31495952"
+      },
+      {
+        "name": "Total_recon_ensembles_DJF.nc",
+        "bytes": 5652,
+        "download_url": "https://ndownloader.figshare.com/files/31495955"
+      },
+      {
+        "name": "Total_recon_ensembles_JJA.nc",
+        "bytes": 5652,
+        "download_url": "https://ndownloader.figshare.com/files/31495958"
+      },
+      {
+        "name": "Total_recon_ensembles_MAM.nc",
+        "bytes": 4156,
+        "download_url": "https://ndownloader.figshare.com/files/31495961"
+      },
+      {
+        "name": "Total_recon_ensembles_SON.nc",
+        "bytes": 4156,
+        "download_url": "https://ndownloader.figshare.com/files/31495964"
+      },
+      {
+        "name": "Weddell_recon_ensembles_DJF.nc",
+        "bytes": 7132,
+        "download_url": "https://ndownloader.figshare.com/files/31495967"
+      },
+      {
+        "name": "Weddell_recon_ensembles_JJA.nc",
+        "bytes": 13096,
+        "download_url": "https://ndownloader.figshare.com/files/31495970"
+      },
+      {
+        "name": "Weddell_recon_ensembles_MAM.nc",
+        "bytes": 8128,
+        "download_url": "https://ndownloader.figshare.com/files/31495973"
+      },
+      {
+        "name": "Weddell_recon_ensembles_SON.nc",
+        "bytes": 9616,
+        "download_url": "https://ndownloader.figshare.com/files/31495976"
+      },
+      {
+        "name": "Amundsen_Bellingshausen_recon_ensembles_DJF.txt",
+        "bytes": 5718,
+        "download_url": "https://ndownloader.figshare.com/files/31495985"
+      },
+      {
+        "name": "Amundsen_Bellingshausen_recon_ensembles_JJA.txt",
+        "bytes": 22422,
+        "download_url": "https://ndownloader.figshare.com/files/31495994"
+      },
+      {
+        "name": "Amundsen_Bellingshausen_recon_ensembles_MAM.txt",
+        "bytes": 19638,
+        "download_url": "https://ndownloader.figshare.com/files/31495991"
+      },
+      {
+        "name": "Amundsen_Bellingshausen_recon_ensembles_SON.txt",
+        "bytes": 19638,
+        "download_url": "https://ndownloader.figshare.com/files/31495988"
+      },
+      {
+        "name": "East_Antarctica_recon_ensembles_DJF.txt",
+        "bytes": 5710,
+        "download_url": "https://ndownloader.figshare.com/files/31495997"
+      },
+      {
+        "name": "East_Antarctica_recon_ensembles_JJA.txt",
+        "bytes": 7566,
+        "download_url": "https://ndownloader.figshare.com/files/31496000"
+      },
+      {
+        "name": "East_Antarctica_recon_ensembles_MAM.txt",
+        "bytes": 9422,
+        "download_url": "https://ndownloader.figshare.com/files/31496003"
+      },
+      {
+        "name": "East_Antarctica_recon_ensembles_SON.txt",
+        "bytes": 6638,
+        "download_url": "https://ndownloader.figshare.com/files/31496006"
+      },
+      {
+        "name": "King_Hakon_recon_ensembles_DJF.txt",
+        "bytes": 26121,
+        "download_url": "https://ndownloader.figshare.com/files/31496009"
+      },
+      {
+        "name": "King_Hakon_recon_ensembles_JJA.txt",
+        "bytes": 12201,
+        "download_url": "https://ndownloader.figshare.com/files/31496012"
+      },
+      {
+        "name": "King_Hakon_recon_ensembles_MAM.txt",
+        "bytes": 34473,
+        "download_url": "https://ndownloader.figshare.com/files/31496015"
+      },
+      {
+        "name": "King_Hakon_recon_ensembles_SON.txt",
+        "bytes": 5705,
+        "download_url": "https://ndownloader.figshare.com/files/31496018"
+      },
+      {
+        "name": "Ross_Amundsen_recon_ensembles_DJF.txt",
+        "bytes": 27980,
+        "download_url": "https://ndownloader.figshare.com/files/31496021"
+      },
+      {
+        "name": "Ross_Amundsen_recon_ensembles_JJA.txt",
+        "bytes": 24268,
+        "download_url": "https://ndownloader.figshare.com/files/31496024"
+      },
+      {
+        "name": "Ross_Amundsen_recon_ensembles_MAM.txt",
+        "bytes": 8492,
+        "download_url": "https://ndownloader.figshare.com/files/31496027"
+      },
+      {
+        "name": "Ross_Amundsen_recon_ensembles_SON.txt",
+        "bytes": 31692,
+        "download_url": "https://ndownloader.figshare.com/files/31496030"
+      },
+      {
+        "name": "Total_recon_ensembles_DJF.txt",
+        "bytes": 9412,
+        "download_url": "https://ndownloader.figshare.com/files/31496033"
+      },
+      {
+        "name": "Total_recon_ensembles_JJA.txt",
+        "bytes": 9412,
+        "download_url": "https://ndownloader.figshare.com/files/31496036"
+      },
+      {
+        "name": "Total_recon_ensembles_MAM.txt",
+        "bytes": 6628,
+        "download_url": "https://ndownloader.figshare.com/files/31496039"
+      },
+      {
+        "name": "Total_recon_ensembles_SON.txt",
+        "bytes": 6628,
+        "download_url": "https://ndownloader.figshare.com/files/31496042"
+      },
+      {
+        "name": "Weddell_recon_ensembles_DJF.txt",
+        "bytes": 12198,
+        "download_url": "https://ndownloader.figshare.com/files/31496045"
+      },
+      {
+        "name": "Weddell_recon_ensembles_JJA.txt",
+        "bytes": 23334,
+        "download_url": "https://ndownloader.figshare.com/files/31496048"
+      },
+      {
+        "name": "Weddell_recon_ensembles_MAM.txt",
+        "bytes": 14054,
+        "download_url": "https://ndownloader.figshare.com/files/31496051"
+      },
+      {
+        "name": "Weddell_recon_ensembles_SON.txt",
+        "bytes": 16838,
+        "download_url": "https://ndownloader.figshare.com/files/31496054"
+      }
+    ],
+    "data_downloaded": false
+  }
+]

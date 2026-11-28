@@ -1,6 +1,6 @@
 # ENDURANCE 1914 · 冰封之路
 
-EARTH NOTES / Phase 01 Foundation。静态数据驱动的南极交互纪录片基础工程。
+EARTH NOTES / Public Documentary Edition。静态数据驱动的南极交互纪录片，当前交付为 Phase 04 八章双语 Story。
 
 ## 本地运行
 
@@ -17,7 +17,7 @@ npm.cmd run dev
 
 ## 范围
 
-中英首页及 Story / Explore / Science / Archive / About 路由；客户端 OpenLayers 极地经纬网；投影切换、图层开关、时间控制权；最小 ScrollTrigger 演示。进度仅用于 UI 验证，不映射历史日期。无历史轨迹、海岸线、海冰、照片或人物引语。
+首页电影入口保持冻结。`/zh/story/`、`/en/story/` 提供八章完整叙事、真实历史摄影、关键事件、章节深链接与分享，以及滚动联动的 OpenLayers 地理镜头。Explore 保留投影与图层操作；Science / Archive / About 仍为基础页面。公众地点与显式示意连接独立存放于 `public/data/narrative/`，不使用未获发布许可的科研坐标，不声称重建历史航迹或 1915 年海冰。
 
 字体已建立指定字体栈，当前使用系统回退；未联网请求字体。正式字体文件与许可需后续核验并自托管。
 
@@ -40,7 +40,13 @@ $env:UV_CACHE_DIR = "$PWD\.tools\uv-cache"
 .\.tools\uv\uv.exe pip sync research/requirements.lock --python .venv/Scripts/python.exe
 ```
 
-本阶段不下载原始科学数据。请先阅读 AGENTS.md 及 docs/。
+请先阅读 AGENTS.md 及 docs/。当前主线为 Phase 04 公众纪录片；独立科研路线的 03C1/03C2/03C3 按负责人要求暂停，所有已有成果保留。原始研究文件不入 Git、不自动发布为航线。
+
+Phase 03B 本地处理入口与结果：[处理报告](docs/PHASE_03B_DATA_PROCESSING.md)、[验证报告](docs/PHASE_03B_VALIDATION.md)。带坐标图的 `research/notebooks/02_data_processing_and_quality.ipynb` 实际执行并仅保留本地，复现脚本为 `research/scripts/build_processing_notebook.py`。03C1 的已有本地工作也保留，暂停继续核验及后续重建。
+
+## Phase 04
+
+[阶段验收](docs/PHASE_04_VALIDATION.md)、[叙事素材与来源](docs/PHASE_04_SOURCES.md)。截图位于 `docs/screenshots/phase-04/`，实际滚动录屏位于 `docs/recordings/phase-04/`。生产浏览器验证：`$env:FOUNDATION_STATIC='1'; npx playwright test`；录屏复现：`node tests/record-documentary.mjs`（需要项目内 Playwright FFmpeg 与 Edge）。完成此阶段后停止，无部署或推送。
 
 ## Phase 02
 
@@ -49,3 +55,7 @@ Five-scene cinematic homepage. Source registry: public/data/assets.json. Screens
 ## Phase 02.6
 
 Real natural and historical photographs plus dated NASA/JPL radar imagery now replace the main visual placeholders. Current registry: public/data/assets-manifest.json. Copyright/source report: docs/PHOTOGRAPHY_SOURCES.md. Screenshot delivery: docs/screenshots/phase-02-6/. Large downloaded originals remain in ignored research/data/photography-originals/; reproducible WebP conversion is in research/scripts/prepare_photography.py.
+
+## Phase 02 Final / Phase 03A
+
+首页架构冻结，修复记录与截图说明见 [Final Validation](docs/PHASE_02_FINAL_VALIDATION.md)。原始数据、许可、获取阻塞及复现命令见 [Data Inventory](docs/PHASE_03A_DATA_INVENTORY.md)，初步缺测与错误审查见 [Data Quality](docs/PHASE_03A_DATA_QUALITY.md)。已执行 Notebook：[01_data_exploration.ipynb](research/notebooks/01_data_exploration.ipynb)。三维协同仅评估：[Globe / 2D Feasibility](docs/GLOBE_2D_FEASIBILITY.md)。未进入 Phase 03B，未安装 Cesium、未部署或推送。

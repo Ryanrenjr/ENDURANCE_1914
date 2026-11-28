@@ -1,0 +1,2 @@
+# Optional local PDF source review; isolated from the frontend.
+PyMuPDF==1.26.7

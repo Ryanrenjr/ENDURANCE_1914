@@ -1,0 +1,50 @@
+[
+  {
+    "id": "south",
+    "title": "Ernest Shackleton, South (1920 edition, Cornell University Library)",
+    "url": "https://archive.org/details/cu31924032382529",
+    "use": "Historical facts only; original bilingual editorial writing, no modern narration copied"
+  },
+  {
+    "id": "sght",
+    "title": "South Georgia Heritage Trust — Endurance Expedition",
+    "url": "https://sght.org/endurance-expedition/",
+    "use": "Event cross-check; its index typo 2015 for abandonment not reproduced; no AI re-creations used"
+  },
+  {
+    "id": "rgs",
+    "title": "Royal Geographical Society — Endurance22",
+    "url": "https://interactives.rgs.org/endurance-22/",
+    "use": "Rescue and discovery cross-check; no images copied"
+  },
+  {
+    "id": "endurance22",
+    "title": "Falklands Maritime Heritage Trust — Endurance is Found, 9 March 2022",
+    "url": "https://endurance22.org/endurance-is-found",
+    "use": "2022 discovery context and 3008 m depth; no wreck photographs licensed or imported"
+  },
+  {
+    "id": "nsw-diary",
+    "title": "State Library of NSW — Frank Hurley diary, October 1915",
+    "url": "https://www2.sl.nsw.gov.au/archive/discover_collections/natural_world/antarctica/hurley/shackleton/crushing/index.html",
+    "use": "Abandonment date; no diary quotation copied"
+  },
+  {
+    "id": "natural-earth",
+    "title": "Natural Earth 1:110m land",
+    "url": "https://www.naturalearthdata.com/about/terms-of-use/",
+    "use": "Public-domain modern generalized geographic context; not 1915 sea ice"
+  },
+  {
+    "id": "wikidata",
+    "title": "Wikidata geographic entities",
+    "url": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+    "use": "CC0 modern place reference points, not ship fixes; entity URLs and source precision per feature"
+  },
+  {
+    "id": "nsidc",
+    "title": "National Snow and Ice Data Center — Sea Ice",
+    "url": "https://nsidc.org/learn/parts-cryosphere/sea-ice",
+    "use": "Scientific mechanism reference only; original explanatory text, no NSIDC images or 1915 ice data imported"
+  }
+]

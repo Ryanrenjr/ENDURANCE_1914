@@ -1,0 +1,17 @@
+{
+  "viewport": [
+    1440,
+    900
+  ],
+  "page": "/en/story/",
+  "actualBrowserCapture": true,
+  "scriptedScrollOnly": true,
+  "pageErrors": [],
+  "chapters": 8,
+  "duration": "00:00:36.52",
+  "formats": [
+    "WebM VP9",
+    "MP4 H.264"
+  ],
+  "audio": false
+}

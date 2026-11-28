@@ -1,0 +1,147 @@
+[
+  {
+    "id": "departure",
+    "chapterId": "into-the-unknown",
+    "date": "1914-12-05",
+    "precision": "day",
+    "locationId": "grytviken",
+    "spatialMeaning": "regional_or_place_context_not_event_fix",
+    "sourceIds": [
+      "south",
+      "sght"
+    ],
+    "title": {
+      "en": "Into the Unknown",
+      "zh": "驶向未知"
+    }
+  },
+  {
+    "id": "beset",
+    "chapterId": "trapped",
+    "date": "1915-01",
+    "precision": "month",
+    "locationId": "weddell-sea",
+    "spatialMeaning": "regional_or_place_context_not_event_fix",
+    "sourceIds": [
+      "south",
+      "sght"
+    ],
+    "title": {
+      "en": "Trapped",
+      "zh": "被冰封的世界"
+    }
+  },
+  {
+    "id": "winter",
+    "chapterId": "the-long-winter",
+    "date": "1915",
+    "precision": "year",
+    "locationId": "weddell-sea",
+    "spatialMeaning": "regional_or_place_context_not_event_fix",
+    "sourceIds": [
+      "south",
+      "sght"
+    ],
+    "title": {
+      "en": "The Long Winter",
+      "zh": "漫长的极夜"
+    }
+  },
+  {
+    "id": "abandon",
+    "chapterId": "abandon-ship",
+    "date": "1915-10-27",
+    "precision": "day",
+    "locationId": "weddell-sea",
+    "spatialMeaning": "regional_or_place_context_not_event_fix",
+    "sourceIds": [
+      "south",
+      "sght"
+    ],
+    "title": {
+      "en": "Abandon Ship",
+      "zh": "弃船"
+    }
+  },
+  {
+    "id": "camp",
+    "chapterId": "survival-on-ice",
+    "date": "1915-10/1916-04",
+    "precision": "interval",
+    "locationId": "weddell-sea",
+    "spatialMeaning": "regional_or_place_context_not_event_fix",
+    "sourceIds": [
+      "south",
+      "sght"
+    ],
+    "title": {
+      "en": "Survival on Ice",
+      "zh": "浮冰上的家园"
+    }
+  },
+  {
+    "id": "landfall",
+    "chapterId": "elephant-island",
+    "date": "1916-04-15",
+    "precision": "day",
+    "locationId": "elephant-island",
+    "spatialMeaning": "regional_or_place_context_not_event_fix",
+    "sourceIds": [
+      "south",
+      "sght"
+    ],
+    "title": {
+      "en": "Elephant Island",
+      "zh": "孤岛"
+    }
+  },
+  {
+    "id": "caird",
+    "chapterId": "the-impossible-voyage",
+    "date": "1916-04-24/1916-05-10",
+    "precision": "interval",
+    "locationId": "south-georgia",
+    "spatialMeaning": "regional_or_place_context_not_event_fix",
+    "sourceIds": [
+      "south",
+      "sght"
+    ],
+    "title": {
+      "en": "The Impossible Voyage",
+      "zh": "跨越南大洋"
+    }
+  },
+  {
+    "id": "rescue",
+    "chapterId": "after-a-century",
+    "date": "1916-08-30",
+    "precision": "day",
+    "locationId": "weddell-sea",
+    "spatialMeaning": "regional_or_place_context_not_event_fix",
+    "sourceIds": [
+      "south",
+      "rgs",
+      "endurance22"
+    ],
+    "title": {
+      "en": "After a Century",
+      "zh": "救援与百年后的重逢"
+    }
+  },
+  {
+    "id": "rediscovery",
+    "chapterId": "after-a-century",
+    "date": "2022-03-05",
+    "precision": "day",
+    "locationId": "weddell-sea",
+    "spatialMeaning": "regional_context_not_wreck_coordinate",
+    "sourceIds": [
+      "rgs",
+      "endurance22"
+    ],
+    "title": {
+      "en": "Endurance found",
+      "zh": "发现坚忍号"
+    }
+  }
+]

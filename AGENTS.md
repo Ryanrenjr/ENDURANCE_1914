@@ -1,6 +1,6 @@
 # ENDURANCE 1914 · Agent contract
 
-- Scope: Phase 02.6 real photography integration authorized. Preserve Phase 01 capabilities. No remote repository, deployment, destructive commands, database or authentication without explicit authorization.
+- Scope: Phase 04 Public Documentary Edition is the active product track. Homepage architecture frozen. Scientific Research Edition (03C1/03C2/03C3) paused by project owner; preserve all research artifacts and standards.
 - Preserve existing work; inspect before editing. Use TypeScript strict, App Router, small typed modules and static data.
 - Map is the primary visual. Use the documented tokens; avoid dashboard cards, neon and gratuitous animation.
 - All historical/scientific records require provenance, evidence category, verification and rights status. Never invent coordinates, quotations or photo credits. Mark unknowns `unverified` or `placeholder`.
@@ -10,7 +10,7 @@
 - Keep OpenLayers browser-only and dispose map/listener/GSAP resources. Respect reduced motion, keyboard access and mobile layouts.
 - Python research is isolated from npm. Do not commit raw large datasets, runtimes, secrets or generated build output.
 - Before finishing run lint, typecheck, tests and production build. Report blocked checks honestly. Record significant choices in docs/ARCHITECTURE.md.
-- Stop after Phase 02.6. Do not fabricate research to fill the preview.
+- Stop after Phase 04. No deployment, remote push, Cesium installation or scientific trajectory reconstruction. Public schematic connections are allowed only with reliable endpoint/history sources and visible schematic labels; never publish uncleared research coordinates.
 
 <!-- BEGIN:nextjs-agent-rules -->
 

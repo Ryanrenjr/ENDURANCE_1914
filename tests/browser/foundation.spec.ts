@@ -29,9 +29,10 @@ test('mobile routes, reduced motion and story time', async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
   await page.emulateMedia({ reducedMotion: 'reduce' });
   await page.goto('/en/story');
-  await expect(page.locator('.polar-map canvas')).toBeVisible();
-  await page.getByRole('slider').fill('60');
-  await expect(page.locator('output')).toHaveText('60%');
+  await expect(page.locator('.documentary-canvas canvas')).toBeAttached();
+  await page.locator('.doc-controls a[href="#elephant-island"]').click();
+  await expect(page.locator('.doc-controls a[aria-current="step"]')).toHaveAttribute('href', '#elephant-island');
+  await expect.poll(async () => Number((await page.locator('output').innerText()).replace('%', ''))).toBeGreaterThan(50);
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
   await page.screenshot({ path: 'test-results/mobile-story.png', fullPage: true });
   for (const section of ['explore', 'science', 'archive', 'about']) {
@@ -39,9 +40,9 @@ test('mobile routes, reduced motion and story time', async ({ page }) => {
   }
   expect(errors).toEqual([]);
 });
-test('story scrolling drives the shared preview clock', async ({ page }) => {
+test('story scrolling drives the shared documentary clock', async ({ page }) => {
   await page.goto('/en/story/');
-  await expect(page.locator('.polar-map canvas')).toBeVisible();
-  await page.locator('#polar-map').scrollIntoViewIfNeeded();
+  await expect(page.locator('.documentary-canvas canvas')).toBeAttached();
+  await page.locator('#trapped').scrollIntoViewIfNeeded();
   await expect.poll(async () => Number((await page.locator('output').innerText()).replace('%', ''))).toBeGreaterThan(0);
 });

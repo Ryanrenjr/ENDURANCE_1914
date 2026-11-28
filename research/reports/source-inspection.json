@@ -1,0 +1,85 @@
+{
+  "pdfs": {
+    "bams-accepted.pdf": {
+      "pages": 27,
+      "metadata": {
+        "format": "PDF 1.7",
+        "title": "The role of the weather in the fate of Shackleton\u2019s Endurance",
+        "author": "Fogt, R.L., Ziegler, A.N., King, J. and Jones, J.M.",
+        "subject": "",
+        "keywords": "Antarctica; Sea ice; Pressure; Extreme events; Climate variability; History",
+        "creator": "Writer",
+        "producer": "GPL Ghostscript 9.54.0",
+        "creationDate": "D:20260125002434Z00'00'",
+        "modDate": "D:20260125002434Z00'00'",
+        "trapped": "",
+        "encryption": null
+      },
+      "note": "Text extraction for research; verify scans visually before transcribing coordinates."
+    },
+    "james-caird-navigation-2018.pdf": {
+      "pages": 44,
+      "metadata": {
+        "format": "PDF 1.6",
+        "title": "",
+        "author": "",
+        "subject": "",
+        "keywords": "",
+        "creator": "Adobe InDesign CC 14.0 (Macintosh)",
+        "producer": "Adobe PDF Library 15.0",
+        "creationDate": "D:20181205120241+13'00'",
+        "modDate": "D:20181205120411+13'00'",
+        "trapped": "",
+        "encryption": null
+      },
+      "note": "Text extraction for research; verify scans visually before transcribing coordinates."
+    }
+  },
+  "bas_coastline": {
+    "members": [
+      {
+        "name": "add_coastline_high_res_line_v7_12.cpg",
+        "bytes": 5
+      },
+      {
+        "name": "add_coastline_high_res_line_v7_12.shx",
+        "bytes": 294836
+      },
+      {
+        "name": "add_coastline_high_res_line_v7_12.shp.xml",
+        "bytes": 14726
+      },
+      {
+        "name": "add_coastline_high_res_line_v7_12.shp",
+        "bytes": 103091740
+      },
+      {
+        "name": "add_coastline_high_res_line_v7_12.sbx",
+        "bytes": 6620
+      },
+      {
+        "name": "add_coastline_high_res_line_v7_12.sbn",
+        "bytes": 363196
+      },
+      {
+        "name": "add_coastline_high_res_line_v7_12.prj",
+        "bytes": 387
+      },
+      {
+        "name": "add_coastline_high_res_line_v7_12.dbf",
+        "bytes": 22952856
+      }
+    ],
+    "epsg": 3031,
+    "shape_type": 3,
+    "bbox_projected_metres": [
+      -2662876.092599999,
+      -2494398.4750000015,
+      2750744.4054000005,
+      2327576.1272
+    ],
+    "indexed_feature_count": 36842,
+    "validation": "ZIP CRC and CRS/header/index inspection only; topology and attributes not fully audited",
+    "zip_crc_error_member": null
+  }
+}

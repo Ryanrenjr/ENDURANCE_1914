@@ -1,0 +1,34 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -55.12,
+            -61.14
+          ],
+          [
+            -36.65,
+            -54.316666666667
+          ]
+        ]
+      },
+      "properties": {
+        "id": "caird-connection",
+        "classification": "schematic",
+        "sourceIds": [
+          "south",
+          "sght"
+        ],
+        "description": {
+          "en": "Schematic connection between islands. Not the sailed track, not a distance measurement.",
+          "zh": "岛屿之间的示意连线，非实际航迹，不用于航程测量。"
+        },
+        "notHistoricalTrack": true
+      }
+    }
+  ]
+}

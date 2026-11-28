@@ -1,0 +1,97 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "south-georgia",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -36.65,
+          -54.316666666667
+        ]
+      },
+      "properties": {
+        "id": "south-georgia",
+        "name": {
+          "en": "South Georgia",
+          "zh": "南乔治亚岛"
+        },
+        "source": "https://www.wikidata.org/wiki/Q1137202",
+        "rights": "CC0",
+        "precisionDegrees": 0.016666666666667,
+        "kind": "modern_place_reference",
+        "notHistoricalShipPosition": true
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "elephant-island",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -55.12,
+          -61.14
+        ]
+      },
+      "properties": {
+        "id": "elephant-island",
+        "name": {
+          "en": "Elephant Island",
+          "zh": "象岛"
+        },
+        "source": "https://www.wikidata.org/wiki/Q988689",
+        "rights": "CC0",
+        "precisionDegrees": 0.0002777777777777778,
+        "kind": "modern_place_reference",
+        "notHistoricalShipPosition": true
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "grytviken",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -36.508028,
+          -54.281472
+        ]
+      },
+      "properties": {
+        "id": "grytviken",
+        "name": {
+          "en": "Grytviken",
+          "zh": "古利德维肯"
+        },
+        "source": "https://www.wikidata.org/wiki/Q185672",
+        "rights": "CC0",
+        "precisionDegrees": 1e-06,
+        "kind": "modern_place_reference",
+        "notHistoricalShipPosition": true
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "weddell-sea",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -45,
+          -73
+        ]
+      },
+      "properties": {
+        "id": "weddell-sea",
+        "name": {
+          "en": "Weddell Sea",
+          "zh": "威德尔海"
+        },
+        "source": "https://www.wikidata.org/wiki/Q173343",
+        "rights": "CC0",
+        "precisionDegrees": 1,
+        "kind": "modern_place_reference",
+        "notHistoricalShipPosition": true
+      }
+    }
+  ]
+}

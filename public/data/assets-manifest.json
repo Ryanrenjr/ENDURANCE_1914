@@ -300,5 +300,24 @@
       "reviewOnly": true
     }
   ],
-  "reviewDate": "2026-11-28"
+  "reviewDate": "2026-11-28",
+  "media": {
+    "openingVideo": {
+      "src": null,
+      "verification": "blocked",
+      "sourceUrl": "https://svs.gsfc.nasa.gov/13461/",
+      "author": "NASA/GSFC; Jefferson Beck (USRA)",
+      "releaseDate": "2019-12-09",
+      "captureDate": "Unverified; filename references 2018",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "reason": "Official 1080p MP4 and 540p WebM download URLs returned HTTP 403. No video acquired or used.",
+      "authenticity": "Modern aerial footage; not 1915 observations"
+    },
+    "ambientSound": {
+      "src": null,
+      "verification": "placeholder",
+      "defaultEnabled": false,
+      "reason": "No licensed audio supplied; NASA candidate original aircraft sound not used"
+    }
+  }
 }

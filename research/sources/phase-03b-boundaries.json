@@ -1,0 +1,31 @@
+{
+  "status":"research segmentation, original-record verification pending; dates inclusive, no sub-day ownership claim",
+  "review_date":"2026-11-28",
+  "references":{
+    "canterbury2018":"https://cms.canterburymuseum.com/assets/Navigation-of-the-James-Caird-on-the-Shackleton-Expedition.pdf?v=1678156674",
+    "nsw":"https://www2.sl.nsw.gov.au/archive/discover_collections/natural_world/antarctica/hurley/shackleton/crushing/index.html",
+    "sght":"https://sght.org/endurance-expedition/",
+    "cmp":"https://documents.ats.aq/ATCM46/att/ATCM46_att010_e.pdf"
+  },
+  "boundaries":[
+    {"event":"active_navigation_window_start","date":"1914-08-08","basis":"First dated raw row; SGHT departure description agrees. This is dataset window, not London departure date."},
+    {"event":"beset","date_interval":["1915-01-18","1915-01-19"],"references":["sght","cmp","canterbury2018"],"status":"sources disagree; both days assigned unresolved, navigation ends Jan17 and passive drift begins Jan20 for conservative coverage accounting"},
+    {"event":"abandon_ship","date":"1915-10-27","references":["nsw","canterbury2018"],"note":"SGHT index heading incorrectly says 2015; do not copy its year; sinking is separate"},
+    {"event":"launch_lifeboats","date":"1916-04-09","references":["canterbury2018","sght"]},
+    {"event":"reach_elephant_island","date":"1916-04-15","references":["canterbury2018"]},
+    {"event":"james_caird_departure","date":"1916-04-24","references":["canterbury2018","sght"]},
+    {"event":"james_caird_landing","date":"1916-05-10","references":["canterbury2018","sght"]},
+    {"event":"south_georgia_crossing","date_interval":["1916-05-19","1916-05-20"],"references":["sght"],"status":"institutional narrative supports start; end agrees 36-hour account and 03A bibliography; original log audit pending"},
+    {"event":"peggotty_rescue","date":"1916-05-21","references":["sght"],"note":"Broad rescue operations window, not first Elephant Island rescue attempt"},
+    {"event":"elephant_island_rescue","date":"1916-08-30","references":["sght"],"note":"Rescue table extends to Sep1, retained as return-leg data window"}
+  ],
+  "entities":[
+    {"entity_id":"endurance","trajectories":["active_navigation","passive_ice_drift"]},
+    {"entity_id":"ice_party","trajectories":["ice_camp_drift"]},
+    {"entity_id":"lifeboat_party","trajectories":["lifeboat_voyage"],"note":"Collective observations cannot be duplicated to each of three boats"},
+    {"entity_id":"james_caird_party","trajectories":["james_caird_voyage","landing_or_boundary_unresolved"]},
+    {"entity_id":"elephant_island_party","trajectories":["elephant_island_wait"],"note":"Parallel to James Caird, no coordinates invented from assumed stationary camp"},
+    {"entity_id":"overland_party","trajectories":["south_georgia_overland"],"note":"Subset of James Caird party; no point data assigned"},
+    {"entity_id":"rescue_vessel_unresolved","trajectories":["rescue_operations"],"note":"Container pending per-vessel/per-voyage resolution; speed calculation disabled"}
+  ]
+}

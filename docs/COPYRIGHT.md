@@ -13,3 +13,7 @@ Natural Earth geometry is public domain per https://www.naturalearthdata.com/abo
 ## Phase 02.6
 
 本阶段已引入真实摄影。旧阶段“未使用照片”的描述仅为当时记录。当前逐图版权、馆藏署名、原件 URL、原始尺寸及地区判断见 PHOTOGRAPHY_SOURCES.md 与 assets-manifest.json；不得将 Unsplash License、NASA 媒体指南和历史公有领域记录混为同一许可。没有使用 AI 修改图像内容，也没有使用来源不明替代图。
+
+## Phase 04
+
+首页继续使用既有素材清单；Story 的独立摄影登记为 `public/data/narrative/photographs.json`，逐图依据与限制见 [PHASE_04_SOURCES.md](PHASE_04_SOURCES.md)。Commons 公有领域标签的适用地区必须保留，不将澳大利亚／美国的判断宣传为全球统一授权。历史照片只等比缩放与 WebP 编码；未做 AI 改写。现代地名为 Wikidata CC0、Natural Earth 为公有领域。历史转录和研究坐标未复制进公众数据层。
