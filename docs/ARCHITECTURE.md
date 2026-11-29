@@ -112,3 +112,9 @@ Explore复用同一事件而非数组下标或另一时钟。日历滑块以实�
 Explore加载模块前有现代地理预览，底图8秒未响应转为失败反馈，重试追加独立请求键并保持同一事件。自然滚动、EPSG边界与共享Zustand时钟不变。下潜单米步长，只有depth===3008才显示发现字幕，不改历史事件。
 
 Node24与静态out固定验收；vercel.json关闭Git自动部署，.vercelignore排除研究／docs／原件／运行时。资源缓存声明需部署后实测，不能用本地服务器替代Vercel CDN验收。
+
+## ADR-014 · Public Beta部署适配
+
+2026-11-29负责人批准推送及Vercel部署。保留Next.js output: export；Vercel Framework选择nextjs时不覆盖Output Directory，内部清单默认在.next，实际静态导出仍为out。首次云端NEXT_NO_ROUTES_MANIFEST证实将Output Directory设为out会误导适配器；只修此配置，不改App Router或静态架构。
+
+Vercel确认的endurance-1914.vercel.app用作Production SITE_URL，Beta仍noindex。标准保护仅限制唯一部署URL和预览，公众主域名匿名开放。Git自动部署保持关闭，只手动部署已核对SHA。GitHub实际可见性为public，旧历史中仍有15份历史影像衍生文件与1份执行Notebook对象；记录风险，不擅自改可见性或历史。

@@ -7,7 +7,7 @@
 | Node | 24.x；本机24.22.3 / npm11.19.1 |
 | Framework | Next.js App Router；静态export，无API／数据库／独立后端 |
 | Install / build | npm ci / npm run build |
-| 输出 | out/；trailingSlash=true；不使用SPA catch-all重写 |
+| 输出 | Next.js适配器默认内部构建目录；next.config.ts的output: export继续生成out/；不手动覆盖Vercel Output Directory；trailingSlash=true，不使用SPA catch-all重写 |
 | 素材门禁 | prebuild检查public，postbuild检查out；受限历史图片出现即失败 |
 | 404 | Next.js global-not-found，适用于现有多root layout；输出out/404.html |
 | 自动部署 | git.deploymentEnabled=false；本地提交不发布，之后推送也不应自动部署 |
@@ -34,3 +34,9 @@
 5. 不自动开启Git持续部署、绑定域名、提升生产或推送版本。
 
 本地复核：npm run build；.venv/Scripts/python.exe scripts/serve-static.py --port 8080。该脚本仅为127.0.0.1静态预览，使用真实404文档，不是产品后端，也不模拟认证或声称验证Vercel CDN。
+
+## 2026-11-29 · 实际部署修正
+
+负责人已明确批准推送与Public Beta部署。RC 89df97c已推送。Vercel确认分配endurance-1914.vercel.app，Production的SITE_URL使用该真实origin，SITE_INDEXING保持disabled。公众主域名开放，唯一部署URL和预览仍使用Vercel认证保护；没有购买域名或添加密码保护付费项目。
+
+首次云构建应用成功但适配器报NEXT_NO_ROUTES_MANIFEST：原outputDirectory: out覆盖导致Next.js适配器在out/寻找内部routes-manifest.json。修正仅移除vercel.json中的outputDirectory并将项目覆盖清空；保留framework: nextjs和Next.js静态export。Vercel适配器负责读取.next内部清单及发布导出的静态页面。后续云构建与匿名生产测试才能确认修复，不以本地构建替代云端验收。
