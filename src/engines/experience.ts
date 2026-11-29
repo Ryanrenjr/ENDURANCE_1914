@@ -1,6 +1,7 @@
 /** Presentation progress only. None of these functions reconstruct historical positions. */
 export const unit = (value: number) => Number.isFinite(value) ? Math.min(1, Math.max(0, value)) : 0;
-export const depthAt = (progress: number) => Math.round(3008 * unit(progress));
+export const MAX_DEPTH_METRES = 3008;
+export const depthAt = (progress: number) => Math.round(MAX_DEPTH_METRES * unit(progress));
 export function voyageDateAt(progress: number) {
   // Calendar labels between documented endpoints, NOT observed intermediate dates/positions.
   const day = Math.round(16 * unit(progress));

@@ -18,7 +18,8 @@ test('historical axis uses actual calendar days and excludes the modern epilogue
 test('all event snapshots preserve party totals, bilingual context, source and chapter identity', () => {
   const store = useExpeditionStore.getState(); store.setMode('story');
   for (const event of narrativeEvents) {
-    assert.equal(event.groupState.branches.reduce((n, b) => n + b.count, 0), 28);
+    if (event.era === 'expedition') { assert.ok(event.groupState); assert.equal(event.groupState.branches.reduce((n, b) => n + b.count, 0), 28); }
+    else assert.equal(event.groupState, null, '2022 has no live 1916 party state');
     assert.ok(event.summary.en && event.summary.zh && event.currentObjective.en && event.nextCause.zh);
     assert.ok(event.sourceIds.every(id => sources.some(s => s.id === id)));
     store.selectNarrativeEvent(event.id, 'story'); const current = useExpeditionStore.getState();
@@ -26,8 +27,9 @@ test('all event snapshots preserve party totals, bilingual context, source and c
     assert.deepEqual(current.historicalDateOrRange, event.historicalDateOrRange); assert.deepEqual(current.activeMapRegion, event.activeMapRegion);
     assert.equal(eventForHash(`#${event.anchorId}`)?.id, event.id);
   }
-  assert.deepEqual(eventById('caird')!.groupState.branches.map(b => b.count), [6,22]);
-  assert.deepEqual(eventById('crossing')!.groupState.branches.map(b => b.count), [3,3,22]);
+  assert.deepEqual(eventById('caird')!.groupState!.branches.map(b => b.count), [6,22]);
+  assert.deepEqual(eventById('crossing')!.groupState!.branches.map(b => b.count), [3,3,22]);
+  assert.match(eventById('south-georgia-landfall')!.groupState!.branches[0].label.en, /Ashore/);
 });
 test('reading progress and inactive owners cannot alter historical time; invalid IDs are ignored', () => {
   const store = useExpeditionStore.getState(); store.setMode('story'); store.selectNarrativeEvent('caird', 'story');

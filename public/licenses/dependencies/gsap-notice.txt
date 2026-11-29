@@ -1,0 +1,4 @@
+GSAP 3.15.1
+Copyright 2008-2026, GreenSock. All rights reserved.
+Subject to the terms at https://gsap.com/standard-license
+This is a copyright/terms pointer, not a replacement licence.

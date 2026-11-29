@@ -9,7 +9,7 @@ import imageio_ffmpeg
 
 ROOT = Path(__file__).resolve().parents[1]
 parser = argparse.ArgumentParser(description=__doc__)
-parser.add_argument('--phase', default='phase-05', choices=['phase-05', 'phase-05-5'])
+parser.add_argument('--phase', default='phase-05', choices=['phase-05', 'phase-05-5', 'phase-06'])
 args = parser.parse_args()
 folder = ROOT / 'docs/recordings' / args.phase
 ffmpeg = imageio_ffmpeg.get_ffmpeg_exe()

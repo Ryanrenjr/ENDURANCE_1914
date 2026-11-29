@@ -1,6 +1,10 @@
 # Roadmap
 
-## 当前主线：Phase 05.5 Narrative Clarity
+当前为Phase 07 Public Beta Preparation：首页与交互架构冻结，最终局部修复和发布隔离；见PHASE_07_VALIDATION.md、FINAL_COPYRIGHT_REVIEW.md及根目录PUBLIC_BETA_CHECKLIST.md。下方旧阶段保留为历史记录。
+
+当前主线：Phase 06本地Release Candidate收尾，等待Public Beta审查；不自动进入新阶段。当前交付与发布门槛见PHASE_06_VALIDATION.md，下方旧阶段保留为路线记录。
+
+## Phase 05.5 Narrative Clarity（留档）
 
 已建立远征总览、13个远征事件与独立2022尾声、真实日历时间轴、共享事件状态、人数分支、因果桥与公众地图计划／实际对照。修正固定信息栏重复导航、动态栏高定位与移动尾声边距；保留四项交互与首页架构。最终验收见 PHASE_05_5_VALIDATION.md，日期、来源差异与素材限制见 PHASE_05_5_SOURCES.md。
 
@@ -35,3 +39,13 @@ Phase 03A: historical transcript acquisition and audit, original-log/archive lea
 Phase 03B: local historical ETL, explicit datum/time assumptions, multi-entity candidate segmentation, geodesic QC, conflict/coverage/rights reports and executed restricted Notebook complete. Homepage unchanged. No interpolation or public route.
 
 Stop after Phase 03B and wait for review. No Phase 03C, Cesium installation, deployment or remote push.
+
+## Phase 06 · 2026-11-29
+
+最终艺术指导和本地Release Candidate：现代本地地形、紧凑时间栏、关键节点排版、3份开放许可现代摄影／遥感、4份正式OFL字体、海冰与深海艺术升级、双语摄影说明及分享图。首页架构和八章内容冻结，科研继续暂停。
+
+验收及实际截图／录屏见PHASE_06_VALIDATION.md。下一步仅为Public Beta审查：目标地区历史影像权利、真实origin配置、真机／屏幕阅读器／公网网络复核。未自动启动下一功能阶段、部署或推送。
+
+## Phase 07 · Public Beta Preparation
+
+已完成的范围以PHASE_07_VALIDATION.md实际结果为准：最终局部修复、版权隔离、Node24静态发布配置、代码／数据／测试整理、本地RC提交与宣传素材。下一步是负责人确认目标项目、真实origin与部署，随后按真实设备矩阵和实际网络／CDN检查，不自动进入功能扩张或科研阶段。

@@ -1,5 +1,9 @@
 # 架构与决策记录
 
+当前为Phase 07 Public Beta Preparation：首页与交互架构冻结，最终局部修复和发布隔离；见PHASE_07_VALIDATION.md、FINAL_COPYRIGHT_REVIEW.md及根目录PUBLIC_BETA_CHECKLIST.md。下方旧阶段保留为历史记录。
+
+当前实现为Phase 06 Release Candidate，见ADR-011（统一事件时间）与ADR-012（静态地形／字体／发布边界）。下文ADR保留历史决策；早期Caird中间日期等表述已由ADR-011的固定端点范围和局部控制隔离规则取代。
+
 ## ADR-010 · Phase 05：公众交互体验
 
 2026-11-29：负责人授权在 Story / Explore 开发沉浸式体验，首页架构继续冻结，03C1／03C2／03C3 继续暂停。Three.js 是经评估的 Cesium 轻量替代：当前只需要真实纹理地球与镜头，不需要地形、3D Tiles、ion 服务或账户。新增 Three.js 0.187.0（MIT）与开发类型，不安装 Cesium。该选择不表示实现了 Cesium 的地形／量测能力。
@@ -90,3 +94,21 @@ Story 按实际信息栏下方阅读线选事件标记，正反滚动用同一�
 Explore复用同一事件而非数组下标或另一时钟。日历滑块以实际天数定位最近已知事件，不插值日期、位置或队伍状态；事件播放为等阅读停留，主动标注其非等历史时间。完整事件选择器可访问密集节点，避免将点击热区扩大而改变历史轴。
 
 地图只读取公众现代参考地名和明确schematic关系。计划图在EPSG:3031中使用南极点；Mercator排除极点，极地视图排除北方地点，避免奇点或将英国硬塞入南极视图。计划、全球背景、总览与当前区域是地理视角，不改历史事件。缺乏依据的冰漂、救生艇、山区与救援路线保留空缺。来源与未决版权见 PHASE_05_5_SOURCES.md。
+
+## ADR-012 · Phase 06 静态地形与发布候选边界
+
+共享map-art.ts选择已配准的EPSG:3031／3857本地ImageStatic，叠加同源50m现代海岸；不安装瓦片服务、账号、Cesium或后端。地形为Natural Earth Gray Earth / CleanTOPO2，Python离线逆投影双线性处理，投影、extent和SHA-256固定登记。只有48°S以南的完整多边形进入极地矢量，避免奇点与虚假切口；Mercator仍不支持极点。地图加载分别跟踪栅格／矢量，单源失败有真实地理回退，双源失败保留文字和事件操作。公众连接语义、研究隔离不变。
+
+历史事件快照groupState允许null，2022明确使用null；不是把“全部28人生还”持续模拟为现代队伍。南乔治亚岛6人上岸和象岛22人同步保留。初次字体换入后只在读者无输入时校准原深链接一次，清理所有监听；滚轮保持自然。
+
+字体文件OFL1.1自托管，修改的子集内部改名且保留版权；无运行时字体请求。SITE_URL只在构建时读取真实origin，未配置时本地metadataBase与noindex明确体现RC状态。原创OG图不引用地区权利未清历史摄影。来源验证与全球权利清理使用独立登记字段，不能把verified误读为全球授权。未配置音轨／视频继续不创建空播放器。
+
+## ADR-013 · Public Beta发布与版权隔离
+
+未知正式origin时不生成canonical／虚构sitemap地址。SITE_URL仅是构建配置，生产要求确认后的HTTPS origin；Preview仅可用环境实际提供的VERCEL_URL。SITE_INDEXING独立于origin，Beta默认disabled。robots/sitemap使用force-static，global-not-found用于既有多root layout，不重组页面架构。
+
+历史图片不因source verified而获得全球发布权。六图改成external-only，无src/srcSet，组件对历史类型默认外链；构建前后检查public与out。副本经哈希核对保存在忽略目录，本地原图与研究不删除。旧执行Notebook仅从索引排除，提供无输出模板；捕获二进制不进源码或部署，旧Git历史不改写。
+
+Explore加载模块前有现代地理预览，底图8秒未响应转为失败反馈，重试追加独立请求键并保持同一事件。自然滚动、EPSG边界与共享Zustand时钟不变。下潜单米步长，只有depth===3008才显示发现字幕，不改历史事件。
+
+Node24与静态out固定验收；vercel.json关闭Git自动部署，.vercelignore排除研究／docs／原件／运行时。资源缓存声明需部署后实测，不能用本地服务器替代Vercel CDN验收。

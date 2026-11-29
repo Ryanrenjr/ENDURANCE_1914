@@ -1,0 +1,7 @@
+# Optional release artwork/font preparation; install in a separate media venv if desired.
+Pillow==13.0.0
+numpy==2.5.5
+pyproj==3.8.0
+fonttools==4.69.1
+Brotli==1.2.1
+pyshp==3.1.9

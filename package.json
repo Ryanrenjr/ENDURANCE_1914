@@ -1,13 +1,15 @@
 {
   "name": "endurance-1914",
-  "version": "0.1.0",
+  "version": "1.0.0-beta.1",
   "private": true,
   "scripts": {
     "dev": "next dev",
+    "prebuild": "node scripts/audit-beta-assets.mjs",
     "build": "next build",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
-    "test": "tsx --test tests/*.test.ts"
+    "test": "tsx --test tests/*.test.ts",
+    "postbuild": "node scripts/audit-beta-assets.mjs --output"
   },
   "dependencies": {
     "gsap": "^3.13.0",
@@ -34,6 +36,6 @@
     "typescript": "^5.9.0"
   },
   "engines": {
-    "node": ">=22.0.0"
+    "node": "24.x"
   }
 }

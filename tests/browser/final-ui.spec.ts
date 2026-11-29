@@ -26,7 +26,7 @@ test('sticky shots remain legible through natural desktop and mobile scroll', as
       const contentBounds = await page.locator(selector).boundingBox();
       expect(contentBounds!.y + contentBounds!.height, `${viewport.width}x${viewport.height}: ${selector} is not clipped`).toBeLessThanOrEqual(sceneBounds!.y + sceneBounds!.height);
     }
-    if (viewport.height === 667) await page.screenshot({ path: 'docs/screenshots/phase-05-5/home-regression/mobile-compact-human.png' });
+    if (viewport.height === 667) await page.screenshot({ path: 'docs/screenshots/phase-07/home-regression/mobile-compact-human.png' });
   }
 });
 
@@ -38,5 +38,5 @@ test('mobile motion-enabled opening fits below chapter navigation', async ({ pag
   await page.waitForTimeout(1800);
   const shot = await page.locator('.unknown-scene').boundingBox();
   expect(shot!.y + shot!.height).toBeLessThanOrEqual(845);
-  await page.screenshot({ path: 'docs/screenshots/phase-05-5/home-regression/mobile-opening-motion.png' });
+  await page.screenshot({ path: 'docs/screenshots/phase-07/home-regression/mobile-opening-motion.png' });
 });

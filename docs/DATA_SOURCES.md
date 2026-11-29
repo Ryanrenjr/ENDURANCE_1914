@@ -1,5 +1,9 @@
 # 来源登记
 
+当前为Phase 07 Public Beta Preparation：首页与交互架构冻结，最终局部修复和发布隔离；见PHASE_07_VALIDATION.md、FINAL_COPYRIGHT_REVIEW.md及根目录PUBLIC_BETA_CHECKLIST.md。下方旧阶段保留为历史记录。
+
+当前Phase 06素材与地区版权审查见PHASE_06_ASSETS.md；现代地形、摄影／遥感、字体与权利分开登记，不能把source verified解释为全球版权清理。下方早期来源记录保留。
+
 Phase 01 的 public/data/sources.json 只登记技术与未来研究入口，不能作为已核验航线数据。最新 Phase 03A 已获取本地研究材料；清单为 research/sources/data-sources.json，精确下载与校验记录为 research/sources/acquisition.json。覆盖、许可和阻塞详见 PHASE_03A_DATA_INVENTORY.md；没有任何历史路线被导入前端。
 
 | 来源 | 目的 | 状态 |
@@ -30,3 +34,11 @@ NASA Blue Marble 2004-07 月合成从官方页面核查并下载为本地地球�
 ## Phase 05.5 公众时间轴
 
 独立公众数据扩展为13个1914—1916节点／范围与1个2022事件、9个CC0现代地点和有出处的示意地理关系。详见 PHASE_05_5_SOURCES.md 逐事件来源审查；不采用RGS重复营地日期、RMG弃船／沉没混写和未经裁决的1月18／19日。所有public坐标仍与research隔离。
+
+## Phase 06 · 非科研增量
+
+现代地形：Natural Earth Gray Earth 50m / CleanTOPO2与ne_50m_land，公有领域；本地正确投影的栅格与完整多边形，不是卫星照片或1915冰况。现代遥感：INPE CBERS-4、2019年12月威德尔海图版，CC BY-SA 2.0，日期歧义保留；现代岛屿摄影：Liam Quinn、2011年象岛／南乔治亚岛，同许可。字体来自Google Fonts官方源，OFL1.1。来源、日期、哈希、地区性限制见PHASE_06_ASSETS.md及public/data四份独立清单；统一assets-manifest.json链接它们。没有复制Old Weather或研究候选坐标进public/data。
+
+## Phase 07 · 没有新增科研数据
+
+公众事件和地名沿用既有来源，未生成历史航迹或1915冰况。新增仅为publication-rights.json使用决定、dependency-licenses.json许可声明与发布门禁。历史图片来源记录保留，但不是本站转载授权。科研原始数据、候选坐标、ETL与执行成果仍在本地；无输出Notebook模板用于可复现代码归档，不代表重启研究。

@@ -1,0 +1,115 @@
+{
+  "count": 18,
+  "checked": "2026-11-29",
+  "checks": [
+    {
+      "name": "09-all-returned-portrait",
+      "resolution": "1080x1920",
+      "mp4Duration": "00:00:11.84",
+      "pageErrors": []
+    },
+    {
+      "name": "01-home-landscape",
+      "resolution": "1920x1080",
+      "mp4Duration": "00:00:10.84",
+      "pageErrors": []
+    },
+    {
+      "name": "02-globe-landscape",
+      "resolution": "1920x1080",
+      "mp4Duration": "00:00:15.64",
+      "pageErrors": []
+    },
+    {
+      "name": "03-expedition-map-landscape",
+      "resolution": "1920x1080",
+      "mp4Duration": "00:00:12.80",
+      "pageErrors": []
+    },
+    {
+      "name": "04-historical-timeline-landscape",
+      "resolution": "1920x1080",
+      "mp4Duration": "00:00:15.60",
+      "pageErrors": []
+    },
+    {
+      "name": "05-sea-ice-landscape",
+      "resolution": "1920x1080",
+      "mp4Duration": "00:00:12.12",
+      "pageErrors": []
+    },
+    {
+      "name": "06-six-and-twenty-two-landscape",
+      "resolution": "1920x1080",
+      "mp4Duration": "00:00:12.84",
+      "pageErrors": []
+    },
+    {
+      "name": "07-james-caird-landscape",
+      "resolution": "1920x1080",
+      "mp4Duration": "00:00:15.96",
+      "pageErrors": []
+    },
+    {
+      "name": "08-descent-landscape",
+      "resolution": "1920x1080",
+      "mp4Duration": "00:00:17.84",
+      "pageErrors": []
+    },
+    {
+      "name": "09-all-returned-landscape",
+      "resolution": "1920x1080",
+      "mp4Duration": "00:00:11.84",
+      "pageErrors": []
+    },
+    {
+      "name": "01-home-portrait",
+      "resolution": "1080x1920",
+      "mp4Duration": "00:00:10.84",
+      "pageErrors": []
+    },
+    {
+      "name": "02-globe-portrait",
+      "resolution": "1080x1920",
+      "mp4Duration": "00:00:15.44",
+      "pageErrors": []
+    },
+    {
+      "name": "03-expedition-map-portrait",
+      "resolution": "1080x1920",
+      "mp4Duration": "00:00:12.80",
+      "pageErrors": []
+    },
+    {
+      "name": "04-historical-timeline-portrait",
+      "resolution": "1080x1920",
+      "mp4Duration": "00:00:15.40",
+      "pageErrors": []
+    },
+    {
+      "name": "05-sea-ice-portrait",
+      "resolution": "1080x1920",
+      "mp4Duration": "00:00:12.12",
+      "pageErrors": []
+    },
+    {
+      "name": "06-six-and-twenty-two-portrait",
+      "resolution": "1080x1920",
+      "mp4Duration": "00:00:12.84",
+      "pageErrors": []
+    },
+    {
+      "name": "07-james-caird-portrait",
+      "resolution": "1080x1920",
+      "mp4Duration": "00:00:15.72",
+      "pageErrors": []
+    },
+    {
+      "name": "08-descent-portrait",
+      "resolution": "1080x1920",
+      "mp4Duration": "00:00:17.84",
+      "pageErrors": []
+    }
+  ],
+  "note": "Actual decoded MP4 frames inspected; native dimensions checked, physical devices untested."
+}

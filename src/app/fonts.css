@@ -1,0 +1,5 @@
+@font-face{font-family:'Earth Notes Serif';src:url('/fonts/serif-latin.woff2') format('woff2');font-weight:300 700;font-style:normal;font-display:swap}
+@font-face{font-family:'Earth Notes SC';src:url('/fonts/serif-sc.woff2') format('woff2');font-weight:200 900;font-style:normal;font-display:swap}
+@font-face{font-family:'Earth Notes Sans';src:url('/fonts/sans-latin.woff2') format('woff2');font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:'Earth Notes Mono';src:url('/fonts/mono-latin.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}
+:root{--font-narrative:'Earth Notes Serif','Earth Notes SC',Georgia,serif;--font-sans:'Earth Notes Sans','Earth Notes SC',Arial,sans-serif;--font-mono:'Earth Notes Mono','Earth Notes SC',monospace}

@@ -1,0 +1,65 @@
+[
+  {
+    "name": "story-desktop",
+    "duration": "00:01:38.44",
+    "nativeBytes": 35928289,
+    "mp4Bytes": 29107750,
+    "nativeSha256": "b57273f2ffa507d9895d9513076a5908175b984745b8149e3d5ee0d1a6238d95",
+    "actualBrowserCapture": true,
+    "audio": false
+  },
+  {
+    "name": "story-mobile",
+    "duration": "00:01:38.96",
+    "nativeBytes": 11675641,
+    "mp4Bytes": 10279421,
+    "nativeSha256": "b628433d5d3ed4cec876b739173801edc1e0fc9253c9c845e3b8f65c729d7747",
+    "actualBrowserCapture": true,
+    "audio": false
+  },
+  {
+    "name": "explore-timeline",
+    "duration": "00:00:18.72",
+    "nativeBytes": 5953568,
+    "mp4Bytes": 1955670,
+    "nativeSha256": "17f807abcd9a186680236891673bcbd02f7790896dea89ffefb936e29021e7fe",
+    "actualBrowserCapture": true,
+    "audio": false
+  },
+  {
+    "name": "social-polar-journey",
+    "duration": "00:00:18.52",
+    "nativeBytes": 6098523,
+    "mp4Bytes": 2043314,
+    "nativeSha256": "930a114f1e80d1e0d49bdbed7bd9b47fe6fb5c7c8113c6fbe4ecf2f3324ae6cf",
+    "actualBrowserCapture": true,
+    "audio": false
+  },
+  {
+    "name": "social-ice-pressure",
+    "duration": "00:00:19.88",
+    "nativeBytes": 2729920,
+    "mp4Bytes": 1148937,
+    "nativeSha256": "b32debdd538d61e1d160b90443b63f75ef885089184257d4f4c53a55901b7e85",
+    "actualBrowserCapture": true,
+    "audio": false
+  },
+  {
+    "name": "social-island-crossing",
+    "duration": "00:00:21.76",
+    "nativeBytes": 4598381,
+    "mp4Bytes": 2571628,
+    "nativeSha256": "c2a800a72df0b2e4992a1736487c6e0073c4b08cfba302a19e05bdc9c3e5c134",
+    "actualBrowserCapture": true,
+    "audio": false
+  },
+  {
+    "name": "social-ocean-descent",
+    "duration": "00:00:22.24",
+    "nativeBytes": 2093533,
+    "mp4Bytes": 1012119,
+    "nativeSha256": "29de050000192378652a0b6125b7be62a7d128d2539c652c9c6f5c36cee5ceb4",
+    "actualBrowserCapture": true,
+    "audio": false
+  }
+]

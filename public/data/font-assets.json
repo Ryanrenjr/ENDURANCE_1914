@@ -1,0 +1,54 @@
+[
+  {
+    "family": "cormorantgaramond",
+    "subsetFamily": "EarthNotesSerif",
+    "src": "/fonts/serif-latin.woff2",
+    "sourceUrl": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
+    "license": "SIL Open Font License 1.1",
+    "licenseFile": "/licenses/fonts/cormorantgaramond-OFL.txt",
+    "originalSha256": "b20b7d9626dd956b2c5e558692ad328b1f19e3275e2782db4fa07670d83f35e0",
+    "sha256": "f61ddfa749c17d88029d985e7d941b72ee7ee8b8dbc771e5a06b4776b68219ec",
+    "bytes": 29672,
+    "glyphScope": "Latin and punctuation",
+    "modification": "WOFF2 subset with renamed internal family; no external runtime font requests"
+  },
+  {
+    "family": "inter",
+    "subsetFamily": "EarthNotesSans",
+    "src": "/fonts/sans-latin.woff2",
+    "sourceUrl": "https://github.com/google/fonts/tree/main/ofl/inter",
+    "license": "SIL Open Font License 1.1",
+    "licenseFile": "/licenses/fonts/inter-OFL.txt",
+    "originalSha256": "29160a80ff49ddcab2c97711247e08b1fab27a484a329ce8b813d820dc559031",
+    "sha256": "a598964eacb6319970ba5f4b61fe1fd23af3c544985c03243c4186bc0518ddc2",
+    "bytes": 64004,
+    "glyphScope": "Latin and punctuation",
+    "modification": "WOFF2 subset with renamed internal family; no external runtime font requests"
+  },
+  {
+    "family": "notoserifsc",
+    "subsetFamily": "EarthNotesSC",
+    "src": "/fonts/serif-sc.woff2",
+    "sourceUrl": "https://github.com/google/fonts/tree/main/ofl/notoserifsc",
+    "license": "SIL Open Font License 1.1",
+    "licenseFile": "/licenses/fonts/notoserifsc-OFL.txt",
+    "originalSha256": "050080d9255a86808f2945bffac582b31ef32bc36411ce29563b4961670c66f9",
+    "sha256": "ffc9be067b1ea3b9e9bf3e86abfd650ecd98ef53fa0a35e1c3c4819224865507",
+    "bytes": 299456,
+    "glyphScope": "Current bilingual public content and punctuation; fallback for unlisted characters",
+    "modification": "WOFF2 subset with renamed internal family; no external runtime font requests"
+  },
+  {
+    "family": "ibmplexmono",
+    "subsetFamily": "EarthNotesMono",
+    "src": "/fonts/mono-latin.woff2",
+    "sourceUrl": "https://github.com/google/fonts/tree/main/ofl/ibmplexmono",
+    "license": "SIL Open Font License 1.1",
+    "licenseFile": "/licenses/fonts/ibmplexmono-OFL.txt",
+    "originalSha256": "6a3412f058c7d8dfd9170c41e85ade48e5156ecb89356110ca57a0a27734af46",
+    "sha256": "9b2accd06f58b460be6f48881c12e5e4b067c3366dd10c30cfdc9c6845954a7a",
+    "bytes": 13152,
+    "glyphScope": "Latin and punctuation",
+    "modification": "WOFF2 subset with renamed internal family; no external runtime font requests"
+  }
+]

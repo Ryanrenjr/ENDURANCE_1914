@@ -1,0 +1,173 @@
+{
+  "measuredAt": "2026-11-29",
+  "browser": "Edge headless",
+  "serverCompression": false,
+  "results": [
+    {
+      "page": "/zh/",
+      "profile": "local unthrottled",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "emulatedMobile": true,
+      "physicalPhone": false,
+      "h1DOMVisibleAtMs": 393.5,
+      "lcp": 412,
+      "cls": 0,
+      "paint": [
+        {
+          "name": "first-paint",
+          "ms": 412
+        },
+        {
+          "name": "first-contentful-paint",
+          "ms": 412
+        }
+      ],
+      "transferBytes": 4604093,
+      "mapStates": [],
+      "horizontalOverflow": false
+    },
+    {
+      "page": "/zh/story/",
+      "profile": "local unthrottled",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "emulatedMobile": true,
+      "physicalPhone": false,
+      "h1DOMVisibleAtMs": 526.9000000953674,
+      "lcp": 484,
+      "cls": 0,
+      "paint": [
+        {
+          "name": "first-paint",
+          "ms": 484
+        },
+        {
+          "name": "first-contentful-paint",
+          "ms": 484
+        }
+      ],
+      "transferBytes": 4572461,
+      "mapStates": [
+        "ready",
+        "ready"
+      ],
+      "horizontalOverflow": false
+    },
+    {
+      "page": "/zh/explore/",
+      "profile": "local unthrottled",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "emulatedMobile": true,
+      "physicalPhone": false,
+      "h1DOMVisibleAtMs": 213,
+      "lcp": 244,
+      "cls": 0,
+      "paint": [
+        {
+          "name": "first-paint",
+          "ms": 228
+        },
+        {
+          "name": "first-contentful-paint",
+          "ms": 228
+        }
+      ],
+      "transferBytes": 4258110,
+      "mapStates": [
+        "ready"
+      ],
+      "horizontalOverflow": false
+    },
+    {
+      "page": "/zh/",
+      "profile": "4x CPU / 1.5Mbps / 150ms RTT",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "emulatedMobile": true,
+      "physicalPhone": false,
+      "h1DOMVisibleAtMs": 2441.2999999523163,
+      "lcp": 2372,
+      "cls": 0.0006745423526005301,
+      "paint": [
+        {
+          "name": "first-paint",
+          "ms": 2372
+        },
+        {
+          "name": "first-contentful-paint",
+          "ms": 2372
+        }
+      ],
+      "transferBytes": 1751309,
+      "mapStates": [],
+      "horizontalOverflow": false
+    },
+    {
+      "page": "/zh/story/",
+      "profile": "4x CPU / 1.5Mbps / 150ms RTT",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "emulatedMobile": true,
+      "physicalPhone": false,
+      "h1DOMVisibleAtMs": 2878.5999999046326,
+      "lcp": 2816,
+      "cls": 0.0848205858062732,
+      "paint": [
+        {
+          "name": "first-paint",
+          "ms": 2816
+        },
+        {
+          "name": "first-contentful-paint",
+          "ms": 2816
+        }
+      ],
+      "transferBytes": 1719677,
+      "mapStates": [
+        "loading",
+        "loading"
+      ],
+      "horizontalOverflow": false
+    },
+    {
+      "page": "/zh/explore/",
+      "profile": "4x CPU / 1.5Mbps / 150ms RTT",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "emulatedMobile": true,
+      "physicalPhone": false,
+      "h1DOMVisibleAtMs": 2408,
+      "lcp": 9348,
+      "cls": 0,
+      "paint": [
+        {
+          "name": "first-paint",
+          "ms": 2332
+        },
+        {
+          "name": "first-contentful-paint",
+          "ms": 2332
+        }
+      ],
+      "transferBytes": 1945054,
+      "mapStates": [
+        "loading"
+      ],
+      "horizontalOverflow": false
+    }
+  ]
+}

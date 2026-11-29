@@ -1,0 +1,83 @@
+[
+  {
+    "name": "gsap",
+    "version": "3.15.1",
+    "license": "Standard 'no charge' license: https://gsap.com/standard-license.",
+    "noticeFiles": [
+      "/licenses/dependencies/gsap-notice.txt"
+    ],
+    "source": "https://gsap.com"
+  },
+  {
+    "name": "lucide-react",
+    "version": "0.468.0",
+    "license": "ISC",
+    "noticeFiles": [
+      "/licenses/dependencies/lucide-react-LICENSE"
+    ],
+    "source": "https://lucide.dev"
+  },
+  {
+    "name": "next",
+    "version": "16.4.6",
+    "license": "MIT",
+    "noticeFiles": [
+      "/licenses/dependencies/next-license.md"
+    ],
+    "source": "https://nextjs.org"
+  },
+  {
+    "name": "ol",
+    "version": "10.11.0",
+    "license": "BSD-2-Clause",
+    "noticeFiles": [
+      "/licenses/dependencies/ol-LICENSE.md"
+    ],
+    "source": "https://openlayers.org/"
+  },
+  {
+    "name": "proj4",
+    "version": "2.23.0",
+    "license": "MIT",
+    "noticeFiles": [
+      "/licenses/dependencies/proj4-LICENSE.md"
+    ],
+    "source": "https://proj4js.github.io/proj4js/"
+  },
+  {
+    "name": "react",
+    "version": "19.3.1",
+    "license": "MIT",
+    "noticeFiles": [
+      "/licenses/dependencies/react-LICENSE"
+    ],
+    "source": "https://react.dev/"
+  },
+  {
+    "name": "react-dom",
+    "version": "19.3.1",
+    "license": "MIT",
+    "noticeFiles": [
+      "/licenses/dependencies/react-dom-LICENSE"
+    ],
+    "source": "https://react.dev/"
+  },
+  {
+    "name": "three",
+    "version": "0.187.0",
+    "license": "MIT",
+    "noticeFiles": [
+      "/licenses/dependencies/three-LICENSE"
+    ],
+    "source": "https://threejs.org/"
+  },
+  {
+    "name": "zustand",
+    "version": "5.1.0",
+    "license": "MIT",
+    "noticeFiles": [
+      "/licenses/dependencies/zustand-LICENSE"
+    ],
+    "source": "https://github.com/pmndrs/zustand"
+  }
+]

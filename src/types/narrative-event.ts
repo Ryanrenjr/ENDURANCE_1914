@@ -11,7 +11,7 @@ export interface NarrativeEvent {
   date: string; precision: string; historicalDateOrRange: HistoricalDateRange;
   title: Bilingual; summary: Bilingual; locationId: string; locationLabel: Bilingual;
   expeditionPhase: 'navigation' | 'ice-drift' | 'ice-camp' | 'lifeboats' | 'caird' | 'overland' | 'rescue' | 'rediscovery';
-  groupState: PartyState; currentObjective: Bilingual; nextCause: Bilingual;
+  groupState: PartyState | null; currentObjective: Bilingual; nextCause: Bilingual;
   evidenceType: 'Historical record' | 'Modern Observation'; sourceIds: string[]; evidenceNote: Bilingual;
   activeMapRegion: { center: number[]; zoom: number; global?: boolean };
   spatialMeaning: string;

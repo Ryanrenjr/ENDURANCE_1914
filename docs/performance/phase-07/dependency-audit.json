@@ -1,0 +1,22 @@
+{
+  "checkedAt": "2026-11-29",
+  "scope": "npm audit --omit=dev",
+  "metadata": {
+    "vulnerabilities": {
+      "info": 0,
+      "low": 0,
+      "moderate": 0,
+      "high": 0,
+      "critical": 0,
+      "total": 0
+    },
+    "dependencies": {
+      "prod": 52,
+      "dev": 428,
+      "optional": 115,
+      "peer": 0,
+      "peerOptional": 0,
+      "total": 517
+    }
+  }
+}

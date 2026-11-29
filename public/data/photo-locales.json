@@ -1,0 +1,83 @@
+{
+  "polar-photograph": {
+    "alt": "阴云下的南极冰山，现代自然摄影，不是1915年的海冰观测",
+    "date": "2025年4月24日发布；实际拍摄日未核验",
+    "authenticity": "现代自然摄影，非1915年观测",
+    "license": "Unsplash许可；摄影师署名保留"
+  },
+  "endurance-photo": {
+    "alt": "1915年威德尔海中张满船帆的坚忍号，原始Paget彩色摄影",
+    "date": "1915年；具体拍摄日未核验",
+    "collection": "新南威尔士州立图书馆·米切尔图书馆，ON 26-12 / a090012h",
+    "authenticity": "原始历史彩色摄影",
+    "license": "据来源在澳大利亚及美国属公有领域；其他地区权利仍需审查。请保留米切尔图书馆署名"
+  },
+  "elephant-island-party": {
+    "alt": "1916年5月10日的象岛留守队员，不是完整28人队伍合影",
+    "date": "据来源记录：1916年5月10日",
+    "collection": "James Caird Society，经维基共享资源提供",
+    "authenticity": "历史黑白摄影",
+    "license": "据来源在澳大利亚及美国属公有领域；其他地区适用性未统一确认"
+  },
+  "winter": {
+    "alt": "被海冰包围的坚忍号，赫尔利的极夜摄影",
+    "date": "1915年",
+    "collection": "澳大利亚历史摄影馆藏；详细记录见来源链接",
+    "authenticity": "历史黑白摄影",
+    "license": "据来源在澳大利亚及美国属公有领域；其他地区适用性仍待审查"
+  },
+  "wreck": {
+    "alt": "受海冰挤压后损坏的坚忍号船体，不是弃船当天的同步影像",
+    "date": "1915年11月",
+    "collection": "新南威尔士州立图书馆；馆藏编号见来源记录",
+    "authenticity": "历史黑白摄影",
+    "license": "据来源在澳大利亚及美国属公有领域；其他地区适用性仍待审查"
+  },
+  "departure": {
+    "alt": "象岛留守队员挥别James Caird，摄于求援出发阶段",
+    "date": "据来源记录：1916年4月24日",
+    "collection": "新南威尔士州立图书馆，a423041h",
+    "authenticity": "历史黑白摄影",
+    "license": "据来源在澳大利亚及美国属公有领域；其他地区适用性仍待审查"
+  },
+  "rescue": {
+    "alt": "象岛留守队员被Yelcho接走的历史摄影，并非现代沉船影像",
+    "date": "1916年；具体拍摄日未核验",
+    "collection": "新南威尔士州立图书馆，FL3181759",
+    "authenticity": "历史救援摄影",
+    "license": "据来源在澳大利亚及美国属公有领域；其他地区适用性仍待审查"
+  },
+  "satellite": {
+    "alt": "威德尔海海冰的现代伪彩色雷达影像，不是1915年实测",
+    "date": "1994年10月3日观测；1999年4月15日收入Photojournal",
+    "authenticity": "现代遥感观测，非1915年海冰",
+    "license": "NASA/JPL使用条件；保留来源与署名，不表示机构背书"
+  },
+  "natural-earth": {
+    "alt": "现代概化南极地理参照",
+    "date": "数据原始日期未统一核验",
+    "authenticity": "现代概化地理，非历史海冰观测",
+    "license": "Natural Earth公有领域"
+  },
+  "modern-south-georgia": {
+    "alt": "南乔治亚岛东南海岸的现代摄影，并非1916年的穿山路线",
+    "date": "2011年1月19日",
+    "authenticity": "现代环境摄影，非1916年现场记录",
+    "collection": "摄影师原作，经维基共享资源提供",
+    "license": "CC BY-SA 2.0；保留署名与来源，缩放及WebP衍生图沿用同一许可"
+  },
+  "modern-elephant": {
+    "alt": "现代象岛Point Wild海岸与帽带企鹅，不是1916年营地影像",
+    "date": "2011年1月22日",
+    "authenticity": "现代环境摄影，非1916年营地记录",
+    "collection": "摄影师原作，经维基共享资源提供",
+    "license": "CC BY-SA 2.0；保留署名与来源，缩放及WebP衍生图沿用同一许可"
+  },
+  "modern-pack-ice": {
+    "alt": "CBERS-4现代遥感影像：威德尔海浮冰与桌状冰山，不是1915年冰况",
+    "date": "2019年12月；来源说明13日成像、17日发布",
+    "authenticity": "现代遥感影像，非1915年观测",
+    "collection": "CBERS-4 / Oton Barros / INPE",
+    "license": "CC BY-SA 2.0；保留署名与来源，缩放及WebP衍生图沿用同一许可"
+  }
+}

@@ -60,9 +60,6 @@
     "license": "Public domain Australia and USA per Commons; acknowledge Mitchell Library, State Library of NSW",
     "authenticity": "Historical colour photography / original Paget plate",
     "verification": "verified",
-    "src": "/images/historical/endurance-1400.webp",
-    "mobileSrc": "/images/historical/endurance-700.webp",
-    "srcSet": "/images/historical/endurance-700.webp 700w, /images/historical/endurance-1400.webp 1400w, /images/historical/endurance-2200.webp 2200w",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Endurance_under_full_sail_Frank_Hurley_State_Library_NSW_a090012h.jpg",
     "width": 2828,
     "height": 3912,
@@ -99,14 +96,13 @@
         ],
         "bytes": 1694360
       }
-    ]
+    ],
+    "publicationStatus": "external-only",
+    "publicationDecision": "Target-region republication not confirmed; source link only in global Beta and promotional recordings"
   },
   {
     "id": "elephant-island-party",
     "category": "historical",
-    "src": "/images/historical/elephant-island-1348.webp",
-    "mobileSrc": "/images/historical/elephant-island-700.webp",
-    "srcSet": "/images/historical/elephant-island-700.webp 700w, /images/historical/elephant-island-1348.webp 1348w",
     "alt": "Endurance expedition members on Elephant Island, 10 May 1916; not the full 28-person party",
     "author": "Frank Hurley",
     "collection": "Source reproduction: James Caird Society via Wikimedia Commons",
@@ -142,14 +138,13 @@
         ],
         "bytes": 167268
       }
-    ]
+    ],
+    "publicationStatus": "external-only",
+    "publicationDecision": "Target-region republication not confirmed; source link only in global Beta and promotional recordings"
   },
   {
     "id": "winter",
     "category": "historical",
-    "src": "/images/documentary/winter-2200.webp",
-    "mobileSrc": "/images/documentary/winter-700.webp",
-    "srcSet": "/images/documentary/winter-700.webp 700w, /images/documentary/winter-1400.webp 1400w, /images/documentary/winter-2200.webp 2200w",
     "alt": "Endurance illuminated at night, 1915. Historical flashlight photograph, not continuous natural lighting.",
     "author": "Frank Hurley",
     "date": "1915",
@@ -200,14 +195,13 @@
         ],
         "bytes": 109460
       }
-    ]
+    ],
+    "publicationStatus": "external-only",
+    "publicationDecision": "Target-region republication not confirmed; source link only in global Beta and promotional recordings"
   },
   {
     "id": "wreck",
     "category": "historical",
-    "src": "/images/documentary/wreck-2200.webp",
-    "mobileSrc": "/images/documentary/wreck-700.webp",
-    "srcSet": "/images/documentary/wreck-700.webp 700w, /images/documentary/wreck-1400.webp 1400w, /images/documentary/wreck-2200.webp 2200w",
     "alt": "Dogs and the crushed Endurance near Ocean Camp, November 1915; after abandonment.",
     "author": "Frank Hurley",
     "date": "1915-11",
@@ -258,14 +252,13 @@
         ],
         "bytes": 74194
       }
-    ]
+    ],
+    "publicationStatus": "external-only",
+    "publicationDecision": "Target-region republication not confirmed; source link only in global Beta and promotional recordings"
   },
   {
     "id": "departure",
     "category": "historical",
-    "src": "/images/documentary/departure-1400.webp",
-    "mobileSrc": "/images/documentary/departure-700.webp",
-    "srcSet": "/images/documentary/departure-700.webp 700w, /images/documentary/departure-1400.webp 1400w",
     "alt": "Elephant Island party waving goodbye to the James Caird, 24 April 1916.",
     "author": "Frank Hurley",
     "date": "1916-04-24 per source record",
@@ -308,14 +301,13 @@
         ],
         "bytes": 53482
       }
-    ]
+    ],
+    "publicationStatus": "external-only",
+    "publicationDecision": "Target-region republication not confirmed; source link only in global Beta and promotional recordings"
   },
   {
     "id": "rescue",
     "category": "historical",
-    "src": "/images/documentary/rescue-1115.webp",
-    "mobileSrc": "/images/documentary/rescue-700.webp",
-    "srcSet": "/images/documentary/rescue-700.webp 700w, /images/documentary/rescue-1115.webp 1115w",
     "alt": "Elephant Island party being rescued by Yelcho, 1916.",
     "author": "Frank Hurley",
     "date": "1916",
@@ -358,6 +350,8 @@
         ],
         "bytes": 38740
       }
-    ]
+    ],
+    "publicationStatus": "external-only",
+    "publicationDecision": "Target-region republication not confirmed; source link only in global Beta and promotional recordings"
   }
 ]

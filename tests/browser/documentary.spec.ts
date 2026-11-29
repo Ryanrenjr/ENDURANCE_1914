@@ -7,7 +7,7 @@ test('homepage leads to complete eight-chapter documentary and linked map', asyn
   await page.goto('/en/'); await page.getByRole('link', { name: 'Start documentary now' }).click();
   await expect(page.locator('[data-documentary-chapter]')).toHaveCount(8);
   await expect(page.locator('.documentary-canvas canvas').first()).toBeAttached();
-  mkdirSync('docs/screenshots/phase-05-5/story', { recursive: true });
+  mkdirSync('docs/screenshots/phase-07/story', { recursive: true });
   await page.evaluate(() => { document.documentElement.style.scrollBehavior = 'auto'; });
   for (const c of chapters) {
     await page.locator(`#${c.id}`).evaluate(el => scrollTo(0, el.getBoundingClientRect().top + scrollY - parseFloat(document.documentElement.style.getPropertyValue('--narrative-bar-height') || '64')));
@@ -16,15 +16,17 @@ test('homepage leads to complete eight-chapter documentary and linked map', asyn
     await page.locator(`#${c.id} img`).evaluateAll(async imgs => { await Promise.all(imgs.map(img => ((img as HTMLImageElement).loading = 'eager', (img as HTMLImageElement).decode()))); });
     await page.waitForTimeout(1500);
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
-    await page.screenshot({ path: `docs/screenshots/phase-05-5/story/desktop-chapter-${c.number}.png` });
+    await page.screenshot({ path: `docs/screenshots/phase-07/story/desktop-chapter-${c.number}.png` });
   }
-  await page.screenshot({ path: 'docs/screenshots/phase-05-5/story/desktop-full.png', fullPage: true });
+  await page.evaluate(() => scrollTo({top:0,behavior:'instant'}));
+  await expect(page.locator('.narrative-status-bar')).toHaveAttribute('data-active-event','expedition-start');
+  await page.screenshot({ path: 'docs/screenshots/phase-07/story/desktop-full.png', fullPage: true });
   await expect(page.locator('.doc-ending')).toContainText('Twenty-eight people returned');
   await page.locator('.doc-ending h2').scrollIntoViewIfNeeded();
   const photoBounds = await page.locator('#after-a-century .doc-photograph').boundingBox();
   const endingBounds = await page.locator('.doc-ending').boundingBox();
   expect(photoBounds!.y + photoBounds!.height).toBeLessThanOrEqual(endingBounds!.y + 1);
-  await page.screenshot({ path: 'docs/screenshots/phase-05-5/story/desktop-ending.png' });
+  await page.screenshot({ path: 'docs/screenshots/phase-07/story/desktop-ending.png' });
   await page.goto('/en/story/#epilogue'); await page.getByRole('button', { name: 'Sources', exact: true }).click();
   await expect(page.locator('#doc-source-panel')).toContainText('Endurance is Found');
   await page.getByRole('button', { name: 'Close sources' }).click();
@@ -45,13 +47,16 @@ test('mobile reduced-motion story, image fallback and all chapters remain readab
     await page.locator(`#${c.id} img`).evaluateAll(async imgs => { await Promise.all(imgs.map(img => ((img as HTMLImageElement).loading = 'eager', (img as HTMLImageElement).decode()))); });
     await page.waitForTimeout(200);
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
-    await page.screenshot({ path: `docs/screenshots/phase-05-5/story/mobile-chapter-${c.number}.png` });
+    await page.screenshot({ path: `docs/screenshots/phase-07/story/mobile-chapter-${c.number}.png` });
   }
-  await page.screenshot({ path: 'docs/screenshots/phase-05-5/story/mobile-full.png', fullPage: true });
-  await page.route('**/images/documentary/winter-*.webp', route => route.abort());
-  await page.goto('/en/story/#the-long-winter');
-  await expect(page.locator('#the-long-winter [data-asset-state]')).toHaveAttribute('data-asset-state', 'placeholder');
-  await expect(page.locator('#the-long-winter .asset-placeholder')).toContainText('Photograph unavailable');
+  await page.evaluate(() => scrollTo({top:0,behavior:'instant'}));
+  await expect(page.locator('.narrative-status-bar')).toHaveAttribute('data-active-event','expedition-start');
+  await page.screenshot({ path: 'docs/screenshots/phase-07/story/mobile-full.png', fullPage: true });
+  await page.route('**/images/release/pack-ice-*.webp', route => route.abort());
+  await page.goto('/en/story/#trapped');
+  await page.locator('.environment-modern-pack-ice').scrollIntoViewIfNeeded();
+  await expect(page.locator('.environment-modern-pack-ice [data-asset-state]')).toHaveAttribute('data-asset-state', 'placeholder');
+  await expect(page.locator('.environment-modern-pack-ice .asset-placeholder')).toContainText('Photograph unavailable');
   await expect(page.locator('#the-long-winter .doc-narration')).toContainText('Frank Hurley');
 });
 test('slow photography does not block text, keyboard chapter navigation or sharing', async ({ page, context }) => {

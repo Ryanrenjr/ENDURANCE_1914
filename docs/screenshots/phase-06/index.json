@@ -1,0 +1,522 @@
+[
+  {
+    "file": "constrained-first-frame.png",
+    "dimensions": [
+      1440,
+      900
+    ],
+    "bytes": 94952
+  },
+  {
+    "file": "desktop-a-antarctica.png",
+    "dimensions": [
+      1440,
+      1000
+    ],
+    "bytes": 482323
+  },
+  {
+    "file": "desktop-a-globe.png",
+    "dimensions": [
+      1440,
+      1000
+    ],
+    "bytes": 608160
+  },
+  {
+    "file": "desktop-atlas-overview.png",
+    "dimensions": [
+      806,
+      801
+    ],
+    "bytes": 234554
+  },
+  {
+    "file": "desktop-b-ice.png",
+    "dimensions": [
+      1440,
+      1000
+    ],
+    "bytes": 825037
+  },
+  {
+    "file": "desktop-c-voyage-in-motion.png",
+    "dimensions": [
+      1440,
+      1000
+    ],
+    "bytes": 356372
+  },
+  {
+    "file": "desktop-c-voyage.png",
+    "dimensions": [
+      1440,
+      1000
+    ],
+    "bytes": 360200
+  },
+  {
+    "file": "desktop-d-descent.png",
+    "dimensions": [
+      1440,
+      1000
+    ],
+    "bytes": 106995
+  },
+  {
+    "file": "desktop-ending.png",
+    "dimensions": [
+      1440,
+      1000
+    ],
+    "bytes": 87773
+  },
+  {
+    "file": "desktop-explore.png",
+    "dimensions": [
+      1440,
+      1601
+    ],
+    "bytes": 386894
+  },
+  {
+    "file": "desktop-global-timeline.png",
+    "dimensions": [
+      1440,
+      1000
+    ],
+    "bytes": 744553
+  },
+  {
+    "file": "desktop-map-overview.png",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "bytes": 235702
+  },
+  {
+    "file": "desktop-party-3-3-and-22.png",
+    "dimensions": [
+      1440,
+      1000
+    ],
+    "bytes": 94467
+  },
+  {
+    "file": "desktop-party-6-and-22.png",
+    "dimensions": [
+      1440,
+      1000
+    ],
+    "bytes": 193734
+  },
+  {
+    "file": "desktop-party-all-survived.png",
+    "dimensions": [
+      1440,
+      1000
+    ],
+    "bytes": 341604
+  },
+  {
+    "file": "desktop-party-split-detail.png",
+    "dimensions": [
+      1440,
+      1000
+    ],
+    "bytes": 313287
+  },
+  {
+    "file": "desktop-plan-comparison.png",
+    "dimensions": [
+      1440,
+      1000
+    ],
+    "bytes": 331455
+  },
+  {
+    "file": "desktop-separate-epilogue.png",
+    "dimensions": [
+      1440,
+      1000
+    ],
+    "bytes": 136010
+  },
+  {
+    "file": "home-regression/desktop-full.png",
+    "dimensions": [
+      1440,
+      5519
+    ],
+    "bytes": 2623684
+  },
+  {
+    "file": "home-regression/desktop-native-full.png",
+    "dimensions": [
+      1440,
+      7819
+    ],
+    "bytes": 2284201
+  },
+  {
+    "file": "home-regression/desktop-scene-1.png",
+    "dimensions": [
+      1440,
+      1000
+    ],
+    "bytes": 1495919
+  },
+  {
+    "file": "home-regression/desktop-scene-2.png",
+    "dimensions": [
+      1440,
+      1000
+    ],
+    "bytes": 460466
+  },
+  {
+    "file": "home-regression/desktop-scene-3.png",
+    "dimensions": [
+      1440,
+      1000
+    ],
+    "bytes": 779304
+  },
+  {
+    "file": "home-regression/desktop-scene-4.png",
+    "dimensions": [
+      1440,
+      1000
+    ],
+    "bytes": 52848
+  },
+  {
+    "file": "home-regression/desktop-scene-5.png",
+    "dimensions": [
+      1440,
+      1000
+    ],
+    "bytes": 239001
+  },
+  {
+    "file": "home-regression/mobile-compact-human.png",
+    "dimensions": [
+      375,
+      667
+    ],
+    "bytes": 27903
+  },
+  {
+    "file": "home-regression/mobile-full.png",
+    "dimensions": [
+      390,
+      4875
+    ],
+    "bytes": 902060
+  },
+  {
+    "file": "home-regression/mobile-opening-motion.png",
+    "dimensions": [
+      390,
+      844
+    ],
+    "bytes": 360792
+  },
+  {
+    "file": "home-regression/mobile-scene-1.png",
+    "dimensions": [
+      390,
+      844
+    ],
+    "bytes": 294036
+  },
+  {
+    "file": "home-regression/mobile-scene-2.png",
+    "dimensions": [
+      390,
+      844
+    ],
+    "bytes": 151951
+  },
+  {
+    "file": "home-regression/mobile-scene-3.png",
+    "dimensions": [
+      390,
+      844
+    ],
+    "bytes": 239156
+  },
+  {
+    "file": "home-regression/mobile-scene-4.png",
+    "dimensions": [
+      390,
+      844
+    ],
+    "bytes": 32882
+  },
+  {
+    "file": "home-regression/mobile-scene-5.png",
+    "dimensions": [
+      390,
+      844
+    ],
+    "bytes": 103235
+  },
+  {
+    "file": "local-first-frame.png",
+    "dimensions": [
+      1440,
+      900
+    ],
+    "bytes": 97401
+  },
+  {
+    "file": "mobile-a-globe.png",
+    "dimensions": [
+      390,
+      844
+    ],
+    "bytes": 203889
+  },
+  {
+    "file": "mobile-atlas-overview.png",
+    "dimensions": [
+      352,
+      592
+    ],
+    "bytes": 114882
+  },
+  {
+    "file": "mobile-b-ice.png",
+    "dimensions": [
+      390,
+      844
+    ],
+    "bytes": 289555
+  },
+  {
+    "file": "mobile-c-voyage.png",
+    "dimensions": [
+      390,
+      844
+    ],
+    "bytes": 122085
+  },
+  {
+    "file": "mobile-d-descent.png",
+    "dimensions": [
+      390,
+      844
+    ],
+    "bytes": 70113
+  },
+  {
+    "file": "mobile-expanded-timeline.png",
+    "dimensions": [
+      390,
+      844
+    ],
+    "bytes": 66499
+  },
+  {
+    "file": "mobile-explore.png",
+    "dimensions": [
+      390,
+      2404
+    ],
+    "bytes": 165834
+  },
+  {
+    "file": "mobile-map-overview.png",
+    "dimensions": [
+      390,
+      844
+    ],
+    "bytes": 104996
+  },
+  {
+    "file": "mobile-modern-georgia-rights.png",
+    "dimensions": [
+      390,
+      844
+    ],
+    "bytes": 260922
+  },
+  {
+    "file": "mobile-party-6-and-22.png",
+    "dimensions": [
+      390,
+      844
+    ],
+    "bytes": 58528
+  },
+  {
+    "file": "mobile-party-split-detail.png",
+    "dimensions": [
+      390,
+      844
+    ],
+    "bytes": 82951
+  },
+  {
+    "file": "mobile-plan-comparison.png",
+    "dimensions": [
+      390,
+      844
+    ],
+    "bytes": 149269
+  },
+  {
+    "file": "story/desktop-chapter-1.png",
+    "dimensions": [
+      1440,
+      1000
+    ],
+    "bytes": 249702
+  },
+  {
+    "file": "story/desktop-chapter-2.png",
+    "dimensions": [
+      1440,
+      1000
+    ],
+    "bytes": 957729
+  },
+  {
+    "file": "story/desktop-chapter-3.png",
+    "dimensions": [
+      1440,
+      1000
+    ],
+    "bytes": 296429
+  },
+  {
+    "file": "story/desktop-chapter-4.png",
+    "dimensions": [
+      1440,
+      1000
+    ],
+    "bytes": 224554
+  },
+  {
+    "file": "story/desktop-chapter-5.png",
+    "dimensions": [
+      1440,
+      1000
+    ],
+    "bytes": 752456
+  },
+  {
+    "file": "story/desktop-chapter-6.png",
+    "dimensions": [
+      1440,
+      1000
+    ],
+    "bytes": 201319
+  },
+  {
+    "file": "story/desktop-chapter-7.png",
+    "dimensions": [
+      1440,
+      1000
+    ],
+    "bytes": 196201
+  },
+  {
+    "file": "story/desktop-chapter-8.png",
+    "dimensions": [
+      1440,
+      1000
+    ],
+    "bytes": 339281
+  },
+  {
+    "file": "story/desktop-ending.png",
+    "dimensions": [
+      1440,
+      1000
+    ],
+    "bytes": 87773
+  },
+  {
+    "file": "story/desktop-full.png",
+    "dimensions": [
+      1440,
+      30506
+    ],
+    "bytes": 13291602
+  },
+  {
+    "file": "story/mobile-chapter-1.png",
+    "dimensions": [
+      390,
+      844
+    ],
+    "bytes": 134048
+  },
+  {
+    "file": "story/mobile-chapter-2.png",
+    "dimensions": [
+      390,
+      844
+    ],
+    "bytes": 178644
+  },
+  {
+    "file": "story/mobile-chapter-3.png",
+    "dimensions": [
+      390,
+      844
+    ],
+    "bytes": 156396
+  },
+  {
+    "file": "story/mobile-chapter-4.png",
+    "dimensions": [
+      390,
+      844
+    ],
+    "bytes": 95792
+  },
+  {
+    "file": "story/mobile-chapter-5.png",
+    "dimensions": [
+      390,
+      844
+    ],
+    "bytes": 178034
+  },
+  {
+    "file": "story/mobile-chapter-6.png",
+    "dimensions": [
+      390,
+      844
+    ],
+    "bytes": 95946
+  },
+  {
+    "file": "story/mobile-chapter-7.png",
+    "dimensions": [
+      390,
+      844
+    ],
+    "bytes": 69714
+  },
+  {
+    "file": "story/mobile-chapter-8.png",
+    "dimensions": [
+      390,
+      844
+    ],
+    "bytes": 66937
+  },
+  {
+    "file": "story/mobile-full.png",
+    "dimensions": [
+      390,
+      24526
+    ],
+    "bytes": 4203244
+  }
+]

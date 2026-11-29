@@ -16,3 +16,14 @@ research/data/*
 # Phase 03B outputs contain licence-unconfirmed derived coordinates/plots.
 research/notebooks/02_data_processing_and_quality.ipynb
 research/notebooks/03_historical_position_verification.ipynb
+research/notebooks/*.ipynb
+!research/notebooks/*.template.ipynb
+# Release source contains manifests, not large or region-restricted capture binaries.
+docs/recordings/**/*.webm
+docs/recordings/**/*.mp4
+docs/screenshots/**/*.png
+docs/screenshots/**/*.jpg
+docs/screenshots/**/*.jpeg
+docs/screenshots/**/*.webp
+docs/screenshots/**/*.avif
+.vercel/

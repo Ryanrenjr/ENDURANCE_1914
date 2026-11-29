@@ -1,0 +1,53 @@
+{
+  "id": "natural-earth-gray-relief",
+  "category": "geography",
+  "author": "Tom Patterson / Nathaniel Vaughn Kelso / Natural Earth contributors",
+  "sourceUrl": "https://www.naturalearthdata.com/downloads/50m-raster-data/50m-gray-earth/",
+  "downloadUrl": "https://naciscdn.org/naturalearth/50m/raster/GRAY_50M_SR_OB.zip",
+  "coastDownloadUrl": "https://naciscdn.org/naturalearth/50m/physical/ne_50m_land.zip",
+  "license": "Public domain; redistribution and modification permitted",
+  "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/",
+  "authenticity": "Modern generalized shaded relief and CleanTOPO2 ocean-bottom portrayal; not satellite photography, 1915 ice or navigational bathymetry",
+  "observationDate": null,
+  "version": "3.2.0 raster; 50m land version from archive README",
+  "verification": "verified",
+  "originalSha256": "6b8a8bfb88da1a2f501019d81894f9fbbc3fb48e02e4bba9de4842fb032defb2",
+  "archiveSha256": "60da5a9845131f0f74e5bd36a904957143bb2faccb9d01cbbb4a1651317df397",
+  "coastSha256": "0b8e670cf80dce9cbebe2a193bc44ba5602758c22e1fa603980553646d7ff162",
+  "processing": "Modern cartographic tint by real land mask; inverse projection with bilinear resampling. No synthesis of historical conditions.",
+  "retrievedAt": "2026-11-29",
+  "outputs": [
+    {
+      "src": "/images/geography/polar-relief-2048.webp",
+      "projection": "EPSG:3031",
+      "extent": [
+        -6000000,
+        -6000000,
+        6000000,
+        6000000
+      ],
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "bytes": 81748,
+      "sha256": "b014768982cbf13c501fd54c60660d35551883cd13f1529eb84eb78195194bab"
+    },
+    {
+      "src": "/images/geography/world-relief-2048.webp",
+      "projection": "EPSG:3857",
+      "extent": [
+        -20037508.342789244,
+        -20037508.342789244,
+        20037508.342789244,
+        20037508.342789244
+      ],
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "bytes": 226096,
+      "sha256": "2a8041384e66818e5812b296ce07abbf65740d2a8ea3c845640811bfac4eb5dc"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # ENDURANCE 1914 · Agent contract
 
-- Scope: Phase 05.5 Public Documentary Edition is the active product track. Prioritize narrative clarity, real-calendar chronology, geography and the 28-person party. Homepage architecture stays frozen; add the overview at Story opening. Scientific Research Edition (03C1/03C2/03C3) remains paused; preserve all research artifacts and standards.
+- Scope: Phase 07 Public Beta Preparation. Only final local fixes, copyright/publication isolation, release configuration, tests, Chinese promotional capture and a local RC commit. Homepage composition and interaction architecture stay frozen. Scientific Research Edition remains paused; preserve all research artifacts and standards.
 - Preserve existing work; inspect before editing. Use TypeScript strict, App Router, small typed modules and static data.
 - Map is the primary visual. Use the documented tokens; avoid dashboard cards, neon and gratuitous animation.
 - All historical/scientific records require provenance, evidence category, verification and rights status. Never invent coordinates, quotations or photo credits. Mark unknowns `unverified` or `placeholder`.
@@ -11,7 +11,7 @@
 - Python research is isolated from npm. Do not commit raw large datasets, runtimes, secrets or generated build output.
 - Before finishing run lint, typecheck, tests and production build. Report blocked checks honestly. Record significant choices in docs/ARCHITECTURE.md.
 - Chapter reading progress, historical date/range and local visual controls are separate. Public Story/Explore state is selected by a single event ID. Keep 2022 outside the 1914–1916 calendar axis. Date ranges and absent paths must remain explicit; local ice/depth controls never change history.
-- Stop after Phase 05.5. No deployment, remote push or scientific trajectory reconstruction. Retain the existing account-free Three.js globe and OpenLayers fallback. Public schematic connections and ice/depth illustrations must be visibly labelled; never publish uncleared research coordinates.
+- Stop after Phase 07, pending deployment approval. A local RC commit is authorized; do not deploy, push, or rewrite Git history. Retain the existing account-free Three.js globe and OpenLayers fallback. Public schematic connections and ice/depth illustrations must be visibly labelled; never publish uncleared research coordinates. Modern terrain is cartographic context, never 1915 sea ice. The 2022 epilogue has no live 1916 party state. Unconfirmed target-region imagery must not ship in public/ or recordings cleared for promotion; use source links. Keep large captures local and preserve earlier evidence without publishing it.
 
 <!-- BEGIN:nextjs-agent-rules -->
 

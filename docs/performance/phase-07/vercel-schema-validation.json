@@ -1,0 +1,14 @@
+{
+  "checkedAt": "2026-11-29",
+  "source": "https://openapi.vercel.sh/vercel.json",
+  "schemaMetaValidation": {
+    "message": "Upstream optional schema branch fails its own meta-schema; configuration-specific validation continues without changing the schema.",
+    "path": [
+      "properties",
+      "experimentalServicesV2",
+      "additionalProperties"
+    ]
+  },
+  "configurationErrors": [],
+  "configurationPass": true
+}

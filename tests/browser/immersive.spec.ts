@@ -1,6 +1,6 @@
 import { test, expect } from '@playwright/test';
 import { mkdirSync, writeFileSync } from 'node:fs';
-const folder = 'docs/screenshots/phase-05-5';
+const folder = 'docs/screenshots/phase-07';
 test('desktop four experiences render, respond and preserve the story ending', async ({ page }) => {
   test.setTimeout(90000); mkdirSync(folder, { recursive: true });
   const errors: string[] = []; page.on('pageerror', e => errors.push(e.message));
@@ -72,9 +72,10 @@ test('WebGL and texture failure fall back to real two-dimensional geography', as
     } as typeof HTMLCanvasElement.prototype.getContext;
   });
   await page.goto('/en/story/#journey-to-antarctica');
-  await page.locator('#journey-to-antarctica').scrollIntoViewIfNeeded();
+  await page.evaluate(() => document.fonts.ready);
+  await page.locator('#journey-to-antarctica').evaluate(el => scrollTo({top: el.getBoundingClientRect().top + scrollY - parseFloat(document.documentElement.style.getPropertyValue('--narrative-bar-height')), behavior: 'instant'}));
   await expect(page.locator('[data-globe-state]')).toHaveAttribute('data-globe-state', 'fallback');
-  await expect(page.locator('.globe-flat canvas')).toBeVisible();
+  await expect(page.locator('.globe-flat canvas').first()).toBeVisible();
   await page.getByRole('button', { name: 'Sources', exact: true }).click(); await expect(page.locator('#doc-source-panel')).toContainText('South');
 });
 test('short mobile viewports keep controls and source labels in frame', async ({ page }) => {
@@ -90,13 +91,13 @@ test('short mobile viewports keep controls and source labels in frame', async ({
 test('texture network error keeps Story readable and falls back', async ({ page }) => {
   await page.route('**/images/earth/*.webp', route => route.abort());
   await page.goto('/en/story/#journey-to-antarctica'); await expect(page.locator('[data-globe-state]')).toHaveAttribute('data-globe-state', 'fallback');
-  await expect(page.locator('h1')).toHaveText('Into the Unknown'); await expect(page.locator('.globe-flat canvas')).toBeVisible();
+  await expect(page.locator('h1')).toHaveText('Into the Unknown'); await expect(page.locator('.globe-flat canvas').first()).toBeVisible();
 });
 test('low-capability devices skip three-dimensional texture loading', async ({ page }) => {
   await page.addInitScript(() => Object.defineProperty(navigator, 'hardwareConcurrency', { get: () => 2 }));
   let textureRequests = 0; page.on('request', r => { if (r.url().includes('blue-marble-2048')) textureRequests++; });
   await page.goto('/en/story/#journey-to-antarctica'); await expect(page.locator('[data-globe-state]')).toHaveAttribute('data-globe-state', 'fallback');
-  await expect(page.locator('.globe-flat canvas')).toBeVisible(); expect(textureRequests).toBe(0);
+  await expect(page.locator('.globe-flat canvas').first()).toBeVisible(); expect(textureRequests).toBe(0);
 });
 test('Explore event playback, place selection, map options and return to story', async ({ page }) => {
   test.setTimeout(60000); await page.setViewportSize({ width: 1440, height: 1000 }); await page.goto('/en/explore/');

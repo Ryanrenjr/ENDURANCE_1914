@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "assets": [
     {
       "id": "polar-photograph",
@@ -62,9 +62,6 @@
       "license": "Public domain Australia and USA per Commons; acknowledge Mitchell Library, State Library of NSW",
       "authenticity": "Historical colour photography / original Paget plate",
       "verification": "verified",
-      "src": "/images/historical/endurance-1400.webp",
-      "mobileSrc": "/images/historical/endurance-700.webp",
-      "srcSet": "/images/historical/endurance-700.webp 700w, /images/historical/endurance-1400.webp 1400w, /images/historical/endurance-2200.webp 2200w",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Endurance_under_full_sail_Frank_Hurley_State_Library_NSW_a090012h.jpg",
       "width": 2828,
       "height": 3912,
@@ -101,7 +98,9 @@
           ],
           "bytes": 1694360
         }
-      ]
+      ],
+      "publicationStatus": "external-only",
+      "publicationDecision": "Target-region republication not confirmed; source link only in global Beta and promotional recordings"
     },
     {
       "id": "satellite",
@@ -169,9 +168,6 @@
     {
       "id": "elephant-island-party",
       "category": "historical",
-      "src": "/images/historical/elephant-island-1348.webp",
-      "mobileSrc": "/images/historical/elephant-island-700.webp",
-      "srcSet": "/images/historical/elephant-island-700.webp 700w, /images/historical/elephant-island-1348.webp 1348w",
       "alt": "Endurance expedition members on Elephant Island, 10 May 1916; not the full 28-person party",
       "author": "Frank Hurley",
       "collection": "Source reproduction: James Caird Society via Wikimedia Commons",
@@ -207,97 +203,9 @@
           ],
           "bytes": 167268
         }
-      ]
-    },
-    {
-      "id": "hero-alternative-b",
-      "category": "cinematic",
-      "src": "/images/cinematic/alternative-b-1200.webp",
-      "alt": "Modern Antarctic landscape candidate b",
-      "author": "DD Wido",
-      "date": "Published 2025-12-17; capture date unverified",
-      "license": "Unsplash License",
-      "sourceUrl": "https://unsplash.com/photos/snow-covered-mountains-and-icebergs-in-the-ocean-bu183EEgaVY",
-      "licenseUrl": "https://unsplash.com/license",
-      "originalDownloadUrl": "https://images.unsplash.com/photo-1765936153040-880a183bd592",
-      "originalDimensions": [
-        3785,
-        2326
       ],
-      "originalSha256": "2e3afd5abf3422c7453f6767e1e02e52b41fd3f6b9a20d8785b23007ecebb851",
-      "outputs": [
-        {
-          "file": "public/images/cinematic/alternative-b-1200.webp",
-          "dimensions": [
-            1200,
-            737
-          ],
-          "bytes": 76218
-        }
-      ],
-      "authenticity": "Modern photography / review alternative",
-      "verification": "verified",
-      "reviewOnly": true
-    },
-    {
-      "id": "hero-alternative-c",
-      "category": "cinematic",
-      "src": "/images/cinematic/alternative-c-1200.webp",
-      "alt": "Modern Antarctic landscape candidate c",
-      "author": "Matthew Stephenson",
-      "date": "Published 2025-04-22; capture date unverified",
-      "license": "Unsplash License",
-      "sourceUrl": "https://unsplash.com/photos/a-massive-iceberg-floats-in-the-ocean-IXN9JARdjhY",
-      "licenseUrl": "https://unsplash.com/license",
-      "originalDownloadUrl": "https://images.unsplash.com/photo-1745282278287-dfd16c049198",
-      "originalDimensions": [
-        4594,
-        3063
-      ],
-      "originalSha256": "324e0d526f69a2d1eb35cefef3ec20e6e6a364a5c97a0ef5fdfa44b6e92b09b1",
-      "outputs": [
-        {
-          "file": "public/images/cinematic/alternative-c-1200.webp",
-          "dimensions": [
-            1200,
-            800
-          ],
-          "bytes": 80462
-        }
-      ],
-      "authenticity": "Modern photography / review alternative",
-      "verification": "verified",
-      "reviewOnly": true
-    },
-    {
-      "id": "hero-alternative-d",
-      "category": "cinematic",
-      "src": "/images/cinematic/alternative-d-1200.webp",
-      "alt": "Modern Antarctic landscape candidate d",
-      "author": "Matthew Stephenson",
-      "date": "Published 2025-04-24; capture date unverified",
-      "license": "Unsplash License",
-      "sourceUrl": "https://unsplash.com/photos/iceberg-floats-in-the-cold-dark-ocean-water-fqYZdYo1NgI",
-      "licenseUrl": "https://unsplash.com/license",
-      "originalDownloadUrl": "https://images.unsplash.com/photo-1745512784210-d40da9abe158",
-      "originalDimensions": [
-        6351,
-        4234
-      ],
-      "originalSha256": "59d10ae2ca55de63977e606dadde0cbd5bbefd28aacbe1d904e582d45fa5e170",
-      "outputs": [
-        {
-          "file": "public/images/cinematic/alternative-d-1200.webp",
-          "dimensions": [
-            1200,
-            800
-          ],
-          "bytes": 74682
-        }
-      ],
-      "authenticity": "Modern photography / review alternative",
-      "verification": "verified",
-      "reviewOnly": true
+      "publicationStatus": "external-only",
+      "publicationDecision": "Target-region republication not confirmed; source link only in global Beta and promotional recordings"
     }
   ],
   "reviewDate": "2026-11-28",
@@ -319,5 +227,14 @@
       "defaultEnabled": false,
       "reason": "No licensed audio supplied; NASA candidate original aircraft sound not used"
     }
+  },
+  "releaseCandidate": {
+    "phase": "07",
+    "photographyManifest": "/data/release-photographs.json",
+    "terrainManifest": "/data/terrain-assets.json",
+    "fontsManifest": "/data/font-assets.json",
+    "localizedCaptions": "/data/photo-locales.json",
+    "rightsReport": "/data/publication-rights.json",
+    "globalHistoricalRights": "Historical images excluded from shipped files; source records linked externally"
   }
 }

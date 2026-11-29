@@ -1,0 +1,365 @@
+{
+  "target": "Global-access Public Beta; unconfirmed historical images excluded",
+  "records": [
+    {
+      "id": "polar-photograph",
+      "category": "cinematic",
+      "author": "Matthew Stephenson",
+      "sourceUrl": "https://unsplash.com/photos/a-large-iceberg-floats-on-a-dark-cloudy-day-k7QeY11OHks",
+      "license": "Unsplash License",
+      "requiredAttribution": "Matthew Stephenson /  / source, title, date and licence",
+      "websiteDisplay": "permitted-with-conditions",
+      "socialVideo": "permitted-with-recorded-conditions",
+      "territorialScope": "Unsplash licence terms",
+      "reviewedAt": "2026-11-29",
+      "publicationStatus": "display",
+      "sourceDate": "Published 2025-04-24; capture date unverified",
+      "shippedImageFiles": [
+        "public/images/cinematic/iceberg-1000.webp",
+        "public/images/cinematic/iceberg-1600.webp",
+        "public/images/cinematic/iceberg-2400.webp"
+      ]
+    },
+    {
+      "id": "endurance-photo",
+      "category": "historical",
+      "author": "Frank Hurley",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Endurance_under_full_sail_Frank_Hurley_State_Library_NSW_a090012h.jpg",
+      "license": "Public domain Australia and USA per Commons; acknowledge Mitchell Library, State Library of NSW",
+      "requiredAttribution": "Frank Hurley / Mitchell Library, State Library of New South Wales / ON 26-12 / a090012h / source, title, date and licence",
+      "websiteDisplay": "external-link-only",
+      "socialVideo": "excluded",
+      "territorialScope": "Australia/US evidence only; other territories unresolved, so no republication",
+      "reviewedAt": "2026-11-29",
+      "publicationStatus": "external-only",
+      "sourceDate": "1915; exact day unverified",
+      "shippedImageFiles": []
+    },
+    {
+      "id": "satellite",
+      "category": "satellite",
+      "author": "NASA/JPL",
+      "sourceUrl": "https://science.nasa.gov/photojournal/space-radar-image-of-weddell-sea-ice/",
+      "license": "NASA media usage guidelines / factual educational use; credit NASA/JPL; no endorsement",
+      "requiredAttribution": "NASA/JPL /  / source, title, date and licence",
+      "websiteDisplay": "permitted-with-conditions",
+      "socialVideo": "permitted-with-recorded-conditions",
+      "territorialScope": "NASA informational/editorial usage conditions; no endorsement",
+      "reviewedAt": "2026-11-29",
+      "publicationStatus": "display",
+      "sourceDate": "Observed 1994-10-03; added to Photojournal 1999-04-15",
+      "shippedImageFiles": [
+        "public/images/satellite/weddell-radar-1000.webp",
+        "public/images/satellite/weddell-radar-2000.webp",
+        "public/images/satellite/weddell-radar-3500.webp"
+      ]
+    },
+    {
+      "id": "natural-earth",
+      "category": "geography",
+      "author": "Natural Earth contributors",
+      "sourceUrl": "https://www.naturalearthdata.com/about/terms-of-use/",
+      "license": "Public domain",
+      "requiredAttribution": "Natural Earth contributors /  / source, title, date and licence",
+      "websiteDisplay": "permitted-with-conditions",
+      "socialVideo": "permitted-with-recorded-conditions",
+      "territorialScope": "Natural Earth public domain",
+      "reviewedAt": "2026-11-29",
+      "publicationStatus": "display",
+      "sourceDate": "Dataset date unverified; retrieved 2026-11-28",
+      "shippedImageFiles": []
+    },
+    {
+      "id": "elephant-island-party",
+      "category": "historical",
+      "author": "Frank Hurley",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elephant_island_party.jpg",
+      "license": "Public domain Australia per Commons; first published Australia 1918 per source; pre-1931 publication in USA",
+      "requiredAttribution": "Frank Hurley / Source reproduction: James Caird Society via Wikimedia Commons / source, title, date and licence",
+      "websiteDisplay": "external-link-only",
+      "socialVideo": "excluded",
+      "territorialScope": "Australia/US evidence only; other territories unresolved, so no republication",
+      "reviewedAt": "2026-11-29",
+      "publicationStatus": "external-only",
+      "sourceDate": "1916-05-10 per source record",
+      "shippedImageFiles": []
+    },
+    {
+      "id": "winter",
+      "category": "historical",
+      "author": "Frank Hurley",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Endurance_night_1915_SLNSW.jpg",
+      "license": "Public domain per Commons (Australian historical photograph and US publication status); acknowledge State Library of NSW",
+      "requiredAttribution": "Frank Hurley / State Library of New South Wales / Wikimedia Commons / source, title, date and licence",
+      "websiteDisplay": "external-link-only",
+      "socialVideo": "excluded",
+      "territorialScope": "Australia/US evidence only; other territories unresolved, so no republication",
+      "reviewedAt": "2026-11-29",
+      "publicationStatus": "external-only",
+      "sourceDate": "1915",
+      "shippedImageFiles": []
+    },
+    {
+      "id": "wreck",
+      "category": "historical",
+      "author": "Frank Hurley",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Endurance_Final_Sinking.jpg",
+      "license": "Public domain per Commons (Australian historical photograph and US publication status); acknowledge State Library of NSW",
+      "requiredAttribution": "Frank Hurley / State Library of New South Wales / Wikimedia Commons / source, title, date and licence",
+      "websiteDisplay": "external-link-only",
+      "socialVideo": "excluded",
+      "territorialScope": "Australia/US evidence only; other territories unresolved, so no republication",
+      "reviewedAt": "2026-11-29",
+      "publicationStatus": "external-only",
+      "sourceDate": "1915-11",
+      "shippedImageFiles": []
+    },
+    {
+      "id": "departure",
+      "category": "historical",
+      "author": "Frank Hurley",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elephant_Island_party_waving_goodbye_to_James_Caird_state_library_nsw_a423041h.jpg",
+      "license": "Public domain per Commons (Australian historical photograph and US publication status); acknowledge State Library of NSW",
+      "requiredAttribution": "Frank Hurley / State Library of New South Wales / Wikimedia Commons / source, title, date and licence",
+      "websiteDisplay": "external-link-only",
+      "socialVideo": "excluded",
+      "territorialScope": "Australia/US evidence only; other territories unresolved, so no republication",
+      "reviewedAt": "2026-11-29",
+      "publicationStatus": "external-only",
+      "sourceDate": "1916-04-24 per source record",
+      "shippedImageFiles": []
+    },
+    {
+      "id": "rescue",
+      "category": "historical",
+      "author": "Frank Hurley",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elephant_Isle_party_being_rescued_by_the_tug_Yelcho.jpg",
+      "license": "Public domain per Commons (Australian historical photograph and US publication status); acknowledge State Library of NSW",
+      "requiredAttribution": "Frank Hurley / State Library of New South Wales / Wikimedia Commons / source, title, date and licence",
+      "websiteDisplay": "external-link-only",
+      "socialVideo": "excluded",
+      "territorialScope": "Australia/US evidence only; other territories unresolved, so no republication",
+      "reviewedAt": "2026-11-29",
+      "publicationStatus": "external-only",
+      "sourceDate": "1916",
+      "shippedImageFiles": []
+    },
+    {
+      "id": "modern-south-georgia",
+      "category": "cinematic",
+      "author": "Liam Quinn from Canada",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:South_Georgia%27s_south-east_coast_(5895288331).jpg",
+      "license": "CC BY-SA 2.0; resized WebP derivatives remain under the same licence",
+      "requiredAttribution": "Liam Quinn from Canada / Photographer’s original / Wikimedia Commons / source, title, date and licence",
+      "websiteDisplay": "permitted-with-conditions",
+      "socialVideo": "ShareAlike-and-credit-required",
+      "territorialScope": "Worldwide licence grant subject to conditions",
+      "reviewedAt": "2026-11-29",
+      "publicationStatus": "display",
+      "sourceDate": "2011-01-19",
+      "shippedImageFiles": [
+        "public/images/release/south-georgia-800.webp",
+        "public/images/release/south-georgia-1600.webp",
+        "public/images/release/south-georgia-2400.webp"
+      ]
+    },
+    {
+      "id": "modern-elephant",
+      "category": "cinematic",
+      "author": "Liam Quinn from Canada",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chinstrap_Penguins_dot_the_landscape_at_Point_Wild,_Elephant_Island_(6019007901).jpg",
+      "license": "CC BY-SA 2.0; resized WebP derivatives remain under the same licence",
+      "requiredAttribution": "Liam Quinn from Canada / Photographer’s original / Wikimedia Commons / source, title, date and licence",
+      "websiteDisplay": "permitted-with-conditions",
+      "socialVideo": "ShareAlike-and-credit-required",
+      "territorialScope": "Worldwide licence grant subject to conditions",
+      "reviewedAt": "2026-11-29",
+      "publicationStatus": "display",
+      "sourceDate": "2011-01-22",
+      "shippedImageFiles": [
+        "public/images/release/elephant-800.webp",
+        "public/images/release/elephant-1600.webp",
+        "public/images/release/elephant-2400.webp"
+      ]
+    },
+    {
+      "id": "modern-pack-ice",
+      "category": "satellite",
+      "author": "Coordenação-Geral de Observação da Terra/INPE",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Weddell_Sea,_Antartica.jpg",
+      "license": "CC BY-SA 2.0; resized WebP derivatives remain under the same licence",
+      "requiredAttribution": "Coordenação-Geral de Observação da Terra/INPE / CBERS-4 / Oton Barros / INPE / source, title, date and licence",
+      "websiteDisplay": "permitted-with-conditions",
+      "socialVideo": "ShareAlike-and-credit-required",
+      "territorialScope": "Worldwide licence grant subject to conditions",
+      "reviewedAt": "2026-11-29",
+      "publicationStatus": "display",
+      "sourceDate": "2019-12; source describes 13 December scene and 17 December publication",
+      "shippedImageFiles": [
+        "public/images/release/pack-ice-800.webp",
+        "public/images/release/pack-ice-1600.webp",
+        "public/images/release/pack-ice-2400.webp"
+      ]
+    },
+    {
+      "id": "blue-marble-200407",
+      "category": "satellite",
+      "author": "Reto Stöckli / NASA Earth Observatory",
+      "sourceUrl": "https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/base-map/",
+      "license": "NASA media usage guidelines: educational/informational use, no endorsement; source credit retained",
+      "requiredAttribution": "NASA Earth Observatory / Reto Stöckli / July 2004 Blue Marble monthly composite; not 1915 ice",
+      "websiteDisplay": "permitted-informational",
+      "socialVideo": "permitted-editorial-no-endorsement",
+      "territorialScope": "NASA usage conditions; third-party assets and branding excluded",
+      "reviewedAt": "2026-11-29",
+      "shippedImageFiles": [
+        "public/images/earth/blue-marble-2048.webp"
+      ]
+    },
+    {
+      "id": "natural-earth-gray-relief",
+      "category": "geography",
+      "author": "Tom Patterson / Nathaniel Vaughn Kelso / Natural Earth contributors",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/50m-raster-data/50m-gray-earth/",
+      "license": "Public domain; redistribution and modification permitted",
+      "requiredAttribution": "Natural Earth / CleanTOPO2 · modern generalized relief, not 1915 ice",
+      "websiteDisplay": "permitted",
+      "socialVideo": "permitted",
+      "territorialScope": "Public domain per Natural Earth",
+      "reviewedAt": "2026-11-29",
+      "shippedImageFiles": [
+        "public/images/geography/polar-relief-2048.webp",
+        "public/images/geography/world-relief-2048.webp"
+      ]
+    },
+    {
+      "id": "cormorantgaramond",
+      "category": "font",
+      "author": "Cormorant Project Authors (copyright 2015)",
+      "sourceUrl": "https://github.com/google/fonts/tree/main/ofl/cormorantgaramond",
+      "license": "SIL Open Font License 1.1",
+      "requiredAttribution": "/licenses/fonts/cormorantgaramond-OFL.txt; modified subsets renamed",
+      "websiteDisplay": "permitted",
+      "socialVideo": "permitted-rendered-output",
+      "territorialScope": "SIL OFL 1.1 worldwide; font redistribution terms retained",
+      "reviewedAt": "2026-11-29",
+      "shippedImageFiles": [
+        "public/fonts/serif-latin.woff2"
+      ]
+    },
+    {
+      "id": "inter",
+      "category": "font",
+      "author": "Inter Project Authors (copyright 2020)",
+      "sourceUrl": "https://github.com/google/fonts/tree/main/ofl/inter",
+      "license": "SIL Open Font License 1.1",
+      "requiredAttribution": "/licenses/fonts/inter-OFL.txt; modified subsets renamed",
+      "websiteDisplay": "permitted",
+      "socialVideo": "permitted-rendered-output",
+      "territorialScope": "SIL OFL 1.1 worldwide; font redistribution terms retained",
+      "reviewedAt": "2026-11-29",
+      "shippedImageFiles": [
+        "public/fonts/sans-latin.woff2"
+      ]
+    },
+    {
+      "id": "notoserifsc",
+      "category": "font",
+      "author": "Google Inc. (copyright 2012)",
+      "sourceUrl": "https://github.com/google/fonts/tree/main/ofl/notoserifsc",
+      "license": "SIL Open Font License 1.1",
+      "requiredAttribution": "/licenses/fonts/notoserifsc-OFL.txt; modified subsets renamed",
+      "websiteDisplay": "permitted",
+      "socialVideo": "permitted-rendered-output",
+      "territorialScope": "SIL OFL 1.1 worldwide; font redistribution terms retained",
+      "reviewedAt": "2026-11-29",
+      "shippedImageFiles": [
+        "public/fonts/serif-sc.woff2"
+      ]
+    },
+    {
+      "id": "ibmplexmono",
+      "category": "font",
+      "author": "IBM Corp. (copyright 2017)",
+      "sourceUrl": "https://github.com/google/fonts/tree/main/ofl/ibmplexmono",
+      "license": "SIL Open Font License 1.1",
+      "requiredAttribution": "/licenses/fonts/ibmplexmono-OFL.txt; modified subsets renamed",
+      "websiteDisplay": "permitted",
+      "socialVideo": "permitted-rendered-output",
+      "territorialScope": "SIL OFL 1.1 worldwide; font redistribution terms retained",
+      "reviewedAt": "2026-11-29",
+      "shippedImageFiles": [
+        "public/fonts/mono-latin.woff2"
+      ]
+    },
+    {
+      "id": "modern-place-references",
+      "category": "geography",
+      "author": "Wikidata contributors",
+      "sourceUrl": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "license": "CC0",
+      "requiredAttribution": "Wikidata references retained per location",
+      "websiteDisplay": "permitted",
+      "socialVideo": "permitted",
+      "territorialScope": "CC0 public-domain dedication",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "id": "project-illustrations",
+      "category": "original",
+      "author": "ENDURANCE 1914 / EARTH NOTES",
+      "sourceUrl": "Project source files",
+      "license": "Project-owner controlled original work",
+      "requiredAttribution": "Teaching / illustrative labels retained for ice, ocean, schematic connections and crew marks",
+      "websiteDisplay": "permitted-by-project-owner",
+      "socialVideo": "permitted-by-project-owner",
+      "territorialScope": "Project-owner publication authority; not historical or physically validated imagery",
+      "reviewedAt": "2026-11-29",
+      "shippedImageFiles": [
+        "public/images/antarctica-overview.svg",
+        "public/images/polar-landscape.svg",
+        "public/images/cinematic/atmosphere.svg",
+        "public/social/og-en.jpg",
+        "public/social/og-zh.jpg",
+        "public/icon.svg"
+      ]
+    },
+    {
+      "id": "lucide-icons",
+      "category": "icon",
+      "author": "Lucide contributors",
+      "sourceUrl": "https://lucide.dev/license",
+      "license": "ISC",
+      "requiredAttribution": "Retain dependency copyright and ISC notice",
+      "websiteDisplay": "permitted",
+      "socialVideo": "permitted",
+      "territorialScope": "ISC licence",
+      "reviewedAt": "2026-11-29"
+    },
+    {
+      "id": "endurance22-wreck-media",
+      "category": "historical-modern",
+      "author": "Falklands Maritime Heritage Trust / National Geographic",
+      "sourceUrl": "https://endurance22.org/endurance-is-found",
+      "license": "No republication licence obtained",
+      "requiredAttribution": "Official announcement link only",
+      "websiteDisplay": "external-link-only",
+      "socialVideo": "excluded",
+      "territorialScope": "No territorial republication clearance; no substitute wreck images",
+      "reviewedAt": "2026-11-29",
+      "shippedImageFiles": []
+    },
+    {
+      "id": "sound-video",
+      "category": "audio-video",
+      "author": "Not obtained",
+      "sourceUrl": null,
+      "license": "No third-party audio/video distributed",
+      "requiredAttribution": "Default silent; no unlicensed footage or music",
+      "websiteDisplay": "not-shipped",
+      "socialVideo": "not-shipped",
+      "territorialScope": "No grant assumed",
+      "reviewedAt": "2026-11-29"
+    }
+  ]
+}

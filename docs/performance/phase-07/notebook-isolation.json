@@ -1,0 +1,8 @@
+{
+  "purpose": "Publication packaging only; no research executed",
+  "originalPreserved": true,
+  "sha256": "7c9824d84da759eb92aec91898f3d79dcda958382eb8f11075739587a14ad8f5",
+  "publicTemplate": "research/notebooks/01_data_exploration.template.ipynb",
+  "templateOutputs": 0,
+  "historyRewritten": false
+}

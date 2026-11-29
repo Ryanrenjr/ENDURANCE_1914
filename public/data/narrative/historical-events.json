@@ -471,12 +471,12 @@
       }
     },
     "title": {
-      "en": "A home on temporary ground",
-      "zh": "把浮冰当作家园"
+      "en": "After the sinking, the ice must hold",
+      "zh": "船已沉没，浮冰仍须撑住"
     },
     "summary": {
-      "en": "Ocean Camp and Patience Camp keep the party together while they drift. No exact camp track is published here.",
-      "zh": "Ocean Camp与Patience Camp维系着共同生活，营地却一直随冰漂移。本图不发布未经核验的营地轨迹。"
+      "en": "They have lived on the ice since abandoning ship on 27 October. This chapter follows the period after the sinking on 21 November: Ocean Camp and Patience Camp, until the boats leave on 9 April.",
+      "zh": "他们自10月27日弃船起便已在冰上生活。本章讲述11月21日沉船之后的阶段：先后在海洋营地与耐心营地等待，直到4月9日离冰上艇。"
     },
     "locationId": "weddell-sea",
     "locationLabel": {
@@ -517,8 +517,8 @@
       "sght"
     ],
     "evidenceNote": {
-      "en": "This narrative interval runs from the sinking to departure in boats. It is not a dated camp-establishment claim or a continuous observed drift track.",
-      "zh": "叙事范围以沉船和救生艇出发两事件为边界，不表示营地在此日建立，也不是连续观测的漂移轨迹。"
+      "en": "The displayed interval begins at the sinking, not the establishment of a camp. Ice-camp life began with abandonment on 27 October. No exact camp drift track is published.",
+      "zh": "此时间范围从沉船起算，不是营地建立日期；冰面生活始于10月27日弃船。不发布未经核实的营地漂移轨迹。"
     },
     "activeMapRegion": {
       "center": [
@@ -799,16 +799,16 @@
       "total": 28,
       "status": "split",
       "label": {
-        "en": "6 seek help · 22 wait",
-        "zh": "6人求援 · 22人留守"
+        "en": "6 ashore on South Georgia · 22 still on Elephant Island",
+        "zh": "6人已登南乔治亚岛 · 22人仍在象岛"
       },
       "branches": [
         {
-          "id": "caird",
+          "id": "south-georgia-six",
           "count": 6,
           "label": {
-            "en": "Seeking help in James Caird",
-            "zh": "乘James Caird求援"
+            "en": "Ashore on the south coast of South Georgia",
+            "zh": "已在南乔治亚岛南岸登陆"
           },
           "locationId": "south-georgia"
         },
@@ -1060,34 +1060,7 @@
       "zh": "威德尔海海底"
     },
     "expeditionPhase": "rediscovery",
-    "groupState": {
-      "total": 28,
-      "status": "survived",
-      "label": {
-        "en": "22 rescued · all 28 survived",
-        "zh": "22人获救 · 28人全部生还"
-      },
-      "branches": [
-        {
-          "id": "rescued",
-          "count": 22,
-          "label": {
-            "en": "Rescued from Elephant Island",
-            "zh": "象岛留守者获救"
-          },
-          "locationId": null
-        },
-        {
-          "id": "caird",
-          "count": 6,
-          "label": {
-            "en": "The help-seeking party survived",
-            "zh": "求援队全部生还"
-          },
-          "locationId": null
-        }
-      ]
-    },
+    "groupState": null,
     "currentObjective": {
       "en": "Locate, document and protect the historic wreck",
       "zh": "寻找、记录并保护历史沉船"
@@ -1102,8 +1075,8 @@
       "ats-wreck-plan"
     ],
     "evidenceNote": {
-      "en": "Contemporary discovery report; the map is a regional reference, not the precise wreck location. Party counts preserve the 1916 survival outcome, not a group living at this location in 2022.",
-      "zh": "依据现代发现报告；地图为区域参照，不是精确沉船位置。人数保留1916年的生还结局，不表示这些人在2022年仍生活于此。"
+      "en": "Contemporary discovery report. Modern regional geography, not a precise wreck fix. The 1916 survival story has ended; no live historical party state is assigned to 2022.",
+      "zh": "依据现代发现报告。地图是现代区域参照，不是精确沉船位置。1916年求生故事已经结束，2022年不再分配历史队伍的实时状态。"
     },
     "activeMapRegion": {
       "center": [

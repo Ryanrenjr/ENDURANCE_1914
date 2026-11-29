@@ -1,0 +1,57 @@
+{
+  "checkedAt": "2026-11-29",
+  "version": "1.0.0-beta.1",
+  "checks": [
+    {
+      "check": "lint",
+      "passed": true,
+      "tests": null,
+      "localLog": ".tools/lint-final-07.log",
+      "logSha256": "8c189748702a5b4314741507b2b2c6c3bd46c45194686c90e930cfd70042ba9f"
+    },
+    {
+      "check": "typecheck",
+      "passed": true,
+      "tests": null,
+      "localLog": ".tools/types-final-07.log",
+      "logSha256": "78793279933b7e2c1617c287508915394a508461af520ca5ccc48a636e34f7d6"
+    },
+    {
+      "check": "unit",
+      "passed": true,
+      "tests": 15,
+      "localLog": ".tools/unit-final-07.log",
+      "logSha256": "cc236d4a760c061a862e270deadc212767c2d86f331b036436d7c2918ddb857e"
+    },
+    {
+      "check": "browser",
+      "passed": true,
+      "tests": 35,
+      "localLog": ".tools/browser-final-07.log",
+      "logSha256": "56578d05be11fd92661bf463f218e24e2eec3cda1468818b8fbfc5dc91494274"
+    },
+    {
+      "check": "python",
+      "passed": true,
+      "tests": 16,
+      "localLog": ".tools/python-07.log",
+      "logSha256": "94a69a6cba36af07fa6f89d38e6df284e095c5ca635c672dbfb04a263ee0c9d4"
+    },
+    {
+      "check": "productionBuild",
+      "passed": true,
+      "tests": null,
+      "localLog": ".tools/build-final-07.log",
+      "logSha256": "a59f0cfcbba9154b0ad615b98a43e2d7124f437023b0c424170dae906fa1142d"
+    }
+  ],
+  "browser": "Windows Edge headless; static production export",
+  "physicalDevicesTested": false,
+  "promotionClips": 18,
+  "promotionLandscape": "1920x1080",
+  "promotionPortrait": "1080x1920",
+  "websiteImages": 21,
+  "documentedAssetFiles": 28,
+  "researchRun": "Regression tests only; no new acquisition, ETL or Notebook execution",
+  "note": "An initial sandbox invocation of tsx could not read Windows user info (uv_os_get_passwd ENOMEM); the normal-system invocation passed all 15 tests. Third-party licence bytes retain original whitespace."
+}

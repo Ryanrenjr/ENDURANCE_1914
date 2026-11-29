@@ -1,0 +1,161 @@
+[
+  {
+    "id": "modern-south-georgia",
+    "category": "cinematic",
+    "src": "/images/release/south-georgia-2400.webp",
+    "mobileSrc": "/images/release/south-georgia-800.webp",
+    "srcSet": "/images/release/south-georgia-800.webp 800w, /images/release/south-georgia-1600.webp 1600w, /images/release/south-georgia-2400.webp 2400w",
+    "alt": "South Georgia’s southeast coast, modern photograph; not the 1916 crossing route",
+    "author": "Liam Quinn from Canada",
+    "collection": "Photographer’s original / Wikimedia Commons",
+    "date": "2011-01-19",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:South_Georgia%27s_south-east_coast_(5895288331).jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/75/South_Georgia%27s_south-east_coast_%285895288331%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 2.0; resized WebP derivatives remain under the same licence",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "authenticity": "Modern environmental photograph, not expedition-era evidence",
+    "verification": "verified",
+    "width": 5616,
+    "height": 3744,
+    "originalSha256": "bf4e772b217aabac4d5b1af5bf9c354da4e5a22b4e27467bbbc96280a1e78c85",
+    "retrievedAt": "2026-11-29",
+    "outputs": [
+      {
+        "file": "public/images/release/south-georgia-800.webp",
+        "dimensions": [
+          800,
+          533
+        ],
+        "bytes": 48464,
+        "sha256": "67642e1577354397c43667ec4ba25d0630def0b7c01ac8b1c8d1df0a30a6be08"
+      },
+      {
+        "file": "public/images/release/south-georgia-1600.webp",
+        "dimensions": [
+          1600,
+          1067
+        ],
+        "bytes": 155326,
+        "sha256": "80128c5fbd46bc83506abc98354465391d28fb5007d0fc7ffc9f6b291d41c418"
+      },
+      {
+        "file": "public/images/release/south-georgia-2400.webp",
+        "dimensions": [
+          2400,
+          1600
+        ],
+        "bytes": 291462,
+        "sha256": "b8d7f6e4ff3db656a7309e947dc85b455267d02218a98e6b4b238ad21cc53c95"
+      }
+    ],
+    "processing": "Proportional WebP derivatives, original content/colour retained; responsive cover crops are presentation only. No AI alteration.",
+    "publicReleaseRights": "CC BY-SA 2.0 worldwide grant; attribution, source, licence and modification notice retained",
+    "title": "South Georgia's south-east coast (5895288331)"
+  },
+  {
+    "id": "modern-elephant",
+    "category": "cinematic",
+    "src": "/images/release/elephant-2400.webp",
+    "mobileSrc": "/images/release/elephant-800.webp",
+    "srcSet": "/images/release/elephant-800.webp 800w, /images/release/elephant-1600.webp 1600w, /images/release/elephant-2400.webp 2400w",
+    "alt": "Modern Point Wild coast, Elephant Island, with chinstrap penguins; not the 1916 camp",
+    "author": "Liam Quinn from Canada",
+    "collection": "Photographer’s original / Wikimedia Commons",
+    "date": "2011-01-22",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chinstrap_Penguins_dot_the_landscape_at_Point_Wild,_Elephant_Island_(6019007901).jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/42/Chinstrap_Penguins_dot_the_landscape_at_Point_Wild%2C_Elephant_Island_%286019007901%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 2.0; resized WebP derivatives remain under the same licence",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "authenticity": "Modern environmental photograph, not expedition-era evidence",
+    "verification": "verified",
+    "width": 5616,
+    "height": 3744,
+    "originalSha256": "881b6b5c4df1e1c0edac5b786e920f185981305d74b11fff6f2171d42cdfa352",
+    "retrievedAt": "2026-11-29",
+    "outputs": [
+      {
+        "file": "public/images/release/elephant-800.webp",
+        "dimensions": [
+          800,
+          533
+        ],
+        "bytes": 95214,
+        "sha256": "a89683335a67e61a9633778be36d08b68c294c26a7dad9e37ece70134f3695ae"
+      },
+      {
+        "file": "public/images/release/elephant-1600.webp",
+        "dimensions": [
+          1600,
+          1067
+        ],
+        "bytes": 312958,
+        "sha256": "1778476128f43e4e1823b1d4034c20f70f328c893f7d7541082db1c06f2a359e"
+      },
+      {
+        "file": "public/images/release/elephant-2400.webp",
+        "dimensions": [
+          2400,
+          1600
+        ],
+        "bytes": 603752,
+        "sha256": "01c1f52fadb7ea6e05630021319427a9d61eefff8db9e18f08fbc8e70cf70c8b"
+      }
+    ],
+    "processing": "Proportional WebP derivatives, original content/colour retained; responsive cover crops are presentation only. No AI alteration.",
+    "publicReleaseRights": "CC BY-SA 2.0 worldwide grant; attribution, source, licence and modification notice retained",
+    "title": "Chinstrap Penguins dot the landscape at Point Wild, Elephant Island (6019007901)"
+  },
+  {
+    "id": "modern-pack-ice",
+    "category": "satellite",
+    "src": "/images/release/pack-ice-2400.webp",
+    "mobileSrc": "/images/release/pack-ice-800.webp",
+    "srcSet": "/images/release/pack-ice-800.webp 800w, /images/release/pack-ice-1600.webp 1600w, /images/release/pack-ice-2400.webp 2400w",
+    "alt": "Modern CBERS-4 image of Weddell Sea floes and a tabular iceberg; not 1915 sea ice",
+    "author": "Coordenação-Geral de Observação da Terra/INPE",
+    "collection": "CBERS-4 / Oton Barros / INPE",
+    "date": "2019-12; source describes 13 December scene and 17 December publication",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Weddell_Sea,_Antartica.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/00/Weddell_Sea%2C_Antartica.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 2.0; resized WebP derivatives remain under the same licence",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "authenticity": "Modern remote sensing, not historical conditions",
+    "verification": "verified",
+    "width": 10457,
+    "height": 5882,
+    "originalSha256": "152672a8cfb9480265717bfcfeadfe2d2be4ac50fe1dd8a5b1a9e34a752984a4",
+    "retrievedAt": "2026-11-29",
+    "outputs": [
+      {
+        "file": "public/images/release/pack-ice-800.webp",
+        "dimensions": [
+          800,
+          450
+        ],
+        "bytes": 123076,
+        "sha256": "058be6744da898556ca88408b66d75cceb1c7b817f6cdc8688bd9a87575c590a"
+      },
+      {
+        "file": "public/images/release/pack-ice-1600.webp",
+        "dimensions": [
+          1600,
+          900
+        ],
+        "bytes": 480962,
+        "sha256": "19b70a21d073dd257202ffb01f6a48c77aa33aa5a0231069f4675998d3d5c285"
+      },
+      {
+        "file": "public/images/release/pack-ice-2400.webp",
+        "dimensions": [
+          2400,
+          1350
+        ],
+        "bytes": 1056674,
+        "sha256": "8a43712b4bdf93f5ed260498a63f3d0f1e25e4f71b42e9e030ee0c192b2dd4db"
+      }
+    ],
+    "processing": "Proportional WebP derivatives, original content/colour retained; responsive cover crops are presentation only. No AI alteration.",
+    "publicReleaseRights": "CC BY-SA 2.0 worldwide grant; attribution, source, licence and modification notice retained",
+    "title": "Weddell Sea, Antartica"
+  }
+]

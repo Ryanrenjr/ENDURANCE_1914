@@ -1,0 +1,646 @@
+[
+  {
+    "name": "09-all-returned-portrait",
+    "viewport": {
+      "width": 1080,
+      "height": 1920
+    },
+    "output": {
+      "width": 1080,
+      "height": 1920
+    },
+    "layoutViewport": {
+      "width": 360,
+      "height": 640,
+      "scale": 3,
+      "devicePixelRatio": 3
+    },
+    "deviceScaleFactor": 3,
+    "locale": "zh",
+    "sourceIds": [
+      "project-illustrations"
+    ],
+    "actualBrowserCapture": true,
+    "globeState": "loading",
+    "pageErrors": [],
+    "audio": false,
+    "cleanStartSeconds": 4.7231827,
+    "cleanDurationSeconds": 11.849745400000003,
+    "rawContainsPreparation": true,
+    "framing": "Native browser window; portrait uses a 360 CSS-pixel mobile viewport and browser page scale 3. The recording window itself is 1080×1920; no padded or enlarged small video. Not a physical-phone recording.",
+    "duration": "00:00:18.04",
+    "nativeBytes": 3757558,
+    "mp4Bytes": 210838,
+    "nativeSha256": "f48e7a560c75e2404e1d25d2d07a2edefa3fdc04df59597384f018dec55b2b3e",
+    "mp4Sha256": "456ec598a031c51fc8bb4e21ad3c1437ab50076f897b32af210f850f4a3debf0"
+  },
+  {
+    "name": "01-home-landscape",
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "output": {
+      "width": 1920,
+      "height": 1080
+    },
+    "layoutViewport": {
+      "width": 1920,
+      "height": 1080,
+      "scale": 1,
+      "devicePixelRatio": 1
+    },
+    "deviceScaleFactor": 1,
+    "locale": "zh",
+    "sourceIds": [
+      "polar-photograph",
+      "project-illustrations"
+    ],
+    "actualBrowserCapture": true,
+    "globeState": null,
+    "pageErrors": [],
+    "audio": false,
+    "cleanStartSeconds": 1.6367534000000004,
+    "cleanDurationSeconds": 10.8382517,
+    "rawContainsPreparation": true,
+    "framing": "Native browser window; portrait uses a 360 CSS-pixel mobile viewport and browser page scale 3. The recording window itself is 1080×1920; no padded or enlarged small video. Not a physical-phone recording.",
+    "duration": "00:00:13.96",
+    "nativeBytes": 7689688,
+    "mp4Bytes": 2510495,
+    "nativeSha256": "d82971556dc32ded07a7217fb71883da05b8bc10ec73327d56f7247d321d1e39",
+    "mp4Sha256": "e683b02e528b99c74c42d821f7497c3ca1dc4f9a7f8c898db7268fef225da8b4"
+  },
+  {
+    "name": "02-globe-landscape",
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "output": {
+      "width": 1920,
+      "height": 1080
+    },
+    "layoutViewport": {
+      "width": 1920,
+      "height": 1080,
+      "scale": 1,
+      "devicePixelRatio": 1
+    },
+    "deviceScaleFactor": 1,
+    "locale": "zh",
+    "sourceIds": [
+      "blue-marble-200407"
+    ],
+    "actualBrowserCapture": true,
+    "globeState": "ready",
+    "pageErrors": [],
+    "audio": false,
+    "cleanStartSeconds": 3.5324652999999997,
+    "cleanDurationSeconds": 15.659575100000003,
+    "rawContainsPreparation": true,
+    "framing": "Native browser window; portrait uses a 360 CSS-pixel mobile viewport and browser page scale 3. The recording window itself is 1080×1920; no padded or enlarged small video. Not a physical-phone recording.",
+    "duration": "00:00:20.88",
+    "nativeBytes": 8984664,
+    "mp4Bytes": 1997270,
+    "nativeSha256": "c31a323dd5afba4f15aac69cf68fdeb6f52b111b7e5801d073a21140c8b9c19a",
+    "mp4Sha256": "ed6a36e925b39705ca7191620e451e59137a772bea588c4ffca2ba2eb937cf62"
+  },
+  {
+    "name": "03-expedition-map-landscape",
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "output": {
+      "width": 1920,
+      "height": 1080
+    },
+    "layoutViewport": {
+      "width": 1920,
+      "height": 1080,
+      "scale": 1,
+      "devicePixelRatio": 1
+    },
+    "deviceScaleFactor": 1,
+    "locale": "zh",
+    "sourceIds": [
+      "natural-earth-gray-relief",
+      "modern-place-references",
+      "project-illustrations"
+    ],
+    "actualBrowserCapture": true,
+    "globeState": null,
+    "pageErrors": [],
+    "audio": false,
+    "cleanStartSeconds": 3.0762796000000017,
+    "cleanDurationSeconds": 13.070432799999997,
+    "rawContainsPreparation": true,
+    "framing": "Native browser window; portrait uses a 360 CSS-pixel mobile viewport and browser page scale 3. The recording window itself is 1080×1920; no padded or enlarged small video. Not a physical-phone recording.",
+    "duration": "00:00:15.88",
+    "nativeBytes": 4893034,
+    "mp4Bytes": 1287334,
+    "nativeSha256": "e4c4d6fb7e56947c183f400b0c39afc8fcb6302cfe770ddbbf21c65bb1a2b5e6",
+    "mp4Sha256": "419f6255d9e273bbd4e90b4650ed98e9a1736a42bed13d24883c5162d85334fb"
+  },
+  {
+    "name": "04-historical-timeline-landscape",
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "output": {
+      "width": 1920,
+      "height": 1080
+    },
+    "layoutViewport": {
+      "width": 1920,
+      "height": 1080,
+      "scale": 1,
+      "devicePixelRatio": 1
+    },
+    "deviceScaleFactor": 1,
+    "locale": "zh",
+    "sourceIds": [
+      "natural-earth-gray-relief",
+      "modern-place-references",
+      "project-illustrations"
+    ],
+    "actualBrowserCapture": true,
+    "globeState": null,
+    "pageErrors": [],
+    "audio": false,
+    "cleanStartSeconds": 3.0630426000000006,
+    "cleanDurationSeconds": 15.5660023,
+    "rawContainsPreparation": true,
+    "framing": "Native browser window; portrait uses a 360 CSS-pixel mobile viewport and browser page scale 3. The recording window itself is 1080×1920; no padded or enlarged small video. Not a physical-phone recording.",
+    "duration": "00:00:18.72",
+    "nativeBytes": 6543991,
+    "mp4Bytes": 2403116,
+    "nativeSha256": "cacca929028c9dcfbc27375b827b1eae4ab30d2f5982b00e22b1f834f55156c8",
+    "mp4Sha256": "2d6d7a2cbcbba44ea490840c59ebafe6eb44a68b08b2df42df0ec47accec3c26"
+  },
+  {
+    "name": "05-sea-ice-landscape",
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "output": {
+      "width": 1920,
+      "height": 1080
+    },
+    "layoutViewport": {
+      "width": 1920,
+      "height": 1080,
+      "scale": 1,
+      "devicePixelRatio": 1
+    },
+    "deviceScaleFactor": 1,
+    "locale": "zh",
+    "sourceIds": [
+      "project-illustrations"
+    ],
+    "actualBrowserCapture": true,
+    "globeState": "loading",
+    "pageErrors": [],
+    "audio": false,
+    "cleanStartSeconds": 3.504769700000004,
+    "cleanDurationSeconds": 12.083961599999995,
+    "rawContainsPreparation": true,
+    "framing": "Native browser window; portrait uses a 360 CSS-pixel mobile viewport and browser page scale 3. The recording window itself is 1080×1920; no padded or enlarged small video. Not a physical-phone recording.",
+    "duration": "00:00:16.56",
+    "nativeBytes": 8861019,
+    "mp4Bytes": 2104491,
+    "nativeSha256": "0f64c181cee4420da3fbc6881c071739835e0730d151cdcb0e1291a374a9c5a7",
+    "mp4Sha256": "c05fd4542c6274e2fb817362bf6599b8d18fe5c892fab8e2a63386981a3d3055"
+  },
+  {
+    "name": "06-six-and-twenty-two-landscape",
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "output": {
+      "width": 1920,
+      "height": 1080
+    },
+    "layoutViewport": {
+      "width": 1920,
+      "height": 1080,
+      "scale": 1,
+      "devicePixelRatio": 1
+    },
+    "deviceScaleFactor": 1,
+    "locale": "zh",
+    "sourceIds": [
+      "project-illustrations"
+    ],
+    "actualBrowserCapture": true,
+    "globeState": "loading",
+    "pageErrors": [],
+    "audio": false,
+    "cleanStartSeconds": 3.4121392999999953,
+    "cleanDurationSeconds": 12.840712599999996,
+    "rawContainsPreparation": true,
+    "framing": "Native browser window; portrait uses a 360 CSS-pixel mobile viewport and browser page scale 3. The recording window itself is 1080×1920; no padded or enlarged small video. Not a physical-phone recording.",
+    "duration": "00:00:17.88",
+    "nativeBytes": 4741101,
+    "mp4Bytes": 1085879,
+    "nativeSha256": "5b9976b0cbc5d7f74ba530a7202cf576a588b77b8580697e36d9662a026d5a74",
+    "mp4Sha256": "3e6446d9e76e24958740808d19008ce1899d8c576965e2c9eafc383e03473f0a"
+  },
+  {
+    "name": "07-james-caird-landscape",
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "output": {
+      "width": 1920,
+      "height": 1080
+    },
+    "layoutViewport": {
+      "width": 1920,
+      "height": 1080,
+      "scale": 1,
+      "devicePixelRatio": 1
+    },
+    "deviceScaleFactor": 1,
+    "locale": "zh",
+    "sourceIds": [
+      "natural-earth-gray-relief",
+      "modern-place-references",
+      "project-illustrations"
+    ],
+    "actualBrowserCapture": true,
+    "globeState": "loading",
+    "pageErrors": [],
+    "audio": false,
+    "cleanStartSeconds": 3.7875210999999998,
+    "cleanDurationSeconds": 15.949064199999999,
+    "rawContainsPreparation": true,
+    "framing": "Native browser window; portrait uses a 360 CSS-pixel mobile viewport and browser page scale 3. The recording window itself is 1080×1920; no padded or enlarged small video. Not a physical-phone recording.",
+    "duration": "00:00:20.96",
+    "nativeBytes": 3052614,
+    "mp4Bytes": 364609,
+    "nativeSha256": "251c97789bb3567a2b396a1bb6678c5434d8d82d7b8c9cba061300a6c68dcb53",
+    "mp4Sha256": "8532847bc5e3981a782df310310ad8a36348251f00935179237ec719c3dfbe8b"
+  },
+  {
+    "name": "08-descent-landscape",
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "output": {
+      "width": 1920,
+      "height": 1080
+    },
+    "layoutViewport": {
+      "width": 1920,
+      "height": 1080,
+      "scale": 1,
+      "devicePixelRatio": 1
+    },
+    "deviceScaleFactor": 1,
+    "locale": "zh",
+    "sourceIds": [
+      "project-illustrations"
+    ],
+    "actualBrowserCapture": true,
+    "globeState": "loading",
+    "pageErrors": [],
+    "audio": false,
+    "cleanStartSeconds": 3.489501099999998,
+    "cleanDurationSeconds": 17.847444499999998,
+    "rawContainsPreparation": true,
+    "framing": "Native browser window; portrait uses a 360 CSS-pixel mobile viewport and browser page scale 3. The recording window itself is 1080×1920; no padded or enlarged small video. Not a physical-phone recording.",
+    "duration": "00:00:22.96",
+    "nativeBytes": 5230193,
+    "mp4Bytes": 1537012,
+    "nativeSha256": "b858604c7c84a6bbc684635034f6f4efded8134539479ed64d921398d7e92e3e",
+    "mp4Sha256": "41659aed536fa0adf2e9b5bfae978e37f5be27bbf7deae16f1101cd6ac9c4b01"
+  },
+  {
+    "name": "09-all-returned-landscape",
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "output": {
+      "width": 1920,
+      "height": 1080
+    },
+    "layoutViewport": {
+      "width": 1920,
+      "height": 1080,
+      "scale": 1,
+      "devicePixelRatio": 1
+    },
+    "deviceScaleFactor": 1,
+    "locale": "zh",
+    "sourceIds": [
+      "project-illustrations"
+    ],
+    "actualBrowserCapture": true,
+    "globeState": "loading",
+    "pageErrors": [],
+    "audio": false,
+    "cleanStartSeconds": 3.544998299999999,
+    "cleanDurationSeconds": 11.8283243,
+    "rawContainsPreparation": true,
+    "framing": "Native browser window; portrait uses a 360 CSS-pixel mobile viewport and browser page scale 3. The recording window itself is 1080×1920; no padded or enlarged small video. Not a physical-phone recording.",
+    "duration": "00:00:18.04",
+    "nativeBytes": 3031238,
+    "mp4Bytes": 233060,
+    "nativeSha256": "bec50ccf72a530b6edfde00303a1ad6ee2a8dec6b0979dfe99a65e92fc33af41",
+    "mp4Sha256": "628bfc597a623f2833e9f516552511d95d20a7e17e1314abfcf22f067eb96c0d"
+  },
+  {
+    "name": "01-home-portrait",
+    "viewport": {
+      "width": 1080,
+      "height": 1920
+    },
+    "output": {
+      "width": 1080,
+      "height": 1920
+    },
+    "layoutViewport": {
+      "width": 360,
+      "height": 640,
+      "scale": 3,
+      "devicePixelRatio": 3
+    },
+    "deviceScaleFactor": 3,
+    "locale": "zh",
+    "sourceIds": [
+      "polar-photograph",
+      "project-illustrations"
+    ],
+    "actualBrowserCapture": true,
+    "globeState": null,
+    "pageErrors": [],
+    "audio": false,
+    "cleanStartSeconds": 2.395247599999995,
+    "cleanDurationSeconds": 10.836161999999998,
+    "rawContainsPreparation": true,
+    "framing": "Native browser window; portrait uses a 360 CSS-pixel mobile viewport and browser page scale 3. The recording window itself is 1080×1920; no padded or enlarged small video. Not a physical-phone recording.",
+    "duration": "00:00:13.36",
+    "nativeBytes": 6419927,
+    "mp4Bytes": 2453680,
+    "nativeSha256": "a2e31d32218b2c930fe18892e992f7b225fe3555617b8621aa6b4305b8faecba",
+    "mp4Sha256": "7c3d77259a5010c80c0a399f8460cc0e085fe7d33b189367dab33da12238a030"
+  },
+  {
+    "name": "02-globe-portrait",
+    "viewport": {
+      "width": 1080,
+      "height": 1920
+    },
+    "output": {
+      "width": 1080,
+      "height": 1920
+    },
+    "layoutViewport": {
+      "width": 360,
+      "height": 640,
+      "scale": 3,
+      "devicePixelRatio": 3
+    },
+    "deviceScaleFactor": 3,
+    "locale": "zh",
+    "sourceIds": [
+      "blue-marble-200407"
+    ],
+    "actualBrowserCapture": true,
+    "globeState": "ready",
+    "pageErrors": [],
+    "audio": false,
+    "cleanStartSeconds": 4.455288400000005,
+    "cleanDurationSeconds": 15.667756399999998,
+    "rawContainsPreparation": true,
+    "framing": "Native browser window; portrait uses a 360 CSS-pixel mobile viewport and browser page scale 3. The recording window itself is 1080×1920; no padded or enlarged small video. Not a physical-phone recording.",
+    "duration": "00:00:19.92",
+    "nativeBytes": 9209528,
+    "mp4Bytes": 1680237,
+    "nativeSha256": "84e5eb814a97a7e229d043ab259cd12b98c6a0c390687bc9273b88f1a653ce0a",
+    "mp4Sha256": "5e5f432cc202d90fe5e28e6865d3d1c7b47901b5eb61e1dcd3b3fbb4913e932e"
+  },
+  {
+    "name": "03-expedition-map-portrait",
+    "viewport": {
+      "width": 1080,
+      "height": 1920
+    },
+    "output": {
+      "width": 1080,
+      "height": 1920
+    },
+    "layoutViewport": {
+      "width": 360,
+      "height": 640,
+      "scale": 3,
+      "devicePixelRatio": 3
+    },
+    "deviceScaleFactor": 3,
+    "locale": "zh",
+    "sourceIds": [
+      "natural-earth-gray-relief",
+      "modern-place-references",
+      "project-illustrations"
+    ],
+    "actualBrowserCapture": true,
+    "globeState": null,
+    "pageErrors": [],
+    "audio": false,
+    "cleanStartSeconds": 4.017210599999991,
+    "cleanDurationSeconds": 13.040737300000007,
+    "rawContainsPreparation": true,
+    "framing": "Native browser window; portrait uses a 360 CSS-pixel mobile viewport and browser page scale 3. The recording window itself is 1080×1920; no padded or enlarged small video. Not a physical-phone recording.",
+    "duration": "00:00:16.84",
+    "nativeBytes": 6159943,
+    "mp4Bytes": 1332156,
+    "nativeSha256": "da5b8c14885a8c9bcc80b54fe4f0e1cc8afd62204dc94136f31740a7fb617af8",
+    "mp4Sha256": "c4db6b607321fa0205ee0f5c444d8f082f7a2ae52cebea1f117afc9ffa705fa4"
+  },
+  {
+    "name": "04-historical-timeline-portrait",
+    "viewport": {
+      "width": 1080,
+      "height": 1920
+    },
+    "output": {
+      "width": 1080,
+      "height": 1920
+    },
+    "layoutViewport": {
+      "width": 360,
+      "height": 640,
+      "scale": 3,
+      "devicePixelRatio": 3
+    },
+    "deviceScaleFactor": 3,
+    "locale": "zh",
+    "sourceIds": [
+      "natural-earth-gray-relief",
+      "modern-place-references",
+      "project-illustrations"
+    ],
+    "actualBrowserCapture": true,
+    "globeState": null,
+    "pageErrors": [],
+    "audio": false,
+    "cleanStartSeconds": 3.990069900000002,
+    "cleanDurationSeconds": 15.544327299999992,
+    "rawContainsPreparation": true,
+    "framing": "Native browser window; portrait uses a 360 CSS-pixel mobile viewport and browser page scale 3. The recording window itself is 1080×1920; no padded or enlarged small video. Not a physical-phone recording.",
+    "duration": "00:00:19.40",
+    "nativeBytes": 6268603,
+    "mp4Bytes": 1290983,
+    "nativeSha256": "ceb0464cf6e77589287c60e492b15d6075ac83804168c9a019cb50fdc3994cf6",
+    "mp4Sha256": "d68eeb96f52c44a851c45f9dd090b9afedfcc458574aec613655fd6fbea85934"
+  },
+  {
+    "name": "05-sea-ice-portrait",
+    "viewport": {
+      "width": 1080,
+      "height": 1920
+    },
+    "output": {
+      "width": 1080,
+      "height": 1920
+    },
+    "layoutViewport": {
+      "width": 360,
+      "height": 640,
+      "scale": 3,
+      "devicePixelRatio": 3
+    },
+    "deviceScaleFactor": 3,
+    "locale": "zh",
+    "sourceIds": [
+      "project-illustrations"
+    ],
+    "actualBrowserCapture": true,
+    "globeState": "loading",
+    "pageErrors": [],
+    "audio": false,
+    "cleanStartSeconds": 4.38537400000001,
+    "cleanDurationSeconds": 12.086911500000017,
+    "rawContainsPreparation": true,
+    "framing": "Native browser window; portrait uses a 360 CSS-pixel mobile viewport and browser page scale 3. The recording window itself is 1080×1920; no padded or enlarged small video. Not a physical-phone recording.",
+    "duration": "00:00:17.24",
+    "nativeBytes": 10877632,
+    "mp4Bytes": 1933359,
+    "nativeSha256": "b52849c259e7b35dc21e545788645b62a7a6044fb58ef2311f660ef6ddbadd81",
+    "mp4Sha256": "ab25240a8a0d863651c74ec2050d8eef0cd1c900448666ef8c0a822e157f30f8"
+  },
+  {
+    "name": "06-six-and-twenty-two-portrait",
+    "viewport": {
+      "width": 1080,
+      "height": 1920
+    },
+    "output": {
+      "width": 1080,
+      "height": 1920
+    },
+    "layoutViewport": {
+      "width": 360,
+      "height": 640,
+      "scale": 3,
+      "devicePixelRatio": 3
+    },
+    "deviceScaleFactor": 3,
+    "locale": "zh",
+    "sourceIds": [
+      "project-illustrations"
+    ],
+    "actualBrowserCapture": true,
+    "globeState": "loading",
+    "pageErrors": [],
+    "audio": false,
+    "cleanStartSeconds": 4.374425699999993,
+    "cleanDurationSeconds": 12.849018799999989,
+    "rawContainsPreparation": true,
+    "framing": "Native browser window; portrait uses a 360 CSS-pixel mobile viewport and browser page scale 3. The recording window itself is 1080×1920; no padded or enlarged small video. Not a physical-phone recording.",
+    "duration": "00:00:18.88",
+    "nativeBytes": 6322354,
+    "mp4Bytes": 1473849,
+    "nativeSha256": "3c84ac642406caede9603a3575f6672ffef602cdbc682e0b26caa83215647e2f",
+    "mp4Sha256": "059a43c58de4df1088a4ffffabb4820cae9849f9ab1f1758233c1407e94add04"
+  },
+  {
+    "name": "07-james-caird-portrait",
+    "viewport": {
+      "width": 1080,
+      "height": 1920
+    },
+    "output": {
+      "width": 1080,
+      "height": 1920
+    },
+    "layoutViewport": {
+      "width": 360,
+      "height": 640,
+      "scale": 3,
+      "devicePixelRatio": 3
+    },
+    "deviceScaleFactor": 3,
+    "locale": "zh",
+    "sourceIds": [
+      "natural-earth-gray-relief",
+      "modern-place-references",
+      "project-illustrations"
+    ],
+    "actualBrowserCapture": true,
+    "globeState": "loading",
+    "pageErrors": [],
+    "audio": false,
+    "cleanStartSeconds": 5.127793399999995,
+    "cleanDurationSeconds": 15.931301000000008,
+    "rawContainsPreparation": true,
+    "framing": "Native browser window; portrait uses a 360 CSS-pixel mobile viewport and browser page scale 3. The recording window itself is 1080×1920; no padded or enlarged small video. Not a physical-phone recording.",
+    "duration": "00:00:20.88",
+    "nativeBytes": 6039508,
+    "mp4Bytes": 498902,
+    "nativeSha256": "ca5024ade96758a72470528d4d84867212df036aec34c37b419fb40a1e355ea7",
+    "mp4Sha256": "38a9396076d756f0539d59f322b07956d40290b245f736f22d1c679804c6521d"
+  },
+  {
+    "name": "08-descent-portrait",
+    "viewport": {
+      "width": 1080,
+      "height": 1920
+    },
+    "output": {
+      "width": 1080,
+      "height": 1920
+    },
+    "layoutViewport": {
+      "width": 360,
+      "height": 640,
+      "scale": 3,
+      "devicePixelRatio": 3
+    },
+    "deviceScaleFactor": 3,
+    "locale": "zh",
+    "sourceIds": [
+      "project-illustrations"
+    ],
+    "actualBrowserCapture": true,
+    "globeState": "loading",
+    "pageErrors": [],
+    "audio": false,
+    "cleanStartSeconds": 4.456491099999985,
+    "cleanDurationSeconds": 17.841230299999992,
+    "rawContainsPreparation": true,
+    "framing": "Native browser window; portrait uses a 360 CSS-pixel mobile viewport and browser page scale 3. The recording window itself is 1080×1920; no padded or enlarged small video. Not a physical-phone recording.",
+    "duration": "00:00:23.96",
+    "nativeBytes": 8513390,
+    "mp4Bytes": 1845323,
+    "nativeSha256": "5c183172342c7557575bd27476bb136e59ea7d65a95d8011d91cb6fdb983817e",
+    "mp4Sha256": "da999d50d92a44767fee9c88425034fc88e11578cfe0b579dd6e65615e68fbf7"
+  }
+]

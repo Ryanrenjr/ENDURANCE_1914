@@ -1,0 +1,11 @@
+{
+  "checkedAt": "2026-11-29",
+  "scope": "Tracked + nonignored working files; high-confidence token patterns only, not a comprehensive secret-scanner or legal audit",
+  "candidateFileCount": 318,
+  "forbiddenPaths": [],
+  "suspiciousSecretPaths": [],
+  "forbiddenPublicResearchPaths": [],
+  "researchFilesChanged": true,
+  "remoteMutationPerformed": false,
+  "passed": true
+}

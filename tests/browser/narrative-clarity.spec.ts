@@ -1,9 +1,9 @@
 import { test, expect } from '@playwright/test';
 import { mkdirSync } from 'node:fs';
 import events from '../../public/data/narrative/historical-events.json';
-const folder = 'docs/screenshots/phase-05-5';
+const folder = 'docs/screenshots/phase-07';
 async function choose(page: import('@playwright/test').Page, id: string) {
-  const expand = page.getByRole('button', { name: 'Time & party' });
+  const expand = page.getByRole('button', { name: 'Timeline & details' });
   if (await expand.isVisible() && await expand.getAttribute('aria-expanded') === 'false') await expand.click();
   await page.locator('.event-selector select').selectOption(id);
   await expect(page.locator('.narrative-status-bar')).toHaveAttribute('data-active-event', id);
@@ -58,6 +58,6 @@ test('mobile compact timeline expands, keyboard chapter menu works, and no event
     expect(top!.y + (e.id==='expedition-start'?40:0)).toBeGreaterThanOrEqual(bar!.height - 2);
   }
   await choose(page,'caird'); await page.screenshot({path:`${folder}/mobile-party-6-and-22.png`});
-  await page.getByRole('button',{name:'Time & party'}).click(); await page.screenshot({path:`${folder}/mobile-expanded-timeline.png`});
+  await page.getByRole('button',{name:'Timeline & details'}).click(); await page.screenshot({path:`${folder}/mobile-expanded-timeline.png`});
   await page.getByRole('button',{name:'Eight chapters'}).click(); await page.locator('.doc-controls a[href="#trapped"]').focus(); await page.keyboard.press('Enter'); await expect(page.locator('.narrative-status-bar')).toHaveAttribute('data-active-event','beset');
 });

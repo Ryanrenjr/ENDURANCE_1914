@@ -1,0 +1,69 @@
+{
+  "capturedAt": "2026-11-29",
+  "audio": false,
+  "captures": [
+    {
+      "name": "story-desktop",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "actualBrowserCapture": true,
+      "pageErrors": []
+    },
+    {
+      "name": "story-mobile",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "actualBrowserCapture": true,
+      "pageErrors": []
+    },
+    {
+      "name": "explore-timeline",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "actualBrowserCapture": true,
+      "pageErrors": []
+    },
+    {
+      "name": "social-polar-journey",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "actualBrowserCapture": true,
+      "pageErrors": []
+    },
+    {
+      "name": "social-ice-pressure",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "actualBrowserCapture": true,
+      "pageErrors": []
+    },
+    {
+      "name": "social-island-crossing",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "actualBrowserCapture": true,
+      "pageErrors": []
+    },
+    {
+      "name": "social-ocean-descent",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "actualBrowserCapture": true,
+      "pageErrors": []
+    }
+  ]
+}

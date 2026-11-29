@@ -1,0 +1,12 @@
+.tools/
+.git/
+.venv/
+.next/
+out/
+node_modules/
+research/
+docs/
+test-results/
+playwright-report/
+.env*
+!.env.example
