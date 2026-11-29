@@ -1,0 +1,277 @@
+{
+  "origin": "https://endurance-1914.vercel.app",
+  "checkedAt": "2026-11-29T15:36:59.706Z",
+  "browser": "Edge headless",
+  "profiles": "390x844 emulated mobile; weak=4xCPU/1.5Mbps/150ms; cold browser cache, CDN may be warm. coast-only intentionally aborts raster images.",
+  "physicalDevice": false,
+  "results": [
+    {
+      "mode": "cold-cdn",
+      "domContentLoadedObservedAtMs": 249.19999980926514,
+      "mapReady": true,
+      "mapReadyObservedAtMs": 546.3999998569489,
+      "terrain": "ready",
+      "activeEvent": "caird",
+      "pageErrors": [],
+      "responseMetadata": [
+        {
+          "path": "/images/geography/world-relief-2048.webp",
+          "status": 200,
+          "cacheControl": "public, max-age=3600, s-maxage=86400, stale-while-revalidate=86400"
+        },
+        {
+          "path": "/data/polar-land-50m.geojson",
+          "status": 200,
+          "cacheControl": "public, max-age=0, must-revalidate",
+          "encoding": "br"
+        },
+        {
+          "path": "/images/geography/polar-relief-2048.webp",
+          "status": 200,
+          "cacheControl": "public, max-age=3600, s-maxage=86400, stale-while-revalidate=86400"
+        }
+      ],
+      "lcp": 232,
+      "cls": 0,
+      "paint": [
+        {
+          "name": "first-paint",
+          "ms": 232
+        },
+        {
+          "name": "first-contentful-paint",
+          "ms": 232
+        }
+      ],
+      "resources": [
+        {
+          "path": "/images/geography/world-relief-2048.webp",
+          "durationMs": 22.100000143051147,
+          "transferBytes": 226396,
+          "encodedBytes": 226096,
+          "decodedBytes": 226096
+        },
+        {
+          "path": "/data/polar-land-50m.geojson",
+          "durationMs": 16.90000009536743,
+          "transferBytes": 57811,
+          "encodedBytes": 57511,
+          "decodedBytes": 230984
+        },
+        {
+          "path": "/images/geography/polar-relief-2048.webp",
+          "durationMs": 14.899999856948853,
+          "transferBytes": 82048,
+          "encodedBytes": 81748,
+          "decodedBytes": 81748
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "mode": "weak-mobile",
+      "domContentLoadedObservedAtMs": 1462.7999999523163,
+      "mapReady": true,
+      "mapReadyObservedAtMs": 7288.200000047684,
+      "terrain": "ready",
+      "activeEvent": "caird",
+      "pageErrors": [],
+      "responseMetadata": [
+        {
+          "path": "/images/geography/world-relief-2048.webp",
+          "status": 200,
+          "cacheControl": "public, max-age=3600, s-maxage=86400, stale-while-revalidate=86400"
+        },
+        {
+          "path": "/data/polar-land-50m.geojson",
+          "status": 200,
+          "cacheControl": "public, max-age=0, must-revalidate",
+          "encoding": "br"
+        },
+        {
+          "path": "/images/geography/polar-relief-2048.webp",
+          "status": 200,
+          "cacheControl": "public, max-age=3600, s-maxage=86400, stale-while-revalidate=86400"
+        }
+      ],
+      "lcp": 1504,
+      "cls": 0,
+      "paint": [
+        {
+          "name": "first-paint",
+          "ms": 1504
+        },
+        {
+          "name": "first-contentful-paint",
+          "ms": 1504
+        }
+      ],
+      "resources": [
+        {
+          "path": "/images/geography/world-relief-2048.webp",
+          "durationMs": 4814.700000047684,
+          "transferBytes": 226396,
+          "encodedBytes": 226096,
+          "decodedBytes": 226096
+        },
+        {
+          "path": "/data/polar-land-50m.geojson",
+          "durationMs": 1112.7999999523163,
+          "transferBytes": 57811,
+          "encodedBytes": 57511,
+          "decodedBytes": 230984
+        },
+        {
+          "path": "/images/geography/polar-relief-2048.webp",
+          "durationMs": 1197.4000000953674,
+          "transferBytes": 82048,
+          "encodedBytes": 81748,
+          "decodedBytes": 81748
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "mode": "coast-only",
+      "domContentLoadedObservedAtMs": 247.79999995231628,
+      "mapReady": true,
+      "mapReadyObservedAtMs": 476.69999980926514,
+      "terrain": "failed",
+      "activeEvent": "caird",
+      "pageErrors": [],
+      "responseMetadata": [
+        {
+          "path": "/data/polar-land-50m.geojson",
+          "status": 200,
+          "cacheControl": "public, max-age=0, must-revalidate",
+          "encoding": "br"
+        }
+      ],
+      "lcp": 208,
+      "cls": 0,
+      "paint": [
+        {
+          "name": "first-paint",
+          "ms": 208
+        },
+        {
+          "name": "first-contentful-paint",
+          "ms": 208
+        }
+      ],
+      "resources": [
+        {
+          "path": "/images/geography/world-relief-2048.webp",
+          "durationMs": 56.39999985694885,
+          "transferBytes": 0,
+          "encodedBytes": 0,
+          "decodedBytes": 0
+        },
+        {
+          "path": "/data/polar-land-50m.geojson",
+          "durationMs": 53.799999952316284,
+          "transferBytes": 57811,
+          "encodedBytes": 57511,
+          "decodedBytes": 230984
+        },
+        {
+          "path": "/images/geography/polar-relief-2048.webp",
+          "durationMs": 8.700000047683716,
+          "transferBytes": 0,
+          "encodedBytes": 0,
+          "decodedBytes": 0
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "mode": "cold-default",
+      "domContentLoadedObservedAtMs": 175.20000004768372,
+      "mapReady": true,
+      "mapReadyObservedAtMs": 595.4000000953674,
+      "terrain": "ready",
+      "activeEvent": "expedition-start",
+      "pageErrors": [],
+      "responseMetadata": [
+        {
+          "path": "/images/geography/world-relief-2048.webp",
+          "status": 200,
+          "cacheControl": "public, max-age=3600, s-maxage=86400, stale-while-revalidate=86400"
+        },
+        {
+          "path": "/data/land-50m.geojson",
+          "status": 200,
+          "cacheControl": "public, max-age=0, must-revalidate",
+          "encoding": "br"
+        }
+      ],
+      "lcp": 264,
+      "cls": 0,
+      "paint": [
+        {
+          "name": "first-paint",
+          "ms": 264
+        },
+        {
+          "name": "first-contentful-paint",
+          "ms": 264
+        }
+      ],
+      "resources": [
+        {
+          "path": "/images/geography/world-relief-2048.webp",
+          "durationMs": 83.29999995231628,
+          "transferBytes": 226396,
+          "encodedBytes": 226096,
+          "decodedBytes": 226096
+        },
+        {
+          "path": "/data/land-50m.geojson",
+          "durationMs": 41.5,
+          "transferBytes": 596567,
+          "encodedBytes": 596267,
+          "decodedBytes": 2312756
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "mode": "weak-default",
+      "domContentLoadedObservedAtMs": 1448.2000000476837,
+      "mapReady": true,
+      "mapReadyObservedAtMs": 6888.799999952316,
+      "terrain": "ready",
+      "activeEvent": "expedition-start",
+      "pageErrors": [],
+      "responseMetadata": [
+        {
+          "path": "/images/geography/world-relief-2048.webp",
+          "status": 200,
+          "cacheControl": "public, max-age=3600, s-maxage=86400, stale-while-revalidate=86400"
+        }
+      ],
+      "lcp": 1492,
+      "cls": 0,
+      "paint": [
+        {
+          "name": "first-paint",
+          "ms": 1492
+        },
+        {
+          "name": "first-contentful-paint",
+          "ms": 1492
+        }
+      ],
+      "resources": [
+        {
+          "path": "/images/geography/world-relief-2048.webp",
+          "durationMs": 4784.400000095367,
+          "transferBytes": 226396,
+          "encodedBytes": 226096,
+          "decodedBytes": 226096
+        }
+      ],
+      "overflow": false
+    }
+  ]
+}

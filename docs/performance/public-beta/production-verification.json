@@ -1,0 +1,194 @@
+{
+  "origin": "https://endurance-1914.vercel.app",
+  "checkedAt": "2026-11-29T15:35:19.611Z",
+  "browser": "Windows Edge headless; anonymous production URL",
+  "checks": [
+    {
+      "name": "zh/ HTML and metadata",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "bytes": 36649
+      }
+    },
+    {
+      "name": "zh/story/ HTML and metadata",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "bytes": 63037
+      }
+    },
+    {
+      "name": "zh/explore/ HTML and metadata",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "bytes": 21710
+      }
+    },
+    {
+      "name": "zh/science/ HTML and metadata",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "bytes": 18014
+      }
+    },
+    {
+      "name": "zh/archive/ HTML and metadata",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "bytes": 36541
+      }
+    },
+    {
+      "name": "zh/about/ HTML and metadata",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "bytes": 23325
+      }
+    },
+    {
+      "name": "en/ HTML and metadata",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "bytes": 37050
+      }
+    },
+    {
+      "name": "en/story/ HTML and metadata",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "bytes": 65230
+      }
+    },
+    {
+      "name": "en/explore/ HTML and metadata",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "bytes": 21926
+      }
+    },
+    {
+      "name": "en/science/ HTML and metadata",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "bytes": 18112
+      }
+    },
+    {
+      "name": "en/archive/ HTML and metadata",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "bytes": 36938
+      }
+    },
+    {
+      "name": "en/about/ HTML and metadata",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "bytes": 23882
+      }
+    },
+    {
+      "name": "robots, sitemap, 404 and excluded history",
+      "passed": true,
+      "detail": {
+        "sitemapUrls": 12
+      }
+    },
+    {
+      "name": "both share images and production cache headers",
+      "passed": true,
+      "detail": [
+        {
+          "path": "/social/og-zh.jpg",
+          "status": 200,
+          "bytes": 75875,
+          "cacheControl": "public, max-age=0, must-revalidate",
+          "contentType": "image/jpeg",
+          "vercelCache": "MISS"
+        },
+        {
+          "path": "/social/og-en.jpg",
+          "status": 200,
+          "bytes": 79143,
+          "cacheControl": "public, max-age=0, must-revalidate",
+          "contentType": "image/jpeg",
+          "vercelCache": "MISS"
+        },
+        {
+          "path": "/fonts/serif-sc.woff2",
+          "status": 200,
+          "bytes": 299456,
+          "cacheControl": "public, max-age=3600, s-maxage=86400, stale-while-revalidate=86400",
+          "contentType": "font/woff2",
+          "vercelCache": "MISS"
+        },
+        {
+          "path": "/images/geography/polar-relief-2048.webp",
+          "status": 200,
+          "bytes": 81748,
+          "cacheControl": "public, max-age=3600, s-maxage=86400, stale-while-revalidate=86400",
+          "contentType": "image/webp",
+          "vercelCache": "MISS"
+        },
+        {
+          "path": "/data/polar-land-50m.geojson",
+          "status": 200,
+          "bytes": 230984,
+          "cacheControl": "public, max-age=0, must-revalidate",
+          "contentType": "application/geo+json",
+          "encoding": "br",
+          "vercelCache": "MISS"
+        }
+      ]
+    },
+    {
+      "name": "homepage bilingual navigation and photography",
+      "passed": true,
+      "detail": "Modern photograph decoded; bilingual home rendered"
+    },
+    {
+      "name": "zh Explore event, timeline, back/forward and Story deep link",
+      "passed": true,
+      "detail": "https://endurance-1914.vercel.app/zh/story/#event-crossing"
+    },
+    {
+      "name": "en Explore event, timeline, back/forward and Story deep link",
+      "passed": true,
+      "detail": "https://endurance-1914.vercel.app/en/story/#event-crossing"
+    },
+    {
+      "name": "Story language switch retains event and 2022 depth endpoints",
+      "passed": true,
+      "detail": "3007 hidden, End=3008 discovered; independent 2022 event"
+    },
+    {
+      "name": "Explore overview and actual resource load",
+      "passed": true,
+      "detail": "EPSG:3031"
+    },
+    {
+      "name": "mobile responsive narrative, no overflow, reduced motion and no WebGL fallback",
+      "passed": true,
+      "detail": "Emulated touch viewport only; not physical iPhone/Safari"
+    },
+    {
+      "name": "No captured desktop page errors",
+      "passed": true,
+      "detail": []
+    }
+  ],
+  "passed": true,
+  "physicalDevices": false
+}

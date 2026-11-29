@@ -1,8 +1,8 @@
 # ENDURANCE 1914 · 冰封之路
 
-EARTH NOTES / Public Documentary Edition。静态数据驱动的南极交互纪录片，当前交付为 Phase 07 Public Beta RC（1.0.0-beta.1）：完整公众叙事、现代地形与正式字体、最终局部修复和发布隔离。尚未部署或推送。
+EARTH NOTES / Public Documentary Edition。静态数据驱动的南极交互纪录片，当前版本1.0.0-beta.1 Public Beta已上线：[中文](https://endurance-1914.vercel.app/zh/) / [English](https://endurance-1914.vercel.app/en/)。保留完整公众叙事、现代地形与正式字体、最终局部修复和素材隔离。部署报告见[PUBLIC_BETA_DEPLOYMENT.md](docs/PUBLIC_BETA_DEPLOYMENT.md)。
 
-当前验收与发布门槛见[PUBLIC_BETA_CHECKLIST.md](PUBLIC_BETA_CHECKLIST.md)及[PHASE_07_VALIDATION.md](docs/PHASE_07_VALIDATION.md)。六份未确认目标地区转载权利的历史影像改为来源档案外链；其图片不进入网站或宣传文件。域名尚未确定，本地不输出虚构canonical或sitemap URL；Beta默认noindex，生产构建缺失SITE_URL会失败。
+当前验收与发布门槛见[PUBLIC_BETA_CHECKLIST.md](PUBLIC_BETA_CHECKLIST.md)及[PHASE_07_VALIDATION.md](docs/PHASE_07_VALIDATION.md)。六份未确认目标地区转载权利的历史影像改为来源档案外链；其图片不进入网站或宣传文件。生产SITE_URL使用Vercel确认分配的https://endurance-1914.vercel.app；未购买域名。Beta默认noindex，未配置origin的本地构建仍不输出虚构canonical或sitemap URL。
 
 ## 本地运行
 
@@ -15,7 +15,7 @@ $env:PATH = "$PWD\.tools\node-v24.22.3-win-x64;$env:PATH"
 npm.cmd run dev
 ```
 
-验证：`npm run lint`、`npm run typecheck`、`npm test`、`npm run build`。浏览器测试：`npx playwright test`（当前使用 Windows 已安装的 Edge；其他环境可修改 playwright.config.ts 的 channel）。生产输出为 `out/`；本阶段未部署。`npm start` 不适用于静态导出，使用 `.\.venv\Scripts\python scripts/serve-static.py --port 8080` 预览。
+验证：`npm run lint`、`npm run typecheck`、`npm test`、`npm run build`。浏览器测试：`npx playwright test`（当前使用 Windows 已安装的 Edge；其他环境可修改 playwright.config.ts 的 channel）。生产静态输出为 `out/`，Vercel Next.js适配器使用默认内部构建目录，不覆盖Output Directory。`npm start` 不适用于静态导出，使用 `.\.venv\Scripts\python scripts/serve-static.py --port 8080` 预览。
 
 ## 范围
 
@@ -79,10 +79,10 @@ Phase 05.5 历史记录：Story 开场总览、真实日历时间轴、事件与
 
 `public/data/terrain-assets.json`、`release-photographs.json`、`font-assets.json`和`rights-review.json`分别记录底图、摄影、字体与地区权利。研究原始数据及未经许可衍生坐标继续留在Git忽略的research/data/，不接入公众地图。新增素材、性能和真实环境限制见PHASE_06_ASSETS.md、PHASE_06_PERFORMANCE.md。
 
-## Public Beta RC · Phase 07
+## Public Beta · 部署与复核
 
-`npm run build`在构建前后审查public/和out/，拒绝受限历史图片重新进入发布树。Vercel配置在vercel.json，Node24、out静态输出、非哈希资源缓存及git.deploymentEnabled=false已准备；本次没有创建部署、项目或域名。未知origin时sitemap为空；确认真实SITE_URL后重建，Beta继续SITE_INDEXING=disabled。
+`npm run build`在构建前后审查public/和out/，拒绝受限历史图片重新进入发布树。Vercel配置在vercel.json，Node24、out静态输出、非哈希资源缓存及git.deploymentEnabled=false已准备；已在Ryan’s projects / endurance-1914部署，只有Vercel免费提供的测试域名，无域名购买。生产SITE_URL已设置并核对canonical／12项sitemap／OG；Beta继续SITE_INDEXING=disabled。Git自动部署仍关闭。
 
-完整验证：`$env:FOUNDATION_STATIC='1'; npx playwright test`，以及npm run lint、npm run typecheck、npm test、npm run build和现有Python回归。源代码、公开叙事、许可、文档与测试进RC；大录屏、截图、原图与执行Notebook留在本地。研究Notebook原件完整保留，Git中提供无输出.template.ipynb；未开启科研。旧Git历史不等于已经清理，未经审查不要直接将仓库改为公开。
+完整验证：`$env:FOUNDATION_STATIC='1'; npx playwright test`，以及npm run lint、npm run typecheck、npm test、npm run build和现有Python回归。源代码、公开叙事、许可、文档与测试进RC；大录屏、截图、原图与执行Notebook留在本地。研究Notebook原件完整保留，Git中提供无输出.template.ipynb；未开启科研。GitHub实际返回仓库为public，旧历史仍有受限素材和执行输出，当前树隔离不等于历史清除；详见部署报告，未擅自修改可见性或历史。
 
 [版本说明](RELEASE_NOTES.md) · [最终版权报告](docs/FINAL_COPYRIGHT_REVIEW.md) · [部署配置](docs/DEPLOYMENT_CONFIGURATION.md) · [真实设备清单](docs/REAL_DEVICE_TEST_MATRIX.md) · [中文宣传素材](docs/PROMOTION_ASSETS.md)。宣传视频位于docs/recordings/phase-07/promotion/，二进制不随Git／部署分发；运行tests/capture-promotion.mjs和scripts/encode-promotion.py复现。

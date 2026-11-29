@@ -1,0 +1,32 @@
+{
+  "checkedAt": "2026-11-29",
+  "project": "endurance-1914",
+  "team": "Ryan's projects",
+  "projectId": "prj_6eTbYpmJRtb6A17UwNc5aAyR3nhN",
+  "deploymentId": "dpl_6ziJQy3uaW87HMCzhEUogjQ5VuFi",
+  "url": "https://endurance-1914.vercel.app",
+  "target": "production",
+  "status": "READY",
+  "commit": "e738ed32c6ca3c0d7bf1b37259aac7f08f77d943",
+  "reviewedRC": "89df97c46a4f5b66cfd42300bd91c7ffe6adf01d",
+  "node": "24.x",
+  "createdAt": "2026-11-29T15:33:58.851Z",
+  "readyAt": "2026-11-29T15:34:39.892Z",
+  "buildLogReportedSeconds": 33,
+  "buildToReadySeconds": 40.012,
+  "earlierAttempt": {
+    "id": "dpl_EGHr75whcQVszXHhbyz3QGFqW5mn",
+    "state": "ERROR",
+    "error": "NEXT_NO_ROUTES_MANIFEST",
+    "resolution": "Removed outputDirectory override; retained nextjs adapter and output: export."
+  },
+  "domainPurchased": false,
+  "gitAutoDeploy": false,
+  "betaIndexing": "disabled",
+  "protection": "Production project domain public; unique deployment URLs and previews retain Vercel Authentication",
+  "observability": {
+    "runtimeErrorQuery": "No error/fatal function/daemon log entries returned for deployment in initial 15-minute window; static site, not client-side error monitoring.",
+    "drains": 0,
+    "persistentBrowserMonitoring": false
+  }
+}

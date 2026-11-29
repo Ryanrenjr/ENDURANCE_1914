@@ -1,0 +1,28 @@
+{
+  "checkedAt": "2026-11-29",
+  "repository": "Ryanrenjr/ENDURANCE_1914",
+  "githubVisibilityObserved": "public",
+  "historicalImageObjectsInReachableHistory": 15,
+  "executedNotebookObjectsInReachableHistory": 1,
+  "historicalImagePaths": [
+    "public/images/documentary/departure-1400.webp",
+    "public/images/documentary/departure-700.webp",
+    "public/images/documentary/rescue-1115.webp",
+    "public/images/documentary/rescue-700.webp",
+    "public/images/documentary/winter-1400.webp",
+    "public/images/documentary/winter-2200.webp",
+    "public/images/documentary/winter-700.webp",
+    "public/images/documentary/wreck-1400.webp",
+    "public/images/documentary/wreck-2200.webp",
+    "public/images/documentary/wreck-700.webp",
+    "public/images/historical/elephant-island-1348.webp",
+    "public/images/historical/elephant-island-700.webp",
+    "public/images/historical/endurance-1400.webp",
+    "public/images/historical/endurance-2200.webp",
+    "public/images/historical/endurance-700.webp"
+  ],
+  "currentRCContainsHistoricalImageBytes": false,
+  "historyRewritten": false,
+  "visibilityChanged": false,
+  "risk": "Past commits remain accessible in the public GitHub repository. Current-tree deletion does not remove them; owner review needed for a separate history/rights decision."
+}

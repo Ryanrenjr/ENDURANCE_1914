@@ -1,5 +1,7 @@
 # Phase 07 · Public Beta Preparation
 
+> 此报告是部署前RC验收快照；2026-11-29负责人已批准后续推送和部署。最新线上状态见[Public Beta部署报告](PUBLIC_BETA_DEPLOYMENT.md)。
+
 当前版本1.0.0-beta.1，本地RC准备。部署与推送均未执行；不进入新功能或科研阶段。
 
 ## 实际改变

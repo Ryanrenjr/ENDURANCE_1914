@@ -49,3 +49,7 @@ Stop after Phase 03B and wait for review. No Phase 03C, Cesium installation, dep
 ## Phase 07 · Public Beta Preparation
 
 已完成的范围以PHASE_07_VALIDATION.md实际结果为准：最终局部修复、版权隔离、Node24静态发布配置、代码／数据／测试整理、本地RC提交与宣传素材。下一步是负责人确认目标项目、真实origin与部署，随后按真实设备矩阵和实际网络／CDN检查，不自动进入功能扩张或科研阶段。
+
+## Public Beta · 2026-11-29
+
+已批准并完成Vercel生产发布，入口https://endurance-1914.vercel.app。RC89df97c与部署配置修正e738ed3已推送；网站功能冻结。后续仅收集公众反馈、真机／Safari验收、弱网观察及既有公开Git历史风险的负责人决策，不自动开启下一开发阶段或科研路线。部署结果见PUBLIC_BETA_DEPLOYMENT.md。

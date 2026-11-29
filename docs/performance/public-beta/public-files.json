@@ -1,0 +1,301 @@
+{
+  "origin": "https://endurance-1914.vercel.app",
+  "checkedAt": "2026-11-29T15:37:40.894Z",
+  "checks": [
+    {
+      "path": "/images/documentary/departure-1400.webp",
+      "status": 404,
+      "expected": 404,
+      "passed": true
+    },
+    {
+      "path": "/images/documentary/departure-700.webp",
+      "status": 404,
+      "expected": 404,
+      "passed": true
+    },
+    {
+      "path": "/images/documentary/rescue-1115.webp",
+      "status": 404,
+      "expected": 404,
+      "passed": true
+    },
+    {
+      "path": "/images/documentary/rescue-700.webp",
+      "status": 404,
+      "expected": 404,
+      "passed": true
+    },
+    {
+      "path": "/images/documentary/winter-1400.webp",
+      "status": 404,
+      "expected": 404,
+      "passed": true
+    },
+    {
+      "path": "/images/documentary/winter-2200.webp",
+      "status": 404,
+      "expected": 404,
+      "passed": true
+    },
+    {
+      "path": "/images/documentary/winter-700.webp",
+      "status": 404,
+      "expected": 404,
+      "passed": true
+    },
+    {
+      "path": "/images/documentary/wreck-1400.webp",
+      "status": 404,
+      "expected": 404,
+      "passed": true
+    },
+    {
+      "path": "/images/documentary/wreck-2200.webp",
+      "status": 404,
+      "expected": 404,
+      "passed": true
+    },
+    {
+      "path": "/images/documentary/wreck-700.webp",
+      "status": 404,
+      "expected": 404,
+      "passed": true
+    },
+    {
+      "path": "/images/historical/elephant-island-1348.webp",
+      "status": 404,
+      "expected": 404,
+      "passed": true
+    },
+    {
+      "path": "/images/historical/elephant-island-700.webp",
+      "status": 404,
+      "expected": 404,
+      "passed": true
+    },
+    {
+      "path": "/images/historical/endurance-1400.webp",
+      "status": 404,
+      "expected": 404,
+      "passed": true
+    },
+    {
+      "path": "/images/historical/endurance-2200.webp",
+      "status": 404,
+      "expected": 404,
+      "passed": true
+    },
+    {
+      "path": "/images/historical/endurance-700.webp",
+      "status": 404,
+      "expected": 404,
+      "passed": true
+    },
+    {
+      "path": "/.env",
+      "status": 404,
+      "expected": 404,
+      "passed": true
+    },
+    {
+      "path": "/.git/HEAD",
+      "status": 404,
+      "expected": 404,
+      "passed": true
+    },
+    {
+      "path": "/research/notebooks/01_data_exploration.ipynb",
+      "status": 404,
+      "expected": 404,
+      "passed": true
+    },
+    {
+      "path": "/data/candidate_observations.csv",
+      "status": 404,
+      "expected": 404,
+      "passed": true
+    },
+    {
+      "path": "/data/normalized_observations.csv",
+      "status": 404,
+      "expected": 404,
+      "passed": true
+    },
+    {
+      "path": "/images/cinematic/iceberg-1000.webp",
+      "status": 200,
+      "expected": 200,
+      "passed": true
+    },
+    {
+      "path": "/images/cinematic/iceberg-1600.webp",
+      "status": 200,
+      "expected": 200,
+      "passed": true
+    },
+    {
+      "path": "/images/cinematic/iceberg-2400.webp",
+      "status": 200,
+      "expected": 200,
+      "passed": true
+    },
+    {
+      "path": "/images/satellite/weddell-radar-1000.webp",
+      "status": 200,
+      "expected": 200,
+      "passed": true
+    },
+    {
+      "path": "/images/satellite/weddell-radar-2000.webp",
+      "status": 200,
+      "expected": 200,
+      "passed": true
+    },
+    {
+      "path": "/images/satellite/weddell-radar-3500.webp",
+      "status": 200,
+      "expected": 200,
+      "passed": true
+    },
+    {
+      "path": "/images/release/south-georgia-800.webp",
+      "status": 200,
+      "expected": 200,
+      "passed": true
+    },
+    {
+      "path": "/images/release/south-georgia-1600.webp",
+      "status": 200,
+      "expected": 200,
+      "passed": true
+    },
+    {
+      "path": "/images/release/south-georgia-2400.webp",
+      "status": 200,
+      "expected": 200,
+      "passed": true
+    },
+    {
+      "path": "/images/release/elephant-800.webp",
+      "status": 200,
+      "expected": 200,
+      "passed": true
+    },
+    {
+      "path": "/images/release/elephant-1600.webp",
+      "status": 200,
+      "expected": 200,
+      "passed": true
+    },
+    {
+      "path": "/images/release/elephant-2400.webp",
+      "status": 200,
+      "expected": 200,
+      "passed": true
+    },
+    {
+      "path": "/images/release/pack-ice-800.webp",
+      "status": 200,
+      "expected": 200,
+      "passed": true
+    },
+    {
+      "path": "/images/release/pack-ice-1600.webp",
+      "status": 200,
+      "expected": 200,
+      "passed": true
+    },
+    {
+      "path": "/images/release/pack-ice-2400.webp",
+      "status": 200,
+      "expected": 200,
+      "passed": true
+    },
+    {
+      "path": "/images/earth/blue-marble-2048.webp",
+      "status": 200,
+      "expected": 200,
+      "passed": true
+    },
+    {
+      "path": "/images/geography/polar-relief-2048.webp",
+      "status": 200,
+      "expected": 200,
+      "passed": true
+    },
+    {
+      "path": "/images/geography/world-relief-2048.webp",
+      "status": 200,
+      "expected": 200,
+      "passed": true
+    },
+    {
+      "path": "/fonts/serif-latin.woff2",
+      "status": 200,
+      "expected": 200,
+      "passed": true
+    },
+    {
+      "path": "/fonts/sans-latin.woff2",
+      "status": 200,
+      "expected": 200,
+      "passed": true
+    },
+    {
+      "path": "/fonts/serif-sc.woff2",
+      "status": 200,
+      "expected": 200,
+      "passed": true
+    },
+    {
+      "path": "/fonts/mono-latin.woff2",
+      "status": 200,
+      "expected": 200,
+      "passed": true
+    },
+    {
+      "path": "/images/antarctica-overview.svg",
+      "status": 200,
+      "expected": 200,
+      "passed": true
+    },
+    {
+      "path": "/images/polar-landscape.svg",
+      "status": 200,
+      "expected": 200,
+      "passed": true
+    },
+    {
+      "path": "/images/cinematic/atmosphere.svg",
+      "status": 200,
+      "expected": 200,
+      "passed": true
+    },
+    {
+      "path": "/social/og-en.jpg",
+      "status": 200,
+      "expected": 200,
+      "passed": true
+    },
+    {
+      "path": "/social/og-zh.jpg",
+      "status": 200,
+      "expected": 200,
+      "passed": true
+    },
+    {
+      "path": "/icon.svg",
+      "status": 200,
+      "expected": 200,
+      "passed": true
+    },
+    {
+      "name": "Public rights registry preserves six external-only historical records plus wreck media exclusion",
+      "historicalCount": 6,
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "scope": "Known public URLs and declared asset files, not a penetration test or Git history removal."
+}

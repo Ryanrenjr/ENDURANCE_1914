@@ -1,6 +1,6 @@
 # Public Beta · Vercel部署准备
 
-配置已准备，未创建Vercel项目、部署或域名，也没有上传文件。引用：[官方项目配置](https://vercel.com/docs/project-configuration)、[Git部署开关](https://vercel.com/docs/project-configuration/git-configuration)、[Node版本](https://vercel.com/docs/functions/runtimes/node-js/node-js-versions)、[缓存头](https://vercel.com/docs/caching/cache-control-headers)。Next.js API另按本地安装版本的static-exports、metadata、robots、sitemap与global-not-found文档核对。
+已获批准并完成Vercel Public Beta生产部署，使用平台提供的endurance-1914.vercel.app，没有购买域名。实际SHA、检查及风险见[部署验收](PUBLIC_BETA_DEPLOYMENT.md)。以下保留配置依据与复现步骤。引用：[官方项目配置](https://vercel.com/docs/project-configuration)、[Git部署开关](https://vercel.com/docs/project-configuration/git-configuration)、[Node版本](https://vercel.com/docs/functions/runtimes/node-js/node-js-versions)、[缓存头](https://vercel.com/docs/caching/cache-control-headers)。Next.js API另按本地安装版本的static-exports、metadata、robots、sitemap与global-not-found文档核对。
 
 | 项目 | 当前配置 |
 | --- | --- |
@@ -25,7 +25,7 @@
 
 所有资源以站点根路径开头；当前不是GitHub Pages仓库子路径构建。静态图像、地图和字体均本地自托管，无付费影像API。源码包含已生成资源，Vercel构建不需要Python、原始大图或科研文件。
 
-## 获得确认后的顺序
+## 后续受控发布与复现顺序
 
 1. 核对Vercel账户／团队、项目、RC提交SHA和环境。
 2. 配置真实origin与Beta索引策略；不要把令牌或.env内容发到聊天或Git。

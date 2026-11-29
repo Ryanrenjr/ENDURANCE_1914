@@ -1,6 +1,6 @@
 # ENDURANCE 1914 · 1.0.0-beta.1 RC
 
-2026-11-29。以main的319d123d5267027480af3c611db48255d46eb8f8为基线，整合尚未提交的Phase 06艺术指导和Phase 07发布准备。正式RC提交SHA见最终交付与git rev-parse HEAD；本次不推送或部署。
+2026-11-29。以main的319d123d5267027480af3c611db48255d46eb8f8为基线，整合尚未提交的Phase 06艺术指导和Phase 07发布准备。RC为89df97c46a4f5b66cfd42300bd91c7ffe6adf01d，已获负责人批准推送。实际部署e738ed32c6ca3c0d7bf1b37259aac7f08f77d943仅追加Next.js适配器输出目录配置修正与文档，不改网站功能。入口与线上结果见[部署报告](docs/PUBLIC_BETA_DEPLOYMENT.md)。
 
 ## 公众版变化
 
