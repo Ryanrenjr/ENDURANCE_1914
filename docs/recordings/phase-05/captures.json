@@ -1,0 +1,69 @@
+{
+  "capturedAt": "2026-11-29",
+  "audio": false,
+  "captures": [
+    {
+      "name": "story-desktop",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "pageErrors": [],
+      "actualBrowserCapture": true
+    },
+    {
+      "name": "story-mobile",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "pageErrors": [],
+      "actualBrowserCapture": true
+    },
+    {
+      "name": "a-journey",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "pageErrors": [],
+      "actualBrowserCapture": true
+    },
+    {
+      "name": "b-ice",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "pageErrors": [],
+      "actualBrowserCapture": true
+    },
+    {
+      "name": "c-voyage",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "pageErrors": [],
+      "actualBrowserCapture": true
+    },
+    {
+      "name": "d-descent",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "pageErrors": [],
+      "actualBrowserCapture": true
+    },
+    {
+      "name": "explore",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "pageErrors": [],
+      "actualBrowserCapture": true
+    }
+  ]
+}

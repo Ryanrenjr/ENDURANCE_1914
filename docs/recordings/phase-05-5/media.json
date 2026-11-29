@@ -1,0 +1,29 @@
+[
+  {
+    "name": "story-desktop",
+    "duration": "00:01:30.88",
+    "nativeBytes": 28012913,
+    "mp4Bytes": 19333706,
+    "nativeSha256": "016a06deef0253c26e559a7e936df12b1472164d62046893a1fb7466e0c7b523",
+    "actualBrowserCapture": true,
+    "audio": false
+  },
+  {
+    "name": "story-mobile",
+    "duration": "00:01:33.28",
+    "nativeBytes": 10504311,
+    "mp4Bytes": 10120377,
+    "nativeSha256": "ce8a46abfab887e82c155fa71e617c180e5ccaf8ea48100b10458887357861d9",
+    "actualBrowserCapture": true,
+    "audio": false
+  },
+  {
+    "name": "explore-timeline",
+    "duration": "00:00:19.60",
+    "nativeBytes": 5873355,
+    "mp4Bytes": 1598718,
+    "nativeSha256": "c41d075d6387d289b59768609f94760cc59c3b119ca6eb71cf66a65403c86d81",
+    "actualBrowserCapture": true,
+    "audio": false
+  }
+]

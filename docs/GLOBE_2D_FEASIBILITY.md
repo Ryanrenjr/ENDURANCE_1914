@@ -1,5 +1,7 @@
 # CesiumJS 与 OpenLayers 协同：Phase 03A 可行性评估
 
+留档说明（2026-11-29）：本文件记录 03A 当时的评估，不代表当前禁止三维。负责人在 Phase 05 已授权实际地球体验，现采用按需加载 Three.js 真实纹理椭球与 OpenLayers 回退，见 ARCHITECTURE.md 的 ADR-010、PHASE_05_VALIDATION.md。Cesium 仍未安装，专业研究仍暂停。
+
 结论：静态网站中按需加入三维上下文在架构上可行，但目前没有数据和设备验证理由替换 OpenLayers。建议保留 OL 为主要科学地图，未来只在全球定位场景评估 CesiumJS。本阶段没有安装、导入或实现 CesiumJS。
 
 ## 已核验的事实与推断

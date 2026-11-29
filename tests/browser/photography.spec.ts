@@ -21,6 +21,6 @@ test('photographs decode locally, retain provenance and use responsive sources',
   const mobileSrc = await hero.evaluate(img => (img as HTMLImageElement).currentSrc);
   expect(mobileSrc).toContain('1000.webp');
   const metrics = await page.evaluate(() => ({ navigation: performance.getEntriesByType('navigation')[0]?.toJSON(), images: performance.getEntriesByType('resource').filter(entry => (entry as PerformanceResourceTiming).initiatorType === 'img').map(entry => entry.toJSON()) }));
-  writeFileSync('docs/screenshots/phase-02-final/loading-check.json', JSON.stringify({ desktopSrc, mobileSrc, metrics, note: 'Local unthrottled headless Edge; not a field performance score.' }, null, 2));
+  writeFileSync('docs/screenshots/phase-05-5/home-regression/loading-check.json', JSON.stringify({ desktopSrc, mobileSrc, metrics, note: 'Local unthrottled headless Edge; not a field performance score.' }, null, 2));
   expect(errors).toEqual([]);
 });

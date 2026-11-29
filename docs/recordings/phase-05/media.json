@@ -1,0 +1,65 @@
+[
+  {
+    "name": "a-journey",
+    "duration": "00:00:11.44",
+    "nativeBytes": 3440690,
+    "mp4Bytes": 961181,
+    "nativeSha256": "8c79b533ba1058d40bf9a6b1438ded288c7bbc500e03c3c9be96b574c943f58f",
+    "actualBrowserCapture": true,
+    "audio": false
+  },
+  {
+    "name": "b-ice",
+    "duration": "00:00:09.48",
+    "nativeBytes": 2881627,
+    "mp4Bytes": 960175,
+    "nativeSha256": "bb9f82632e80f5f72a93dd38ab36470be4b6b539e35395087b524667cffcf1a3",
+    "actualBrowserCapture": true,
+    "audio": false
+  },
+  {
+    "name": "c-voyage",
+    "duration": "00:00:13.80",
+    "nativeBytes": 3593981,
+    "mp4Bytes": 1768136,
+    "nativeSha256": "972e073a7ced14e69f29900f2e16aff96c0f0ff4e5e2ad307ad8fa502327f744",
+    "actualBrowserCapture": true,
+    "audio": false
+  },
+  {
+    "name": "d-descent",
+    "duration": "00:00:15.60",
+    "nativeBytes": 3919093,
+    "mp4Bytes": 2012235,
+    "nativeSha256": "659b4b81424a1468f5ab21ae1649a69a0958173410d086251fd44959e60028c9",
+    "actualBrowserCapture": true,
+    "audio": false
+  },
+  {
+    "name": "explore",
+    "duration": "00:00:11.72",
+    "nativeBytes": 2560353,
+    "mp4Bytes": 663455,
+    "nativeSha256": "3359a0f52789b0eff237fbc958563d2c55c6bfbc83c0989b7fcdaabe0dc8402a",
+    "actualBrowserCapture": true,
+    "audio": false
+  },
+  {
+    "name": "story-desktop",
+    "duration": "00:01:04.00",
+    "nativeBytes": 19528335,
+    "mp4Bytes": 13783765,
+    "nativeSha256": "a8414c0a894550b1fc241542fdaad86f76403e186dca4966f50e3b37744ed15b",
+    "actualBrowserCapture": true,
+    "audio": false
+  },
+  {
+    "name": "story-mobile",
+    "duration": "00:00:58.04",
+    "nativeBytes": 6057945,
+    "mp4Bytes": 6067277,
+    "nativeSha256": "63f93dab6cd294ae67e7b4db2ba740a7a815edf1926b20799d16807aaffbd694",
+    "actualBrowserCapture": true,
+    "audio": false
+  }
+]

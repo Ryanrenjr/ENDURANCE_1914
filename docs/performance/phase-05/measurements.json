@@ -1,0 +1,211 @@
+{
+  "measuredAt": "2026-11-29",
+  "browser": "Edge headless",
+  "physicalDeviceAudit": false,
+  "homepageGlobeRequests": 0,
+  "globeChunks": [
+    {
+      "file": "3wx_8c8653ba5.js",
+      "rawBytes": 545259,
+      "gzipBytes": 134114
+    }
+  ],
+  "results": [
+    {
+      "profile": "local unthrottled / cold cache",
+      "readableAtMs": 363.09999990463257,
+      "globeReadyOrFallbackAtMs": 755.2999999523163,
+      "globeState": "ready",
+      "frameTiming": {
+        "sampledFrames": 121,
+        "medianMs": 16.699999999999932,
+        "p95Ms": 17
+      },
+      "lcp": 248,
+      "cls": 0,
+      "paint": [
+        {
+          "name": "first-paint",
+          "startTime": 248
+        },
+        {
+          "name": "first-contentful-paint",
+          "startTime": 248
+        }
+      ],
+      "transferBytes": 1896285,
+      "resources": [
+        {
+          "url": "/_next/static/chunks/1c45c_wkfb-0u.css",
+          "bytes": 36468
+        },
+        {
+          "url": "/_next/static/chunks/08bghgou6r6hq.css",
+          "bytes": 30886
+        },
+        {
+          "url": "/_next/static/chunks/310vm2bl3xxpt.js",
+          "bytes": 5664
+        },
+        {
+          "url": "/_next/static/chunks/1wnov70f88xjy.js",
+          "bytes": 29427
+        },
+        {
+          "url": "/_next/static/chunks/turbopack-2u1d16houkiyo.js",
+          "bytes": 10274
+        },
+        {
+          "url": "/_next/static/chunks/0c98xzjfks9hq.js",
+          "bytes": 170273
+        },
+        {
+          "url": "/_next/static/chunks/39_j1bdzreq0m.js",
+          "bytes": 229588
+        },
+        {
+          "url": "/_next/static/chunks/3qfy96eoyh-ek.js",
+          "bytes": 14294
+        },
+        {
+          "url": "/_next/static/chunks/1zgf1wb_8488y.js",
+          "bytes": 16888
+        },
+        {
+          "url": "/_next/static/chunks/1v01l6nctuqow.js",
+          "bytes": 101692
+        },
+        {
+          "url": "/_next/static/chunks/3bp8f45w9rdwf.js",
+          "bytes": 87977
+        },
+        {
+          "url": "/_next/static/chunks/34sv7yfjs0pgw.js",
+          "bytes": 437472
+        },
+        {
+          "url": "/icon.svg",
+          "bytes": 518
+        },
+        {
+          "url": "/_next/static/chunks/0kudli03cvwnq.js",
+          "bytes": 3941
+        },
+        {
+          "url": "/_next/static/chunks/3d24ggmjq088o.css",
+          "bytes": 5563
+        },
+        {
+          "url": "/_next/static/chunks/3wx_8c8653ba5.js",
+          "bytes": 545559
+        },
+        {
+          "url": "/data/antarctica-110m.geojson",
+          "bytes": 16733
+        },
+        {
+          "url": "/images/earth/blue-marble-2048.webp",
+          "bytes": 153068
+        }
+      ]
+    },
+    {
+      "profile": "4x CPU / 1.5Mbps / 150ms RTT, uncompressed local server",
+      "readableAtMs": 1894.2999999523163,
+      "globeReadyOrFallbackAtMs": 11665.299999952316,
+      "globeState": "ready",
+      "frameTiming": {
+        "sampledFrames": 121,
+        "medianMs": 16.69999999999891,
+        "p95Ms": 17
+      },
+      "lcp": 1788,
+      "cls": 0,
+      "paint": [
+        {
+          "name": "first-paint",
+          "startTime": 1788
+        },
+        {
+          "name": "first-contentful-paint",
+          "startTime": 1788
+        }
+      ],
+      "transferBytes": 1896285,
+      "resources": [
+        {
+          "url": "/_next/static/chunks/1c45c_wkfb-0u.css",
+          "bytes": 36468
+        },
+        {
+          "url": "/_next/static/chunks/08bghgou6r6hq.css",
+          "bytes": 30886
+        },
+        {
+          "url": "/_next/static/chunks/310vm2bl3xxpt.js",
+          "bytes": 5664
+        },
+        {
+          "url": "/_next/static/chunks/1wnov70f88xjy.js",
+          "bytes": 29427
+        },
+        {
+          "url": "/_next/static/chunks/0c98xzjfks9hq.js",
+          "bytes": 170273
+        },
+        {
+          "url": "/_next/static/chunks/39_j1bdzreq0m.js",
+          "bytes": 229588
+        },
+        {
+          "url": "/_next/static/chunks/turbopack-2u1d16houkiyo.js",
+          "bytes": 10274
+        },
+        {
+          "url": "/_next/static/chunks/3qfy96eoyh-ek.js",
+          "bytes": 14294
+        },
+        {
+          "url": "/_next/static/chunks/1zgf1wb_8488y.js",
+          "bytes": 16888
+        },
+        {
+          "url": "/_next/static/chunks/1v01l6nctuqow.js",
+          "bytes": 101692
+        },
+        {
+          "url": "/_next/static/chunks/3bp8f45w9rdwf.js",
+          "bytes": 87977
+        },
+        {
+          "url": "/_next/static/chunks/34sv7yfjs0pgw.js",
+          "bytes": 437472
+        },
+        {
+          "url": "/icon.svg",
+          "bytes": 518
+        },
+        {
+          "url": "/_next/static/chunks/0kudli03cvwnq.js",
+          "bytes": 3941
+        },
+        {
+          "url": "/_next/static/chunks/3d24ggmjq088o.css",
+          "bytes": 5563
+        },
+        {
+          "url": "/_next/static/chunks/3wx_8c8653ba5.js",
+          "bytes": 545559
+        },
+        {
+          "url": "/data/antarctica-110m.geojson",
+          "bytes": 16733
+        },
+        {
+          "url": "/images/earth/blue-marble-2048.webp",
+          "bytes": 153068
+        }
+      ]
+    }
+  ]
+}

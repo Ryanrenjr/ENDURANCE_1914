@@ -1,147 +1,1118 @@
 [
   {
+    "id": "expedition-start",
+    "chapterId": "into-the-unknown",
+    "anchorId": "into-the-unknown",
+    "era": "expedition",
+    "date": "1914-08-08",
+    "precision": "day",
+    "historicalDateOrRange": {
+      "start": "1914-08-08",
+      "precision": "day",
+      "label": {
+        "en": "8 AUG 1914",
+        "zh": "1914年8月8日"
+      }
+    },
+    "title": {
+      "en": "A crossing is planned",
+      "zh": "计划横贯南极"
+    },
+    "summary": {
+      "en": "Polar explorer Ernest Shackleton aims to cross Antarctica from the Weddell Sea through the South Pole to the Ross Sea. Endurance, a three-masted expedition ship, leaves Plymouth; Shackleton joins later.",
+      "zh": "南极探险家欧内斯特·沙克尔顿希望从威德尔海一侧，经南极点穿越大陆至罗斯海。运送队伍与物资的三桅船坚忍号从普利茅斯启程，沙克尔顿随后加入。"
+    },
+    "locationId": "plymouth",
+    "locationLabel": {
+      "en": "Plymouth, Britain",
+      "zh": "英国·普利茅斯"
+    },
+    "expeditionPhase": "navigation",
+    "groupState": {
+      "total": 28,
+      "status": "assembling",
+      "label": {
+        "en": "The final Endurance party: 28",
+        "zh": "最终组成坚忍号队伍的28人"
+      },
+      "branches": [
+        {
+          "id": "party",
+          "count": 28,
+          "label": {
+            "en": "The 28 people followed in this documentary",
+            "zh": "本片追踪的最终队伍，非出港当日乘员清单"
+          },
+          "locationId": null
+        }
+      ]
+    },
+    "currentObjective": {
+      "en": "Reach the Weddell Sea and make a continental crossing",
+      "zh": "前往威德尔海，准备横贯南极"
+    },
+    "nextCause": {
+      "en": "After Atlantic stops, South Georgia becomes the final staging point.",
+      "zh": "横渡大西洋后，南乔治亚岛成为最后的整备地点。"
+    },
+    "evidenceType": "Historical record",
+    "sourceIds": [
+      "south",
+      "sght",
+      "rmg-shackleton"
+    ],
+    "evidenceNote": {
+      "en": "Published historical account; modern place reference, not a precise ship fix.",
+      "zh": "据历史文献叙述；地名为现代参照，不是精确历史船位。"
+    },
+    "activeMapRegion": {
+      "center": [
+        -30,
+        -5
+      ],
+      "zoom": 0.7,
+      "global": true
+    },
+    "spatialMeaning": "regional_or_place_context_not_event_fix"
+  },
+  {
     "id": "departure",
     "chapterId": "into-the-unknown",
+    "anchorId": "event-departure",
+    "era": "expedition",
     "date": "1914-12-05",
     "precision": "day",
+    "historicalDateOrRange": {
+      "start": "1914-12-05",
+      "precision": "day",
+      "label": {
+        "en": "5 DEC 1914",
+        "zh": "1914年12月5日"
+      }
+    },
+    "title": {
+      "en": "Last departure from South Georgia",
+      "zh": "离开南乔治亚岛"
+    },
+    "summary": {
+      "en": "All twenty-eight head south aboard Endurance. The aim is to land on the Antarctic coast, not merely reach the Pole.",
+      "zh": "28人乘坚忍号向南驶去。他们要先在南极海岸登陆，再完成横贯大陆的计划。"
+    },
     "locationId": "grytviken",
-    "spatialMeaning": "regional_or_place_context_not_event_fix",
+    "locationLabel": {
+      "en": "South Georgia → Weddell Sea",
+      "zh": "南乔治亚岛 → 威德尔海"
+    },
+    "expeditionPhase": "navigation",
+    "groupState": {
+      "total": 28,
+      "status": "together",
+      "label": {
+        "en": "28 aboard Endurance",
+        "zh": "28人在坚忍号上"
+      },
+      "branches": [
+        {
+          "id": "party",
+          "count": 28,
+          "label": {
+            "en": "The Endurance party",
+            "zh": "坚忍号队伍"
+          },
+          "locationId": "weddell-sea"
+        }
+      ]
+    },
+    "currentObjective": {
+      "en": "Find a landing place on the Weddell coast",
+      "zh": "寻找威德尔海岸的登陆地点"
+    },
+    "nextCause": {
+      "en": "Pack ice closes the passages before the landing can happen.",
+      "zh": "尚未登陆，海冰就逐渐封住了通路。"
+    },
+    "evidenceType": "Historical record",
     "sourceIds": [
       "south",
       "sght"
     ],
-    "title": {
-      "en": "Into the Unknown",
-      "zh": "驶向未知"
-    }
+    "evidenceNote": {
+      "en": "Published historical account; modern place reference, not a precise ship fix.",
+      "zh": "据历史文献叙述；地名为现代参照，不是精确历史船位。"
+    },
+    "activeMapRegion": {
+      "center": [
+        -40,
+        -63
+      ],
+      "zoom": 2.1,
+      "global": false
+    },
+    "spatialMeaning": "regional_or_place_context_not_event_fix"
   },
   {
     "id": "beset",
     "chapterId": "trapped",
+    "anchorId": "trapped",
+    "era": "expedition",
     "date": "1915-01",
     "precision": "month",
+    "historicalDateOrRange": {
+      "start": "1915-01",
+      "precision": "month",
+      "label": {
+        "en": "JAN 1915",
+        "zh": "1915年1月"
+      }
+    },
+    "title": {
+      "en": "The ship is held by sea ice",
+      "zh": "坚忍号被海冰困住"
+    },
+    "summary": {
+      "en": "Wind and moving pack ice close around the hull. The ship cannot choose its course; the ice carries it instead.",
+      "zh": "风与移动的浮冰在船体周围合拢。船失去自由航行的能力，开始被冰带着漂移。"
+    },
     "locationId": "weddell-sea",
-    "spatialMeaning": "regional_or_place_context_not_event_fix",
+    "locationLabel": {
+      "en": "Weddell Sea",
+      "zh": "威德尔海"
+    },
+    "expeditionPhase": "ice-drift",
+    "groupState": {
+      "total": 28,
+      "status": "together",
+      "label": {
+        "en": "28 aboard Endurance",
+        "zh": "28人在坚忍号上"
+      },
+      "branches": [
+        {
+          "id": "party",
+          "count": 28,
+          "label": {
+            "en": "The Endurance party",
+            "zh": "坚忍号队伍"
+          },
+          "locationId": "weddell-sea"
+        }
+      ]
+    },
+    "currentObjective": {
+      "en": "Keep the ship and party safe; wait for release",
+      "zh": "保住船与队伍，等待冰面松开"
+    },
+    "nextCause": {
+      "en": "The ice does not release the ship before the southern winter.",
+      "zh": "海冰没有及时松开，南半球的冬季到来了。"
+    },
+    "evidenceType": "Historical record",
     "sourceIds": [
       "south",
-      "sght"
+      "sght",
+      "rmg-shackleton"
     ],
-    "title": {
-      "en": "Trapped",
-      "zh": "被冰封的世界"
-    }
+    "evidenceNote": {
+      "en": "Sources differ between 18 and 19 January; month precision is retained.",
+      "zh": "来源对1月18／19日存在差异，本片保留月份精度。"
+    },
+    "activeMapRegion": {
+      "center": [
+        -45,
+        -73
+      ],
+      "zoom": 2.6,
+      "global": false
+    },
+    "spatialMeaning": "regional_or_place_context_not_event_fix"
   },
   {
     "id": "winter",
     "chapterId": "the-long-winter",
-    "date": "1915",
-    "precision": "year",
+    "anchorId": "the-long-winter",
+    "era": "expedition",
+    "date": "1915-05/1915-08",
+    "precision": "month-range",
+    "historicalDateOrRange": {
+      "start": "1915-05",
+      "precision": "month-range",
+      "label": {
+        "en": "MAY–AUG 1915",
+        "zh": "1915年5—8月"
+      },
+      "end": "1915-08"
+    },
+    "title": {
+      "en": "Winter aboard a drifting ship",
+      "zh": "在漂移的船上越冬"
+    },
+    "summary": {
+      "en": "Routine, dogs, equipment and shared work sustain twenty-eight people. Ice drift and pressure continue through the dark season.",
+      "zh": "照料雪橇犬、维护装备与共同劳动维系着28人的生活。黑暗季节里，漂移与冰压并没有停止。"
+    },
     "locationId": "weddell-sea",
-    "spatialMeaning": "regional_or_place_context_not_event_fix",
+    "locationLabel": {
+      "en": "Weddell Sea",
+      "zh": "威德尔海"
+    },
+    "expeditionPhase": "ice-drift",
+    "groupState": {
+      "total": 28,
+      "status": "together",
+      "label": {
+        "en": "28 aboard Endurance",
+        "zh": "28人在坚忍号上"
+      },
+      "branches": [
+        {
+          "id": "party",
+          "count": 28,
+          "label": {
+            "en": "The Endurance party",
+            "zh": "坚忍号队伍"
+          },
+          "locationId": "weddell-sea"
+        }
+      ]
+    },
+    "currentObjective": {
+      "en": "Endure winter and preserve the shelter",
+      "zh": "度过冬季，保存船舶这处庇护"
+    },
+    "nextCause": {
+      "en": "As the months pass, pressure begins to destroy the hull.",
+      "zh": "数月过去，冰压开始破坏船体。"
+    },
+    "evidenceType": "Historical record",
     "sourceIds": [
       "south",
       "sght"
     ],
-    "title": {
-      "en": "The Long Winter",
-      "zh": "漫长的极夜"
-    }
+    "evidenceNote": {
+      "en": "May–August is an editorial winter interval, not exact polar-night boundaries.",
+      "zh": "5—8月用于概述越冬阶段，不是精确的极夜起止观测。"
+    },
+    "activeMapRegion": {
+      "center": [
+        -45,
+        -73
+      ],
+      "zoom": 2.7,
+      "global": false
+    },
+    "spatialMeaning": "regional_or_place_context_not_event_fix"
   },
   {
     "id": "abandon",
     "chapterId": "abandon-ship",
+    "anchorId": "abandon-ship",
+    "era": "expedition",
     "date": "1915-10-27",
     "precision": "day",
+    "historicalDateOrRange": {
+      "start": "1915-10-27",
+      "precision": "day",
+      "label": {
+        "en": "27 OCT 1915",
+        "zh": "1915年10月27日"
+      }
+    },
+    "title": {
+      "en": "Leave Endurance",
+      "zh": "弃船"
+    },
+    "summary": {
+      "en": "With the hull beyond saving, Shackleton orders the party onto the ice. Boats and supplies become their means of survival.",
+      "zh": "船体已无法挽救，沙克尔顿下令全员转移到冰面。小艇与物资成了生存的依靠。"
+    },
     "locationId": "weddell-sea",
-    "spatialMeaning": "regional_or_place_context_not_event_fix",
+    "locationLabel": {
+      "en": "Weddell Sea ice",
+      "zh": "威德尔海浮冰上"
+    },
+    "expeditionPhase": "ice-camp",
+    "groupState": {
+      "total": 28,
+      "status": "together",
+      "label": {
+        "en": "28 living on the ice",
+        "zh": "28人在冰面求生"
+      },
+      "branches": [
+        {
+          "id": "party",
+          "count": 28,
+          "label": {
+            "en": "Ice camps",
+            "zh": "冰面营地"
+          },
+          "locationId": "weddell-sea"
+        }
+      ]
+    },
+    "currentObjective": {
+      "en": "Save lives, boats and supplies",
+      "zh": "保住人员、小艇与补给"
+    },
+    "nextCause": {
+      "en": "The damaged ship cannot remain their home; it will sink.",
+      "zh": "残船再也不能作为住所，最终沉入海中。"
+    },
+    "evidenceType": "Historical record",
     "sourceIds": [
       "south",
-      "sght"
+      "nsw-diary",
+      "rgs-timeline"
     ],
+    "evidenceNote": {
+      "en": "Published historical account; modern place reference, not a precise ship fix.",
+      "zh": "据历史文献叙述；地名为现代参照，不是精确历史船位。"
+    },
+    "activeMapRegion": {
+      "center": [
+        -45,
+        -70
+      ],
+      "zoom": 2.7,
+      "global": false
+    },
+    "spatialMeaning": "regional_or_place_context_not_event_fix"
+  },
+  {
+    "id": "sinking",
+    "chapterId": "abandon-ship",
+    "anchorId": "event-sinking",
+    "era": "expedition",
+    "date": "1915-11-21",
+    "precision": "day",
+    "historicalDateOrRange": {
+      "start": "1915-11-21",
+      "precision": "day",
+      "label": {
+        "en": "21 NOV 1915",
+        "zh": "1915年11月21日"
+      }
+    },
     "title": {
-      "en": "Abandon Ship",
-      "zh": "弃船"
-    }
+      "en": "Endurance sinks",
+      "zh": "坚忍号沉没"
+    },
+    "summary": {
+      "en": "The ship disappears below the ice. Twenty-eight people are alive above it; the continental crossing is over.",
+      "zh": "船沉入冰下，28个人还活在冰面上。横贯南极的目标已经结束。"
+    },
+    "locationId": "weddell-sea",
+    "locationLabel": {
+      "en": "Weddell Sea",
+      "zh": "威德尔海"
+    },
+    "expeditionPhase": "ice-camp",
+    "groupState": {
+      "total": 28,
+      "status": "together",
+      "label": {
+        "en": "28 living on the ice",
+        "zh": "28人在冰面求生"
+      },
+      "branches": [
+        {
+          "id": "party",
+          "count": 28,
+          "label": {
+            "en": "Ice camps",
+            "zh": "冰面营地"
+          },
+          "locationId": "weddell-sea"
+        }
+      ]
+    },
+    "currentObjective": {
+      "en": "Bring every member of the party home",
+      "zh": "让队伍的每个人回家"
+    },
+    "nextCause": {
+      "en": "The only shelter left is a camp on moving sea ice.",
+      "zh": "他们只能把营地建在不断移动的海冰上。"
+    },
+    "evidenceType": "Historical record",
+    "sourceIds": [
+      "south",
+      "sght",
+      "rgs-timeline"
+    ],
+    "evidenceNote": {
+      "en": "Published historical account; modern place reference, not a precise ship fix.",
+      "zh": "据历史文献叙述；地名为现代参照，不是精确历史船位。"
+    },
+    "activeMapRegion": {
+      "center": [
+        -45,
+        -70
+      ],
+      "zoom": 2.7,
+      "global": false
+    },
+    "spatialMeaning": "regional_or_place_context_not_event_fix"
   },
   {
     "id": "camp",
     "chapterId": "survival-on-ice",
-    "date": "1915-10/1916-04",
-    "precision": "interval",
+    "anchorId": "survival-on-ice",
+    "era": "expedition",
+    "date": "1915-11-21",
+    "precision": "day-range",
+    "historicalDateOrRange": {
+      "start": "1915-11-21",
+      "end": "1916-04-09",
+      "precision": "day-range",
+      "label": {
+        "en": "21 NOV 1915–9 APR 1916",
+        "zh": "1915年11月21日—1916年4月9日"
+      }
+    },
+    "title": {
+      "en": "A home on temporary ground",
+      "zh": "把浮冰当作家园"
+    },
+    "summary": {
+      "en": "Ocean Camp and Patience Camp keep the party together while they drift. No exact camp track is published here.",
+      "zh": "Ocean Camp与Patience Camp维系着共同生活，营地却一直随冰漂移。本图不发布未经核验的营地轨迹。"
+    },
     "locationId": "weddell-sea",
-    "spatialMeaning": "regional_or_place_context_not_event_fix",
+    "locationLabel": {
+      "en": "Drifting ice in the Weddell Sea",
+      "zh": "威德尔海的漂移浮冰"
+    },
+    "expeditionPhase": "ice-camp",
+    "groupState": {
+      "total": 28,
+      "status": "together",
+      "label": {
+        "en": "28 living on the ice",
+        "zh": "28人在冰面求生"
+      },
+      "branches": [
+        {
+          "id": "party",
+          "count": 28,
+          "label": {
+            "en": "Ice camps",
+            "zh": "冰面营地"
+          },
+          "locationId": "weddell-sea"
+        }
+      ]
+    },
+    "currentObjective": {
+      "en": "Wait for a chance to launch the boats",
+      "zh": "等待能够乘小艇离开的机会"
+    },
+    "nextCause": {
+      "en": "When the floe breaks, remaining on it is no longer an option.",
+      "zh": "浮冰开裂后，继续留在冰上已不再安全。"
+    },
+    "evidenceType": "Historical record",
     "sourceIds": [
       "south",
       "sght"
     ],
+    "evidenceNote": {
+      "en": "This narrative interval runs from the sinking to departure in boats. It is not a dated camp-establishment claim or a continuous observed drift track.",
+      "zh": "叙事范围以沉船和救生艇出发两事件为边界，不表示营地在此日建立，也不是连续观测的漂移轨迹。"
+    },
+    "activeMapRegion": {
+      "center": [
+        -50,
+        -66
+      ],
+      "zoom": 2.7,
+      "global": false
+    },
+    "spatialMeaning": "regional_or_place_context_not_event_fix"
+  },
+  {
+    "id": "ice-departure",
+    "chapterId": "survival-on-ice",
+    "anchorId": "event-ice-departure",
+    "era": "expedition",
+    "date": "1916-04-09",
+    "precision": "day",
+    "historicalDateOrRange": {
+      "start": "1916-04-09",
+      "precision": "day",
+      "label": {
+        "en": "9 APR 1916",
+        "zh": "1916年4月9日"
+      }
+    },
     "title": {
-      "en": "Survival on Ice",
-      "zh": "浮冰上的家园"
-    }
+      "en": "Three boats leave the ice",
+      "zh": "乘三艘小艇离开浮冰"
+    },
+    "summary": {
+      "en": "The party launches James Caird, Dudley Docker and Stancomb Wills. They need solid land; their immediate destination changes with weather and conditions.",
+      "zh": "队伍乘James Caird、Dudley Docker与Stancomb Wills三艘小艇离开冰面。他们需要坚实陆地，并随海况调整去向。"
+    },
+    "locationId": "weddell-sea",
+    "locationLabel": {
+      "en": "From the pack toward Elephant Island",
+      "zh": "从浮冰海域前往象岛"
+    },
+    "expeditionPhase": "lifeboats",
+    "groupState": {
+      "total": 28,
+      "status": "together",
+      "label": {
+        "en": "28 in three open boats",
+        "zh": "28人分乘三艘小艇"
+      },
+      "branches": [
+        {
+          "id": "boats",
+          "count": 28,
+          "label": {
+            "en": "Seeking land in three boats",
+            "zh": "乘三艇寻找陆地"
+          },
+          "locationId": "weddell-sea"
+        }
+      ]
+    },
+    "currentObjective": {
+      "en": "Reach land before exposure defeats the party",
+      "zh": "在海上暴露耗尽体力前抵达陆地"
+    },
+    "nextCause": {
+      "en": "Six days at sea bring the boats to Elephant Island.",
+      "zh": "六天后，三艘小艇抵达象岛。"
+    },
+    "evidenceType": "Historical record",
+    "sourceIds": [
+      "south",
+      "sght",
+      "rgs-timeline"
+    ],
+    "evidenceNote": {
+      "en": "Published historical account; modern place reference, not a precise ship fix.",
+      "zh": "据历史文献叙述；地名为现代参照，不是精确历史船位。"
+    },
+    "activeMapRegion": {
+      "center": [
+        -53,
+        -63
+      ],
+      "zoom": 3,
+      "global": false
+    },
+    "spatialMeaning": "regional_or_place_context_not_event_fix"
   },
   {
     "id": "landfall",
     "chapterId": "elephant-island",
+    "anchorId": "elephant-island",
+    "era": "expedition",
     "date": "1916-04-15",
     "precision": "day",
+    "historicalDateOrRange": {
+      "start": "1916-04-15",
+      "precision": "day",
+      "label": {
+        "en": "15 APR 1916",
+        "zh": "1916年4月15日"
+      }
+    },
+    "title": {
+      "en": "Land, but no rescue route",
+      "zh": "登陆象岛，仍需寻找救援"
+    },
+    "summary": {
+      "en": "All twenty-eight reach Elephant Island. It offers ground and shelter, but lies away from regular shipping; waiting alone may not bring help.",
+      "zh": "28人全部抵达象岛。岛屿提供了陆地与庇护，却远离常规航线，单纯等待未必等得到救援。"
+    },
     "locationId": "elephant-island",
-    "spatialMeaning": "regional_or_place_context_not_event_fix",
+    "locationLabel": {
+      "en": "Elephant Island",
+      "zh": "象岛"
+    },
+    "expeditionPhase": "lifeboats",
+    "groupState": {
+      "total": 28,
+      "status": "together",
+      "label": {
+        "en": "28 on Elephant Island",
+        "zh": "28人抵达象岛"
+      },
+      "branches": [
+        {
+          "id": "party",
+          "count": 28,
+          "label": {
+            "en": "On Elephant Island",
+            "zh": "象岛队伍"
+          },
+          "locationId": "elephant-island"
+        }
+      ]
+    },
+    "currentObjective": {
+      "en": "Find a way to bring outside help",
+      "zh": "设法把外界的救援带回来"
+    },
+    "nextCause": {
+      "en": "South Georgia has whaling stations. A small party must try to reach them.",
+      "zh": "南乔治亚岛有捕鲸站，一小队人必须尝试前去求援。"
+    },
+    "evidenceType": "Historical record",
     "sourceIds": [
       "south",
-      "sght"
+      "rgs-timeline"
     ],
-    "title": {
-      "en": "Elephant Island",
-      "zh": "孤岛"
-    }
+    "evidenceNote": {
+      "en": "Published historical account; modern place reference, not a precise ship fix.",
+      "zh": "据历史文献叙述；地名为现代参照，不是精确历史船位。"
+    },
+    "activeMapRegion": {
+      "center": [
+        -55.12,
+        -61.14
+      ],
+      "zoom": 4,
+      "global": false
+    },
+    "spatialMeaning": "regional_or_place_context_not_event_fix"
   },
   {
     "id": "caird",
     "chapterId": "the-impossible-voyage",
-    "date": "1916-04-24/1916-05-10",
-    "precision": "interval",
-    "locationId": "south-georgia",
-    "spatialMeaning": "regional_or_place_context_not_event_fix",
+    "anchorId": "the-impossible-voyage",
+    "era": "expedition",
+    "date": "1916-04-24",
+    "precision": "day",
+    "historicalDateOrRange": {
+      "start": "1916-04-24",
+      "precision": "day",
+      "label": {
+        "en": "24 APR 1916",
+        "zh": "1916年4月24日"
+      }
+    },
+    "title": {
+      "en": "Six leave; twenty-two wait",
+      "zh": "6人出发，22人留守"
+    },
+    "summary": {
+      "en": "Shackleton and five companions sail James Caird toward South Georgia. Frank Wild leads the twenty-two who remain on Elephant Island.",
+      "zh": "沙克尔顿与五名同伴乘James Caird驶向南乔治亚岛；弗兰克·怀尔德带领22人留在象岛。"
+    },
+    "locationId": "elephant-island",
+    "locationLabel": {
+      "en": "Elephant Island → South Georgia",
+      "zh": "象岛 → 南乔治亚岛"
+    },
+    "expeditionPhase": "caird",
+    "groupState": {
+      "total": 28,
+      "status": "split",
+      "label": {
+        "en": "6 seek help · 22 wait",
+        "zh": "6人求援 · 22人留守"
+      },
+      "branches": [
+        {
+          "id": "caird",
+          "count": 6,
+          "label": {
+            "en": "Seeking help in James Caird",
+            "zh": "乘James Caird求援"
+          },
+          "locationId": "south-georgia"
+        },
+        {
+          "id": "islanders",
+          "count": 22,
+          "label": {
+            "en": "Waiting with Frank Wild",
+            "zh": "由弗兰克·怀尔德带领留守"
+          },
+          "locationId": "elephant-island"
+        }
+      ]
+    },
+    "currentObjective": {
+      "en": "Reach people who can organise a rescue",
+      "zh": "找到能够组织救援的人"
+    },
+    "nextCause": {
+      "en": "Reaching South Georgia is only the first part: help is on the other side.",
+      "zh": "抵达南乔治亚岛只是第一步，有人居住的捕鲸站还在岛的另一侧。"
+    },
+    "evidenceType": "Historical record",
     "sourceIds": [
       "south",
-      "sght"
+      "sght",
+      "rgs-timeline"
     ],
+    "evidenceNote": {
+      "en": "Published historical account; modern place reference, not a precise ship fix.",
+      "zh": "据历史文献叙述；地名为现代参照，不是精确历史船位。"
+    },
+    "activeMapRegion": {
+      "center": [
+        -43,
+        -59
+      ],
+      "zoom": 2.7,
+      "global": false
+    },
+    "spatialMeaning": "regional_or_place_context_not_event_fix"
+  },
+  {
+    "id": "south-georgia-landfall",
+    "chapterId": "the-impossible-voyage",
+    "anchorId": "event-south-georgia",
+    "era": "expedition",
+    "date": "1916-05-10",
+    "precision": "day",
+    "historicalDateOrRange": {
+      "start": "1916-05-10",
+      "precision": "day",
+      "label": {
+        "en": "10 MAY 1916",
+        "zh": "1916年5月10日"
+      }
+    },
     "title": {
-      "en": "The Impossible Voyage",
-      "zh": "跨越南大洋"
-    }
+      "en": "The six reach South Georgia",
+      "zh": "6人抵达南乔治亚岛"
+    },
+    "summary": {
+      "en": "The boat reaches the southern coast. The twenty-two on Elephant Island still have no news; a mountain crossing now stands between the six and help.",
+      "zh": "小艇抵达南岸，象岛上的22人仍不知道结果。求援队与外界之间，还隔着山区。"
+    },
+    "locationId": "south-georgia",
+    "locationLabel": {
+      "en": "South Georgia, southern shore",
+      "zh": "南乔治亚岛南岸"
+    },
+    "expeditionPhase": "caird",
+    "groupState": {
+      "total": 28,
+      "status": "split",
+      "label": {
+        "en": "6 seek help · 22 wait",
+        "zh": "6人求援 · 22人留守"
+      },
+      "branches": [
+        {
+          "id": "caird",
+          "count": 6,
+          "label": {
+            "en": "Seeking help in James Caird",
+            "zh": "乘James Caird求援"
+          },
+          "locationId": "south-georgia"
+        },
+        {
+          "id": "islanders",
+          "count": 22,
+          "label": {
+            "en": "Waiting with Frank Wild",
+            "zh": "由弗兰克·怀尔德带领留守"
+          },
+          "locationId": "elephant-island"
+        }
+      ]
+    },
+    "currentObjective": {
+      "en": "Reach a whaling station on the northern side",
+      "zh": "抵达岛屿北侧的捕鲸站"
+    },
+    "nextCause": {
+      "en": "Only three are fit enough to attempt the crossing immediately.",
+      "zh": "只有三人能够继续尝试翻越山区。"
+    },
+    "evidenceType": "Historical record",
+    "sourceIds": [
+      "south",
+      "sght",
+      "rgs-timeline"
+    ],
+    "evidenceNote": {
+      "en": "Published historical account; modern place reference, not a precise ship fix.",
+      "zh": "据历史文献叙述；地名为现代参照，不是精确历史船位。"
+    },
+    "activeMapRegion": {
+      "center": [
+        -36.65,
+        -54.3167
+      ],
+      "zoom": 4,
+      "global": false
+    },
+    "spatialMeaning": "regional_or_place_context_not_event_fix"
+  },
+  {
+    "id": "crossing",
+    "chapterId": "the-impossible-voyage",
+    "anchorId": "event-crossing",
+    "era": "expedition",
+    "date": "1916-05-19/1916-05-20",
+    "precision": "day-range",
+    "historicalDateOrRange": {
+      "start": "1916-05-19",
+      "precision": "day-range",
+      "label": {
+        "en": "19–20 MAY 1916",
+        "zh": "1916年5月19—20日"
+      },
+      "end": "1916-05-20"
+    },
+    "title": {
+      "en": "Three cross the mountains",
+      "zh": "3人翻越山区求援"
+    },
+    "summary": {
+      "en": "Shackleton, Worsley and Crean cross to Stromness. Three companions stay on the coast; twenty-two remain far away on Elephant Island.",
+      "zh": "沙克尔顿、沃斯利与克里恩翻山抵达斯特罗姆内斯。三名同伴留在海岸，另外22人仍在遥远的象岛。"
+    },
+    "locationId": "stromness",
+    "locationLabel": {
+      "en": "South Georgia → Stromness",
+      "zh": "南乔治亚岛 → 斯特罗姆内斯"
+    },
+    "expeditionPhase": "overland",
+    "groupState": {
+      "total": 28,
+      "status": "split",
+      "label": {
+        "en": "3 cross mountains · 3 on the coast · 22 wait",
+        "zh": "3人翻山 · 3人在海岸 · 22人留守"
+      },
+      "branches": [
+        {
+          "id": "crossers",
+          "count": 3,
+          "label": {
+            "en": "Crossing to Stromness",
+            "zh": "翻山前往斯特罗姆内斯"
+          },
+          "locationId": "stromness"
+        },
+        {
+          "id": "coast",
+          "count": 3,
+          "label": {
+            "en": "At the South Georgia shore",
+            "zh": "留在南乔治亚岛海岸"
+          },
+          "locationId": "south-georgia"
+        },
+        {
+          "id": "islanders",
+          "count": 22,
+          "label": {
+            "en": "Still on Elephant Island",
+            "zh": "仍在象岛等待"
+          },
+          "locationId": "elephant-island"
+        }
+      ]
+    },
+    "currentObjective": {
+      "en": "Reach help, then return for the islanders",
+      "zh": "找到外界支援，再返回接走留守者"
+    },
+    "nextCause": {
+      "en": "Several attempts to return are blocked by ice before Yelcho succeeds.",
+      "zh": "几次返回象岛的尝试都被海冰阻挡，直到Yelcho成功抵达。"
+    },
+    "evidenceType": "Historical record",
+    "sourceIds": [
+      "south",
+      "sght",
+      "rgs-timeline"
+    ],
+    "evidenceNote": {
+      "en": "Published historical account; modern place reference, not a precise ship fix.",
+      "zh": "据历史文献叙述；地名为现代参照，不是精确历史船位。"
+    },
+    "activeMapRegion": {
+      "center": [
+        -36.65,
+        -54.2
+      ],
+      "zoom": 4.8,
+      "global": false
+    },
+    "spatialMeaning": "regional_or_place_context_not_event_fix"
   },
   {
     "id": "rescue",
     "chapterId": "after-a-century",
+    "anchorId": "after-a-century",
+    "era": "expedition",
     "date": "1916-08-30",
     "precision": "day",
-    "locationId": "weddell-sea",
-    "spatialMeaning": "regional_or_place_context_not_event_fix",
+    "historicalDateOrRange": {
+      "start": "1916-08-30",
+      "precision": "day",
+      "label": {
+        "en": "30 AUG 1916",
+        "zh": "1916年8月30日"
+      }
+    },
+    "title": {
+      "en": "The islanders are rescued",
+      "zh": "象岛留守者获救"
+    },
+    "summary": {
+      "en": "Luis Pardo commands Yelcho, carrying Shackleton back to Elephant Island. All twenty-two waiting men are rescued; all twenty-eight of the Endurance party survive.",
+      "zh": "帕尔多指挥Yelcho载着沙克尔顿返回象岛，22名留守者全部获救，坚忍号队伍28人全部生还。"
+    },
+    "locationId": "elephant-island",
+    "locationLabel": {
+      "en": "Elephant Island",
+      "zh": "象岛"
+    },
+    "expeditionPhase": "rescue",
+    "groupState": {
+      "total": 28,
+      "status": "survived",
+      "label": {
+        "en": "22 rescued · all 28 survived",
+        "zh": "22人获救 · 28人全部生还"
+      },
+      "branches": [
+        {
+          "id": "rescued",
+          "count": 22,
+          "label": {
+            "en": "Rescued from Elephant Island",
+            "zh": "象岛留守者获救"
+          },
+          "locationId": "elephant-island"
+        },
+        {
+          "id": "caird",
+          "count": 6,
+          "label": {
+            "en": "The help-seeking party survived",
+            "zh": "求援队全部生还"
+          },
+          "locationId": null
+        }
+      ]
+    },
+    "currentObjective": {
+      "en": "Bring the waiting party to safety",
+      "zh": "把留守队员接到安全之处"
+    },
+    "nextCause": {
+      "en": "The human rescue story ends in 1916. The ship remains below the sea.",
+      "zh": "人员求生的故事在1916年结束，船却仍留在海底。"
+    },
+    "evidenceType": "Historical record",
     "sourceIds": [
       "south",
-      "rgs",
-      "endurance22"
+      "rgs-timeline",
+      "ats-wreck-plan"
     ],
-    "title": {
-      "en": "After a Century",
-      "zh": "救援与百年后的重逢"
-    }
+    "evidenceNote": {
+      "en": "Published historical account; modern place reference, not a precise ship fix.",
+      "zh": "据历史文献叙述；地名为现代参照，不是精确历史船位。"
+    },
+    "activeMapRegion": {
+      "center": [
+        -55.12,
+        -61.14
+      ],
+      "zoom": 3.5,
+      "global": false
+    },
+    "spatialMeaning": "regional_or_place_context_not_event_fix"
   },
   {
     "id": "rediscovery",
     "chapterId": "after-a-century",
+    "anchorId": "epilogue",
+    "era": "epilogue",
     "date": "2022-03-05",
     "precision": "day",
-    "locationId": "weddell-sea",
-    "spatialMeaning": "regional_context_not_wreck_coordinate",
-    "sourceIds": [
-      "rgs",
-      "endurance22"
-    ],
+    "historicalDateOrRange": {
+      "start": "2022-03-05",
+      "precision": "day",
+      "label": {
+        "en": "5 MAR 2022",
+        "zh": "2022年3月5日"
+      }
+    },
     "title": {
-      "en": "Endurance found",
-      "zh": "发现坚忍号"
-    }
+      "en": "A modern expedition finds the wreck",
+      "zh": "现代远征找到沉船"
+    },
+    "summary": {
+      "en": "Endurance22 uses historical records and underwater search vehicles to locate the ship at 3,008 metres. This is archaeology and documentation, not another rescue of the 1916 party.",
+      "zh": "Endurance22利用历史记录与水下搜索设备，在3,008米深处找到沉船。这是现代考古与记录工作，不是再次营救1916年的队伍。"
+    },
+    "locationId": "weddell-sea",
+    "locationLabel": {
+      "en": "Weddell Sea seabed",
+      "zh": "威德尔海海底"
+    },
+    "expeditionPhase": "rediscovery",
+    "groupState": {
+      "total": 28,
+      "status": "survived",
+      "label": {
+        "en": "22 rescued · all 28 survived",
+        "zh": "22人获救 · 28人全部生还"
+      },
+      "branches": [
+        {
+          "id": "rescued",
+          "count": 22,
+          "label": {
+            "en": "Rescued from Elephant Island",
+            "zh": "象岛留守者获救"
+          },
+          "locationId": null
+        },
+        {
+          "id": "caird",
+          "count": 6,
+          "label": {
+            "en": "The help-seeking party survived",
+            "zh": "求援队全部生还"
+          },
+          "locationId": null
+        }
+      ]
+    },
+    "currentObjective": {
+      "en": "Locate, document and protect the historic wreck",
+      "zh": "寻找、记录并保护历史沉船"
+    },
+    "nextCause": {
+      "en": "The people returned; the ship was not raised.",
+      "zh": "人们已经归来，沉船没有被打捞。"
+    },
+    "evidenceType": "Modern Observation",
+    "sourceIds": [
+      "endurance22",
+      "ats-wreck-plan"
+    ],
+    "evidenceNote": {
+      "en": "Contemporary discovery report; the map is a regional reference, not the precise wreck location. Party counts preserve the 1916 survival outcome, not a group living at this location in 2022.",
+      "zh": "依据现代发现报告；地图为区域参照，不是精确沉船位置。人数保留1916年的生还结局，不表示这些人在2022年仍生活于此。"
+    },
+    "activeMapRegion": {
+      "center": [
+        -45,
+        -70
+      ],
+      "zoom": 2.7,
+      "global": false
+    },
+    "spatialMeaning": "regional_or_place_context_not_event_fix"
   }
 ]

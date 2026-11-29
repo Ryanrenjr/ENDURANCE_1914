@@ -1,5 +1,19 @@
 # 架构与决策记录
 
+## ADR-010 · Phase 05：公众交互体验
+
+2026-11-29：负责人授权在 Story / Explore 开发沉浸式体验，首页架构继续冻结，03C1／03C2／03C3 继续暂停。Three.js 是经评估的 Cesium 轻量替代：当前只需要真实纹理地球与镜头，不需要地形、3D Tiles、ion 服务或账户。新增 Three.js 0.187.0（MIT）与开发类型，不安装 Cesium。该选择不表示实现了 Cesium 的地形／量测能力。
+
+Three.js 仅在开场场景邻近视口时动态 import；使用 NASA 本地 2004-07 月合成纹理与扁椭球。相机参数表示观看视角，不是历史船位或测地转换。Three 的纹理坐标与地理经纬方向有独立测试；地球仅供全球背景，不用于科学测量。低能力／节流设备、WebGL／纹理失败走真实二维地理回退。离场 dispose 几何、材质、纹理、renderer 与 context；静止近景、后台与 reduced-motion 停止持续渲染。
+
+useScene 只计算组件展示进度，不创建历史观测时钟。Story 的章节与阅读进度继续由 ExpeditionStore 所有；Explore 新增 publicEventId / setPublicEvent，并在 explore 模式下协调事件、章节和进度。Ice / Descent 滑块属于教学画面参数，不回写历史日期。Caird 的中间日期是文献端点之间的叙事日历，明确没有逐日位置。
+
+NarrativeMap 为 Voyage 和 Explore 复用现代地点、Natural Earth 底图与公开示意连接；不导入 research。只有 endpoint 示意线，没有插值候选点。Explore 通过离散事件播放、手动滑块、地图点击与地点按钮进入同一事件状态，后台或离场停止定时器。地图投影／经纬网放入折叠选项；World context 明示极地区域限制。
+
+录屏复核发现 OL 默认在动画结束后重建向量批次，会让不断更新的示意线在持续移动时暂不显示。仅该单线图层启用 updateWhileAnimating / updateWhileInteracting，并独立 canvas；底图保持默认以控制开销。依据 [OpenLayers VectorLayer 官方选项](https://openlayers.org/en/latest/apidoc/module-ol_layer_Vector-VectorLayer.html)。浏览器在 900ms 镜头动画内的 200ms 时刻检查实际线条像素，避免只检验停稳后的截图。
+
+海冰 Canvas 是确定性的艺术示意，密集程度不是观测浓度、力学模型或风险预测。下潜深度 0–3,008m 为叙事控制，光照与颗粒为示意；没有替代沉船影像。长文保存在可展开语义 details，开关触发 ScrollTrigger 刷新，正文与资料仍可访问。Science / Archive / About 改为有内容的公众页面，不再链接 Foundation 测试界面。全部继续静态导出，无新后端或音频。
+
 ## ADR-009 · 公众纪录片与科研路线分离
 
 2026-11-28：Public Documentary Edition 为当前主线；Scientific Research Edition 的 03C1/03C2/03C3 暂停，保留全部已有成果。首页冻结，重点为双语 Story。研究坐标不进入公众数据层。
@@ -63,3 +77,16 @@ Static bilingual routes have independent root layouts with valid html/body bound
 研究数据不接入现有预览时钟。原始字节、OCR 和逐行坐标在忽略目录；可提交元数据、校验和、处理脚本、统计报告和已执行 Notebook。Historical record 先作为研究类别，不将未经原件核验的转录自动升级为 Observed。十进制度记法转换不等于历史 datum 到 WGS84 的精密转换。
 
 Cesium 仅做文档评估，不安装；未来适配器共享已核验地理坐标、时间与证据状态，保留 OL EPSG:3031 科学视图。详见 GLOBE_2D_FEASIBILITY.md。停止于 Phase 03A，等待数据审查。
+
+
+## ADR-011 · Phase 05.5 单一事件状态与三种进度
+
+`narrative-timeline.ts` 负责公众事件索引、日期精度、日历区间、深链接映射和原子状态快照。`selectNarrativeEvent(id, owner)` 按 Story/Explore 所有权更新 activeChapterId、activeEventId、historicalDateOrRange、locationLabel、expeditionPhase、groupState、currentObjective、evidenceType、activeMapRegion。旧 foundation progress/action 保留兼容，但公众日期不再从0–1进度推导。readingProgress / chapterProgress 只用于阅读；海冰、地球、连线与下潜各自管理局部视觉参数。
+
+历史轴在1914-08-08至1916-08-30的753日历日之间定位。UTC仅用于确定性的日期运算，不产生具有观测含义的午夜时间。月份扩展到月初／月末只为绘制范围条带；不冒称精确事件日。2022 event 的历史轴位置返回 null，使用独立尾声。James Caird 没有逐日位置，局部动画不推进日历。
+
+Story 按实际信息栏下方阅读线选事件标记，正反滚动用同一规则。日期／照片元数据分开呈现。ResizeObserver 实测固定栏高，scroll-margin、sticky 与 useScene 统一使用同一变量；显式事件跳转在React更新后校准位置。原生 history/hash 支持前进后退、章节／事件深链接及语言保持；长文展开时刷新GSAP并清理监听与上下文。
+
+Explore复用同一事件而非数组下标或另一时钟。日历滑块以实际天数定位最近已知事件，不插值日期、位置或队伍状态；事件播放为等阅读停留，主动标注其非等历史时间。完整事件选择器可访问密集节点，避免将点击热区扩大而改变历史轴。
+
+地图只读取公众现代参考地名和明确schematic关系。计划图在EPSG:3031中使用南极点；Mercator排除极点，极地视图排除北方地点，避免奇点或将英国硬塞入南极视图。计划、全球背景、总览与当前区域是地理视角，不改历史事件。缺乏依据的冰漂、救生艇、山区与救援路线保留空缺。来源与未决版权见 PHASE_05_5_SOURCES.md。

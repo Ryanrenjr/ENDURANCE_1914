@@ -1,6 +1,6 @@
 # ENDURANCE 1914 · Agent contract
 
-- Scope: Phase 04 Public Documentary Edition is the active product track. Homepage architecture frozen. Scientific Research Edition (03C1/03C2/03C3) paused by project owner; preserve all research artifacts and standards.
+- Scope: Phase 05.5 Public Documentary Edition is the active product track. Prioritize narrative clarity, real-calendar chronology, geography and the 28-person party. Homepage architecture stays frozen; add the overview at Story opening. Scientific Research Edition (03C1/03C2/03C3) remains paused; preserve all research artifacts and standards.
 - Preserve existing work; inspect before editing. Use TypeScript strict, App Router, small typed modules and static data.
 - Map is the primary visual. Use the documented tokens; avoid dashboard cards, neon and gratuitous animation.
 - All historical/scientific records require provenance, evidence category, verification and rights status. Never invent coordinates, quotations or photo credits. Mark unknowns `unverified` or `placeholder`.
@@ -10,7 +10,8 @@
 - Keep OpenLayers browser-only and dispose map/listener/GSAP resources. Respect reduced motion, keyboard access and mobile layouts.
 - Python research is isolated from npm. Do not commit raw large datasets, runtimes, secrets or generated build output.
 - Before finishing run lint, typecheck, tests and production build. Report blocked checks honestly. Record significant choices in docs/ARCHITECTURE.md.
-- Stop after Phase 04. No deployment, remote push, Cesium installation or scientific trajectory reconstruction. Public schematic connections are allowed only with reliable endpoint/history sources and visible schematic labels; never publish uncleared research coordinates.
+- Chapter reading progress, historical date/range and local visual controls are separate. Public Story/Explore state is selected by a single event ID. Keep 2022 outside the 1914–1916 calendar axis. Date ranges and absent paths must remain explicit; local ice/depth controls never change history.
+- Stop after Phase 05.5. No deployment, remote push or scientific trajectory reconstruction. Retain the existing account-free Three.js globe and OpenLayers fallback. Public schematic connections and ice/depth illustrations must be visibly labelled; never publish uncleared research coordinates.
 
 <!-- BEGIN:nextjs-agent-rules -->
 

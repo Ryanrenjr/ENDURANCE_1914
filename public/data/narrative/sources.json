@@ -46,5 +46,29 @@
     "title": "National Snow and Ice Data Center — Sea Ice",
     "url": "https://nsidc.org/learn/parts-cryosphere/sea-ice",
     "use": "Scientific mechanism reference only; original explanatory text, no NSIDC images or 1915 ice data imported"
+  },
+  {
+    "id": "nasa-bmng",
+    "title": "NASA Earth Observatory - Blue Marble: Next Generation, July 2004",
+    "url": "https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/base-map/",
+    "use": "NASA-credited modern monthly composite, educational geography only; not 1915 ice, no endorsement"
+  },
+  {
+    "id": "rgs-timeline",
+    "title": "Royal Geographical Society — Shackleton timeline",
+    "url": "https://www.rgs.org/media/3zujldiz/ks2_shackleton_l2_shackleton-timeline-and-historical-overview-v2.pdf",
+    "use": "Dates cross-check; do not adopt its Plymouth passenger implication, duplicate camp establishment dates or Jan 18 over Jan 19 as settled."
+  },
+  {
+    "id": "rmg-shackleton",
+    "title": "Royal Museums Greenwich — Sir Ernest Shackleton",
+    "url": "https://www.rmg.co.uk/stories/maritime-history/sir-ernest-shackleton",
+    "use": "Explorer identity and Weddell-to-Ross objective. Its October 27 sinking conflation is not adopted."
+  },
+  {
+    "id": "ats-wreck-plan",
+    "title": "Antarctic Treaty — Endurance Conservation Management Plan, 2024",
+    "url": "https://documents.ats.aq/ATCM46/att/ATCM46_att010_e.pdf",
+    "use": "Rescue party of 22, Pardo and 2022 discovery/depth; no protected wreck imagery copied."
   }
 ]

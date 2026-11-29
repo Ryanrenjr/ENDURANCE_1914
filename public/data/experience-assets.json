@@ -1,0 +1,31 @@
+{
+  "id": "blue-marble-200407",
+  "category": "satellite",
+  "author": "Reto Stöckli / NASA Earth Observatory",
+  "sourceUrl": "https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/base-map/",
+  "downloadUrl": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/bmng/bmng-base/july/world.200407.3x5400x2700.jpg",
+  "observedPeriod": "2004-07",
+  "kind": "Modern Observation",
+  "description": "Cloud-free monthly land-surface composite, not a single photograph or 1915 sea ice",
+  "license": "NASA media usage guidelines: educational/informational use, no endorsement; source credit retained",
+  "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "verification": "verified",
+  "originalDimensions": [
+    5400,
+    2700
+  ],
+  "originalSha256": "f55226d46d27e05511f2118dc6aa24f5dbf9b6b2cddc87cc6e0e7dd067c00b11",
+  "originalFile": "research/data/photography-originals/phase-05/blue-marble-200407.jpg",
+  "retrievedAt": "2026-11-29",
+  "outputs": [
+    {
+      "file": "public/images/earth/blue-marble-2048.webp",
+      "dimensions": [
+        2048,
+        1024
+      ],
+      "bytes": 152768
+    }
+  ],
+  "processing": "Proportional reduction and WebP encoding; no content synthesis"
+}

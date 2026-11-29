@@ -21,3 +21,12 @@ Asset registry: public/data/assets.json. Natural Earth public-domain 1:110m land
 ## Phase 04 · 当前公众叙事层
 
 公众 Story 数据独立于科研：`public/data/narrative/` 登记原创章节、关键历史事件、现代地名、示意连接、摄影和来源。完整逐项说明见 [PHASE_04_SOURCES.md](PHASE_04_SOURCES.md)。地名为 Wikidata CC0，陆地复用 Natural Earth；摄影来源与地区权利单独登记。NSIDC 仅为原创海冰科普的参考，没有复制影像或数据。历史 ETL、Old Weather 转录和未获发布许可的候选坐标保持本地隔离，03C1／03C2／03C3 暂停。
+
+## Phase 05 · 沉浸体验增量
+
+NASA Blue Marble 2004-07 月合成从官方页面核查并下载为本地地球纹理，来源／日期／许可／SHA 与尺寸为 `public/data/experience-assets.json`。公众 source registry 增加 nasa-bmng；科学研究数据没有进入场景。海冰、日历进度、示意连线与深度光照均不是新增历史观测，详见 PHASE_05_ASSETS.md。
+
+
+## Phase 05.5 公众时间轴
+
+独立公众数据扩展为13个1914—1916节点／范围与1个2022事件、9个CC0现代地点和有出处的示意地理关系。详见 PHASE_05_5_SOURCES.md 逐事件来源审查；不采用RGS重复营地日期、RMG弃船／沉没混写和未经裁决的1月18／19日。所有public坐标仍与research隔离。

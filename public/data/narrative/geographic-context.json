@@ -1,0 +1,124 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "planned-crossing",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -45,
+            -73
+          ],
+          [
+            0,
+            -90
+          ],
+          [
+            -175,
+            -75
+          ]
+        ]
+      },
+      "properties": {
+        "id": "planned-crossing",
+        "phase": "plan",
+        "classification": "schematic",
+        "notHistoricalTrack": true,
+        "name": {
+          "en": "Original crossing concept; never completed",
+          "zh": "原定横贯大陆的概念示意，未实施"
+        },
+        "sourceIds": [
+          "south",
+          "sght",
+          "rmg-shackleton"
+        ],
+        "nodeIds": [
+          "weddell-sea",
+          "south-pole",
+          "ross-sea"
+        ],
+        "kind": "Illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "atlantic-context",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -4.142222222222222,
+            50.37138888888889
+          ],
+          [
+            -58.381944444444,
+            -34.599722222222
+          ],
+          [
+            -36.65,
+            -54.316666666667
+          ]
+        ]
+      },
+      "properties": {
+        "id": "atlantic-context",
+        "phase": "navigation",
+        "classification": "schematic",
+        "notHistoricalTrack": true,
+        "name": {
+          "en": "Atlantic staging relationship, not sailed course",
+          "zh": "大西洋整备地点的关系，非实际航迹"
+        },
+        "sourceIds": [
+          "south",
+          "sght"
+        ],
+        "nodeIds": [
+          "plymouth",
+          "buenos-aires",
+          "south-georgia"
+        ],
+        "kind": "Illustrative"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "weddell-approach",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -36.65,
+            -54.316666666667
+          ],
+          [
+            -45,
+            -73
+          ]
+        ]
+      },
+      "properties": {
+        "id": "weddell-approach",
+        "phase": "navigation",
+        "classification": "schematic",
+        "notHistoricalTrack": true,
+        "name": {
+          "en": "Entering the Weddell Sea region; endpoint is not a ship fix",
+          "zh": "驶入威德尔海区域，终点非历史船位"
+        },
+        "sourceIds": [
+          "south",
+          "sght"
+        ],
+        "nodeIds": [
+          "south-georgia",
+          "weddell-sea"
+        ],
+        "kind": "Illustrative"
+      }
+    }
+  ]
+}

@@ -1,5 +1,7 @@
 # 版权与归属
 
+Phase 05 当前增量见 [PHASE_05_ASSETS.md](PHASE_05_ASSETS.md)：NASA 2004-07 真实地球纹理、Three.js MIT、既有摄影与地理数据、明确标注的原创海冰／深海示意。NASA 使用条件与历史摄影地区权利分别保留，不互相替代；没有新增未经许可的沉船影像或音轨。下文早期“未使用影像”仅为历史阶段记录。
+
 项目尚未指定开源许可；依赖遵循各自许可证。本阶段没有使用第三方历史照片、人物引语、地图瓦片、卫星影像或外部字体文件。原创 CSS 与数学经纬网用于基础预览。
 
 正式发布前逐项记录：权利人、原始来源、许可条款、适用地区、商业/改编权限、署名形式、获取时间与证明。年代久远并不自动等于全球公有领域。许可未知内容不可正式发布。
@@ -17,3 +19,8 @@ Natural Earth geometry is public domain per https://www.naturalearthdata.com/abo
 ## Phase 04
 
 首页继续使用既有素材清单；Story 的独立摄影登记为 `public/data/narrative/photographs.json`，逐图依据与限制见 [PHASE_04_SOURCES.md](PHASE_04_SOURCES.md)。Commons 公有领域标签的适用地区必须保留，不将澳大利亚／美国的判断宣传为全球统一授权。历史照片只等比缩放与 WebP 编码；未做 AI 改写。现代地名为 Wikidata CC0、Natural Earth 为公有领域。历史转录和研究坐标未复制进公众数据层。
+
+
+## Phase 05.5（2026-11-29）
+
+新增为原创双语事实摘要和CC0现代地点参考，没有新增历史摄影。官方Endurance22沉船图片明确署名© Falklands Maritime Heritage Trust / National Geographic，未见本站再发布的开放许可，故继续使用标明示意的下潜与官方资料链接。没有下载、热链或用其他沉船替代。详情见 PHASE_05_5_SOURCES.md。

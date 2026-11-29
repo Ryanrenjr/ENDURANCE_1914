@@ -7,8 +7,8 @@
       "zh": "驶向未知"
     },
     "dateLabel": {
-      "en": "5 DEC 1914",
-      "zh": "1914 年 12 月 5 日"
+      "en": "AUG–DEC 1914",
+      "zh": "1914年8—12月"
     },
     "lead": {
       "en": "The plan was a crossing. The story became a return.",
@@ -27,7 +27,7 @@
       ]
     },
     "photoId": "endurance-photo",
-    "eventId": "departure",
+    "eventId": "expedition-start",
     "locationId": "grytviken",
     "camera": {
       "center": [
@@ -39,9 +39,18 @@
     },
     "sourceIds": [
       "south",
-      "sght"
+      "sght",
+      "nasa-bmng"
     ],
-    "futureModules": []
+    "futureModules": [],
+    "beat": {
+      "en": "1914. Shackleton takes Endurance south, with twenty-eight people aboard.",
+      "zh": "1914 年，沙克尔顿率坚忍号驶向南方，船上共有 28 人。"
+    },
+    "transition": {
+      "en": "After Atlantic stops, South Georgia becomes the final staging point.",
+      "zh": "横渡大西洋后，南乔治亚岛成为最后的整备地点。"
+    }
   },
   {
     "id": "trapped",
@@ -86,7 +95,15 @@
       "sght",
       "nsidc"
     ],
-    "futureModules": []
+    "futureModules": [],
+    "beat": {
+      "en": "January 1915. Weddell Sea pack ice holds the ship; the expedition begins to drift.",
+      "zh": "1915 年 1 月，威德尔海浮冰困住船舶，远征随冰漂移。"
+    },
+    "transition": {
+      "en": "The ice does not release the ship before the southern winter.",
+      "zh": "海冰没有及时松开，南半球的冬季到来了。"
+    }
   },
   {
     "id": "the-long-winter",
@@ -130,7 +147,15 @@
       "south",
       "sght"
     ],
-    "futureModules": []
+    "futureModules": [],
+    "beat": {
+      "en": "The men winter aboard the immobilised ship. Routine becomes a way to endure.",
+      "zh": "队员们在无法自由航行的船上越冬，以日常工作维持生活。"
+    },
+    "transition": {
+      "en": "As the months pass, pressure begins to destroy the hull.",
+      "zh": "数月过去，冰压开始破坏船体。"
+    }
   },
   {
     "id": "abandon-ship",
@@ -174,7 +199,15 @@
       "south",
       "sght"
     ],
-    "futureModules": []
+    "futureModules": [],
+    "beat": {
+      "en": "27 October 1915: abandon ship. On 21 November, Endurance sinks.",
+      "zh": "1915 年 10 月 27 日弃船。11 月 21 日，坚忍号沉没。"
+    },
+    "transition": {
+      "en": "The damaged ship cannot remain their home; it will sink.",
+      "zh": "残船再也不能作为住所，最终沉入海中。"
+    }
   },
   {
     "id": "survival-on-ice",
@@ -218,7 +251,15 @@
       "south",
       "sght"
     ],
-    "futureModules": []
+    "futureModules": [],
+    "beat": {
+      "en": "Ocean Camp. Patience Camp. Twenty-eight people living on moving ice.",
+      "zh": "Ocean Camp，Patience Camp。28 人住在不断移动的冰面上。"
+    },
+    "transition": {
+      "en": "When the floe breaks, remaining on it is no longer an option.",
+      "zh": "浮冰开裂后，继续留在冰上已不再安全。"
+    }
   },
   {
     "id": "elephant-island",
@@ -262,7 +303,15 @@
       "south",
       "sght"
     ],
-    "futureModules": []
+    "futureModules": [],
+    "beat": {
+      "en": "15 April 1916. The boats reach Elephant Island. Land is not yet rescue.",
+      "zh": "1916 年 4 月 15 日，小艇抵达象岛。登陆，还不等于获救。"
+    },
+    "transition": {
+      "en": "South Georgia has whaling stations. A small party must try to reach them.",
+      "zh": "南乔治亚岛有捕鲸站，一小队人必须尝试前去求援。"
+    }
   },
   {
     "id": "the-impossible-voyage",
@@ -306,22 +355,30 @@
       "south",
       "sght"
     ],
-    "futureModules": []
+    "futureModules": [],
+    "beat": {
+      "en": "Six cross the ocean to South Georgia. Shackleton, Worsley and Crean then cross its mountains for help.",
+      "zh": "六人渡海抵达南乔治亚岛，随后沙克尔顿、沃斯利与克里恩翻越山区求援。"
+    },
+    "transition": {
+      "en": "Reaching South Georgia is only the first part: help is on the other side.",
+      "zh": "抵达南乔治亚岛只是第一步，有人居住的捕鲸站还在岛的另一侧。"
+    }
   },
   {
     "id": "after-a-century",
     "number": 8,
     "title": {
-      "en": "After a Century",
-      "zh": "救援与百年后的重逢"
+      "en": "Rescue",
+      "zh": "归来"
     },
     "dateLabel": {
-      "en": "1916 / 2022",
-      "zh": "1916 年 / 2022 年"
+      "en": "30 AUG 1916",
+      "zh": "1916年8月30日"
     },
     "lead": {
-      "en": "A return for the living. A return to the ship.",
-      "zh": "一次归来，为了活着的人；一次重逢，为了沉没的船。"
+      "en": "The crossing is over. The return is not.",
+      "zh": "横贯大陆的梦想早已结束，接回所有人的行动仍未停止。"
     },
     "paragraphs": {
       "en": [
@@ -337,7 +394,7 @@
     },
     "photoId": "rescue",
     "eventId": "rescue",
-    "locationId": "weddell-sea",
+    "locationId": "elephant-island",
     "camera": {
       "center": [
         -45,
@@ -351,6 +408,14 @@
       "rgs",
       "endurance22"
     ],
-    "futureModules": []
+    "futureModules": [],
+    "beat": {
+      "en": "30 August 1916. Luis Pardo brings Yelcho to the waiting party. All twenty-eight survive.",
+      "zh": "1916 年 8 月 30 日，帕尔多指挥 Yelcho 抵达留守队员身边，28 人全部生还。"
+    },
+    "transition": {
+      "en": "The human rescue story ends in 1916. The ship remains below the sea.",
+      "zh": "人员求生的故事在1916年结束，船却仍留在海底。"
+    }
   }
 ]

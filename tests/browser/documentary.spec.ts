@@ -6,26 +6,26 @@ test('homepage leads to complete eight-chapter documentary and linked map', asyn
   await page.setViewportSize({ width: 1440, height: 1000 });
   await page.goto('/en/'); await page.getByRole('link', { name: 'Start documentary now' }).click();
   await expect(page.locator('[data-documentary-chapter]')).toHaveCount(8);
-  await expect(page.locator('.documentary-canvas canvas')).toBeAttached();
-  mkdirSync('docs/screenshots/phase-04', { recursive: true });
+  await expect(page.locator('.documentary-canvas canvas').first()).toBeAttached();
+  mkdirSync('docs/screenshots/phase-05-5/story', { recursive: true });
   await page.evaluate(() => { document.documentElement.style.scrollBehavior = 'auto'; });
   for (const c of chapters) {
-    await page.locator(`#${c.id}`).evaluate(el => scrollTo(0, el.getBoundingClientRect().top + scrollY - 64));
+    await page.locator(`#${c.id}`).evaluate(el => scrollTo(0, el.getBoundingClientRect().top + scrollY - parseFloat(document.documentElement.style.getPropertyValue('--narrative-bar-height') || '64')));
     await expect(page.locator('.doc-controls a[aria-current="step"]')).toHaveAttribute('href', `#${c.id}`);
     await expect(page.locator('.documentary-map')).toHaveAttribute('data-chapter', c.id);
-    await page.locator(`#${c.id} img`).evaluateAll(async imgs => { await Promise.all(imgs.map(img => (img as HTMLImageElement).decode())); });
+    await page.locator(`#${c.id} img`).evaluateAll(async imgs => { await Promise.all(imgs.map(img => ((img as HTMLImageElement).loading = 'eager', (img as HTMLImageElement).decode()))); });
     await page.waitForTimeout(1500);
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
-    await page.screenshot({ path: `docs/screenshots/phase-04/desktop-chapter-${c.number}.png` });
+    await page.screenshot({ path: `docs/screenshots/phase-05-5/story/desktop-chapter-${c.number}.png` });
   }
-  await page.screenshot({ path: 'docs/screenshots/phase-04/desktop-full.png', fullPage: true });
+  await page.screenshot({ path: 'docs/screenshots/phase-05-5/story/desktop-full.png', fullPage: true });
   await expect(page.locator('.doc-ending')).toContainText('Twenty-eight people returned');
   await page.locator('.doc-ending h2').scrollIntoViewIfNeeded();
   const photoBounds = await page.locator('#after-a-century .doc-photograph').boundingBox();
   const endingBounds = await page.locator('.doc-ending').boundingBox();
   expect(photoBounds!.y + photoBounds!.height).toBeLessThanOrEqual(endingBounds!.y + 1);
-  await page.screenshot({ path: 'docs/screenshots/phase-04/desktop-ending.png' });
-  await page.getByRole('button', { name: 'Sources', exact: true }).click();
+  await page.screenshot({ path: 'docs/screenshots/phase-05-5/story/desktop-ending.png' });
+  await page.goto('/en/story/#epilogue'); await page.getByRole('button', { name: 'Sources', exact: true }).click();
   await expect(page.locator('#doc-source-panel')).toContainText('Endurance is Found');
   await page.getByRole('button', { name: 'Close sources' }).click();
   await page.goto('/en/story/#the-impossible-voyage');
@@ -40,14 +40,14 @@ test('mobile reduced-motion story, image fallback and all chapters remain readab
   test.setTimeout(60000); await page.setViewportSize({ width: 390, height: 844 }); await page.emulateMedia({ reducedMotion: 'reduce' });
   await page.goto('/zh/story/');
   for (const c of chapters) {
-    await page.locator(`#${c.id}`).evaluate(el => scrollTo(0, el.getBoundingClientRect().top + scrollY - 100));
+    await page.locator(`#${c.id}`).evaluate(el => scrollTo(0, el.getBoundingClientRect().top + scrollY - parseFloat(document.documentElement.style.getPropertyValue('--narrative-bar-height') || '100')));
     await expect(page.locator('.doc-controls a[aria-current="step"]')).toHaveAttribute('href', `#${c.id}`);
-    await page.locator(`#${c.id} img`).evaluateAll(async imgs => { await Promise.all(imgs.map(img => (img as HTMLImageElement).decode())); });
+    await page.locator(`#${c.id} img`).evaluateAll(async imgs => { await Promise.all(imgs.map(img => ((img as HTMLImageElement).loading = 'eager', (img as HTMLImageElement).decode()))); });
     await page.waitForTimeout(200);
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
-    await page.screenshot({ path: `docs/screenshots/phase-04/mobile-chapter-${c.number}.png` });
+    await page.screenshot({ path: `docs/screenshots/phase-05-5/story/mobile-chapter-${c.number}.png` });
   }
-  await page.screenshot({ path: 'docs/screenshots/phase-04/mobile-full.png', fullPage: true });
+  await page.screenshot({ path: 'docs/screenshots/phase-05-5/story/mobile-full.png', fullPage: true });
   await page.route('**/images/documentary/winter-*.webp', route => route.abort());
   await page.goto('/en/story/#the-long-winter');
   await expect(page.locator('#the-long-winter [data-asset-state]')).toHaveAttribute('data-asset-state', 'placeholder');
@@ -61,7 +61,7 @@ test('slow photography does not block text, keyboard chapter navigation or shari
   });
   await page.goto('/en/story/', { waitUntil: 'domcontentloaded' });
   await expect(page.locator('h1')).toHaveText('Into the Unknown');
-  const chapter = page.locator('.doc-controls a[href="#trapped"]');
+  await page.getByRole('button', { name: 'Eight chapters' }).click(); const chapter = page.locator('.doc-controls a[href="#trapped"]');
   await chapter.focus(); await page.keyboard.press('Enter');
   await expect(chapter).toHaveAttribute('aria-current', 'step');
   await expect(page.locator('.documentary-map')).toHaveAttribute('data-chapter', 'trapped');

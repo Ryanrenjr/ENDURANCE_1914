@@ -1,6 +1,6 @@
 # ENDURANCE 1914 · 冰封之路
 
-EARTH NOTES / Public Documentary Edition。静态数据驱动的南极交互纪录片，当前交付为 Phase 04 八章双语 Story。
+EARTH NOTES / Public Documentary Edition。静态数据驱动的南极交互纪录片，当前交付为 Phase 05 沉浸体验与正式公众 Explore。
 
 ## 本地运行
 
@@ -40,7 +40,15 @@ $env:UV_CACHE_DIR = "$PWD\.tools\uv-cache"
 .\.tools\uv\uv.exe pip sync research/requirements.lock --python .venv/Scripts/python.exe
 ```
 
-请先阅读 AGENTS.md 及 docs/。当前主线为 Phase 04 公众纪录片；独立科研路线的 03C1/03C2/03C3 按负责人要求暂停，所有已有成果保留。原始研究文件不入 Git、不自动发布为航线。
+请先阅读 AGENTS.md 及 docs/。当前主线为 Phase 05 公众纪录片；独立科研路线的 03C1/03C2/03C3 按负责人要求暂停，所有已有成果保留。原始研究文件不入 Git、不自动发布为航线。
+
+## Phase 05
+
+Story 新增真实纹理三维地球、浮冰密集程度教学交互、James Caird 地图与海洋尺度、0–3,008m 滚动／手动下潜。三维为按需加载 Three.js，无账户、API key 或付费服务；WebGL／纹理失败与低能力设备自动采用二维回退。完整八章文案保留在“阅读历史”。Explore 提供地点选择、9 个事件的时间轴、播放／暂停、来源与返回章节；Science / Archive / About 均有实际内容。
+
+[验收报告](docs/PHASE_05_VALIDATION.md)、[素材与版权](docs/PHASE_05_ASSETS.md)、[性能报告](docs/PHASE_05_PERFORMANCE.md)。截图 `docs/screenshots/phase-05/`，录屏 `docs/recordings/phase-05/`。构建后可运行 `node tests/capture-immersive.mjs` 复现录屏，`node tests/measure-immersive.mjs` 复现本地性能测量；需已安装 Edge 与项目内 Playwright FFmpeg。NASA 原图在忽略目录，优化脚本 `scripts/prepare-earth.py`，来源与哈希为 `public/data/experience-assets.json`。本阶段不部署或推送。
+
+WebM 原录可通过 `python scripts/encode-recordings.py` 编码为 MP4（项目 `.venv` 已有 imageio-ffmpeg），不剪辑、不变速、不添加音轨。
 
 Phase 03B 本地处理入口与结果：[处理报告](docs/PHASE_03B_DATA_PROCESSING.md)、[验证报告](docs/PHASE_03B_VALIDATION.md)。带坐标图的 `research/notebooks/02_data_processing_and_quality.ipynb` 实际执行并仅保留本地，复现脚本为 `research/scripts/build_processing_notebook.py`。03C1 的已有本地工作也保留，暂停继续核验及后续重建。
 
@@ -59,3 +67,6 @@ Real natural and historical photographs plus dated NASA/JPL radar imagery now re
 ## Phase 02 Final / Phase 03A
 
 首页架构冻结，修复记录与截图说明见 [Final Validation](docs/PHASE_02_FINAL_VALIDATION.md)。原始数据、许可、获取阻塞及复现命令见 [Data Inventory](docs/PHASE_03A_DATA_INVENTORY.md)，初步缺测与错误审查见 [Data Quality](docs/PHASE_03A_DATA_QUALITY.md)。已执行 Notebook：[01_data_exploration.ipynb](research/notebooks/01_data_exploration.ipynb)。三维协同仅评估：[Globe / 2D Feasibility](docs/GLOBE_2D_FEASIBILITY.md)。未进入 Phase 03B，未安装 Cesium、未部署或推送。
+
+
+当前阶段：Phase 05.5。Story 开场总览、真实日历时间轴、事件与地图／队伍共享状态、因果桥及独立2022尾声已接入。验收与路径见 [PHASE_05_5_VALIDATION.md](docs/PHASE_05_5_VALIDATION.md)，事实差异与版权见 [PHASE_05_5_SOURCES.md](docs/PHASE_05_5_SOURCES.md)。保留Phase05产物与全部科研资料，不部署或推送。

@@ -92,6 +92,131 @@
         "kind": "modern_place_reference",
         "notHistoricalShipPosition": true
       }
+    },
+    {
+      "type": "Feature",
+      "id": "plymouth",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.142222222222222,
+          50.37138888888889
+        ]
+      },
+      "properties": {
+        "id": "plymouth",
+        "name": {
+          "en": "Plymouth",
+          "zh": "普利茅斯"
+        },
+        "source": "https://www.wikidata.org/wiki/Q43382",
+        "rights": "CC0",
+        "precisionDegrees": 0.0002777777777777778,
+        "kind": "modern_place_reference",
+        "notHistoricalShipPosition": true,
+        "retrievedAt": "2026-11-29",
+        "planOnly": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "buenos-aires",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.381944444444,
+          -34.599722222222
+        ]
+      },
+      "properties": {
+        "id": "buenos-aires",
+        "name": {
+          "en": "Buenos Aires",
+          "zh": "布宜诺斯艾利斯"
+        },
+        "source": "https://www.wikidata.org/wiki/Q1486",
+        "rights": "CC0",
+        "precisionDegrees": 0.00027777777777778,
+        "kind": "modern_place_reference",
+        "notHistoricalShipPosition": true,
+        "retrievedAt": "2026-11-29",
+        "planOnly": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ross-sea",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -175,
+          -75
+        ]
+      },
+      "properties": {
+        "id": "ross-sea",
+        "name": {
+          "en": "Ross Sea",
+          "zh": "罗斯海"
+        },
+        "source": "https://www.wikidata.org/wiki/Q164466",
+        "rights": "CC0",
+        "precisionDegrees": 1,
+        "kind": "modern_place_reference",
+        "notHistoricalShipPosition": true,
+        "retrievedAt": "2026-11-29",
+        "planOnly": true
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "south-pole",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0,
+          -90
+        ]
+      },
+      "properties": {
+        "id": "south-pole",
+        "name": {
+          "en": "South Pole",
+          "zh": "南极点"
+        },
+        "source": "https://www.wikidata.org/wiki/Q933",
+        "rights": "CC0",
+        "precisionDegrees": 1,
+        "kind": "modern_place_reference",
+        "notHistoricalShipPosition": true,
+        "retrievedAt": "2026-11-29",
+        "planOnly": true
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "stromness",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -36.68333333,
+          -54.15
+        ]
+      },
+      "properties": {
+        "id": "stromness",
+        "name": {
+          "en": "Stromness",
+          "zh": "斯特罗姆内斯"
+        },
+        "source": "https://www.wikidata.org/wiki/Q279780",
+        "rights": "CC0",
+        "precisionDegrees": 0.016666666666667,
+        "kind": "modern_place_reference",
+        "notHistoricalShipPosition": true,
+        "retrievedAt": "2026-11-29",
+        "planOnly": false
+      }
     }
   ]
 }
