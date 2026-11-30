@@ -360,6 +360,60 @@
       "socialVideo": "not-shipped",
       "territorialScope": "No grant assumed",
       "reviewedAt": "2026-11-29"
+    },
+    {
+      "id": "modern-southern-ocean",
+      "category": "photography",
+      "author": "Christopher Michel",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Southern_Ocean_(139653147).jpeg",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "requiredAttribution": "Christopher Michel / The Southern Ocean (139653147) / source link / CC BY 3.0 / WebP resizing notice",
+      "websiteDisplay": "permitted-with-conditions",
+      "socialVideo": "credit-and-change-notice-required",
+      "territorialScope": "Licence grant subject to conditions; no endorsement assumed",
+      "reviewedAt": "2026-11-29",
+      "shippedImageFiles": [
+        "public/images/editorial/southern-ocean-800.webp",
+        "public/images/editorial/southern-ocean-1600.webp",
+        "public/images/editorial/southern-ocean-2048.webp"
+      ]
+    },
+    {
+      "id": "modern-stromness",
+      "category": "photography",
+      "author": "Liam Quinn from Canada",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stromness_Bay,_South_Georgia_(5717914200).jpg",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "requiredAttribution": "Liam Quinn from Canada / Stromness Bay, South Georgia (5717914200) / source link / CC BY-SA 2.0 / WebP resizing notice",
+      "websiteDisplay": "permitted-with-conditions",
+      "socialVideo": "ShareAlike-and-credit-required",
+      "territorialScope": "Licence grant subject to conditions; no endorsement assumed",
+      "reviewedAt": "2026-11-29",
+      "shippedImageFiles": [
+        "public/images/editorial/stromness-800.webp",
+        "public/images/editorial/stromness-1600.webp",
+        "public/images/editorial/stromness-2400.webp"
+      ]
     }
-  ]
+  ],
+  "editorialRevision": {
+    "phase": "07.5",
+    "historicalImagesRestored": false,
+    "inlineOriginalDiagramKinds": [
+      "ship",
+      "drift",
+      "pressure",
+      "hauling",
+      "provisions",
+      "lifeboats",
+      "shelter",
+      "caird",
+      "crossing",
+      "rescue"
+    ],
+    "mainNarrativeUsesRepeatedRightsCards": false,
+    "scope": "Original explanatory SVG, modern licensed imagery and existing geographic context. No historical reconstruction or third-party book text/images."
+  }
 }

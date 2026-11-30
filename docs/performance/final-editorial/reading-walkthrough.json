@@ -1,0 +1,37 @@
+{
+  "kind": "Automated real-browser reading-order check; not an external audience study",
+  "results": [
+    {
+      "locale": "zh",
+      "mobile": false,
+      "chapters": 12,
+      "mainParagraphs": 51,
+      "noHorizontalOverflow": true,
+      "mainProseOutsideDetails": true
+    },
+    {
+      "locale": "en",
+      "mobile": false,
+      "chapters": 12,
+      "mainParagraphs": 51,
+      "noHorizontalOverflow": true,
+      "mainProseOutsideDetails": true
+    },
+    {
+      "locale": "zh",
+      "mobile": true,
+      "chapters": 12,
+      "mainParagraphs": 51,
+      "noHorizontalOverflow": true,
+      "mainProseOutsideDetails": true
+    },
+    {
+      "locale": "en",
+      "mobile": true,
+      "chapters": 12,
+      "mainParagraphs": 51,
+      "noHorizontalOverflow": true,
+      "mainProseOutsideDetails": true
+    }
+  ]
+}

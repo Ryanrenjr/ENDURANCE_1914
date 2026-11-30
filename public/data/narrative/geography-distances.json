@@ -1,0 +1,89 @@
+{
+  "scope": "Public modern geographical context; independent of research/",
+  "method": "pyproj.Geod(ellps='WGS84').inv(lon1, lat1, lon2, lat2)",
+  "coordinateOrder": "longitude, latitude in decimal degrees",
+  "notHistoricalDatumConversion": true,
+  "noInterpolation": true,
+  "references": {
+    "deception-harbour": {
+      "lonLat": [
+        -60.63333333333333,
+        -62.95
+      ],
+      "sourceUrl": "https://www.wikidata.org/wiki/Q3398350",
+      "rights": "CC0",
+      "meaning": "Modern Port Foster reference within Deception Island; not a visited expedition position"
+    },
+    "elephant-island": {
+      "lonLat": [
+        -55.12,
+        -61.14
+      ],
+      "sourceUrl": "https://www.wikidata.org/wiki/Q988689",
+      "rights": "CC0",
+      "meaning": "Modern place reference, not an expedition fix"
+    },
+    "king-haakon-bay": {
+      "lonLat": [
+        -37.32,
+        -54.15
+      ],
+      "sourceUrl": "https://www.wikidata.org/wiki/Q1742039",
+      "rights": "CC0",
+      "meaning": "Modern bay reference, not the May 10 landing or May 15 camp"
+    },
+    "south-georgia": {
+      "lonLat": [
+        -36.65,
+        -54.316666666667
+      ],
+      "sourceUrl": "https://www.wikidata.org/wiki/Q1137202",
+      "rights": "CC0",
+      "meaning": "Modern place reference, not an expedition fix"
+    },
+    "stromness": {
+      "lonLat": [
+        -36.68333333,
+        -54.15
+      ],
+      "sourceUrl": "https://www.wikidata.org/wiki/Q279780",
+      "rights": "CC0",
+      "meaning": "Modern place reference, not an expedition fix"
+    }
+  },
+  "distances": [
+    {
+      "id": "elephant-island--south-georgia",
+      "from": "elephant-island",
+      "to": "south-georgia",
+      "distanceMetres": 1329958.0440931802,
+      "initialBearingDegrees": 63.46202943703143,
+      "displayKilometres": 1300,
+      "roundingKilometres": 100,
+      "meaning": "Shortest ellipsoidal surface distance between modern reference points, not distance sailed or walked",
+      "notHistoricalTrack": true
+    },
+    {
+      "id": "elephant-island--deception-harbour",
+      "from": "elephant-island",
+      "to": "deception-harbour",
+      "distanceMetres": 351809.66036504664,
+      "initialBearingDegrees": 232.62159984678937,
+      "displayKilometres": 350,
+      "roundingKilometres": 10,
+      "meaning": "Shortest ellipsoidal surface distance between modern reference points, not distance sailed or walked",
+      "notHistoricalTrack": true
+    },
+    {
+      "id": "king-haakon-bay--stromness",
+      "from": "king-haakon-bay",
+      "to": "stromness",
+      "distanceMetres": 41599.53398601098,
+      "initialBearingDegrees": 90.25802696466688,
+      "displayKilometres": 40,
+      "roundingKilometres": 10,
+      "meaning": "Shortest ellipsoidal surface distance between modern reference points, not distance sailed or walked",
+      "notHistoricalTrack": true
+    }
+  ]
+}

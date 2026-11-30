@@ -33,8 +33,8 @@
     "license": "SIL Open Font License 1.1",
     "licenseFile": "/licenses/fonts/notoserifsc-OFL.txt",
     "originalSha256": "050080d9255a86808f2945bffac582b31ef32bc36411ce29563b4961670c66f9",
-    "sha256": "ffc9be067b1ea3b9e9bf3e86abfd650ecd98ef53fa0a35e1c3c4819224865507",
-    "bytes": 299456,
+    "sha256": "4f74fc89e19c789bf4d760c21e5234c8fde4fddf4acb02c2b147ca8ea151fac7",
+    "bytes": 415660,
     "glyphScope": "Current bilingual public content and punctuation; fallback for unlisted characters",
     "modification": "WOFF2 subset with renamed internal family; no external runtime font requests"
   },

@@ -1,0 +1,354 @@
+[
+  {
+    "name": "story-zh-desktop",
+    "locale": "zh",
+    "output": {
+      "width": 1920,
+      "height": 1080
+    },
+    "layoutViewport": {
+      "width": 1920,
+      "height": 1080,
+      "scale": 1,
+      "devicePixelRatio": 1
+    },
+    "seconds": 172.09827020000003,
+    "chapters": [
+      {
+        "chapter": "into-the-unknown",
+        "beginSeconds": 2.0137431,
+        "endSeconds": 12.0544345
+      },
+      {
+        "chapter": "southbound",
+        "beginSeconds": 12.059762500000001,
+        "endSeconds": 31.702771699999996
+      },
+      {
+        "chapter": "trapped",
+        "beginSeconds": 31.706776599999998,
+        "endSeconds": 43.2436048
+      },
+      {
+        "chapter": "the-long-winter",
+        "beginSeconds": 43.247186799999994,
+        "endSeconds": 54.272127399999995
+      },
+      {
+        "chapter": "abandon-ship",
+        "beginSeconds": 54.2751325,
+        "endSeconds": 65.3083698
+      },
+      {
+        "chapter": "survival-on-ice",
+        "beginSeconds": 65.3135011,
+        "endSeconds": 76.3371428
+      },
+      {
+        "chapter": "patience-camp",
+        "beginSeconds": 76.3415861,
+        "endSeconds": 87.38455499999999
+      },
+      {
+        "chapter": "escape-in-boats",
+        "beginSeconds": 87.3881151,
+        "endSeconds": 98.4433109
+      },
+      {
+        "chapter": "elephant-island",
+        "beginSeconds": 98.4483337,
+        "endSeconds": 109.5279444
+      },
+      {
+        "chapter": "the-impossible-voyage",
+        "beginSeconds": 109.5323701,
+        "endSeconds": 130.6046974
+      },
+      {
+        "chapter": "across-south-georgia",
+        "beginSeconds": 130.6086726,
+        "endSeconds": 141.71910290000002
+      },
+      {
+        "chapter": "the-waiting-party",
+        "beginSeconds": 141.72307590000003,
+        "endSeconds": 155.37423420000002
+      }
+    ],
+    "pageErrors": [],
+    "completeEpilogue": true,
+    "audio": false,
+    "actualBrowserCapture": true,
+    "physicalPhone": false,
+    "method": "Continuous actual browser scrolling within every chapter; brief positioning between sections. Raw real-time WebM, no synthetic frames or retiming. Portrait uses native 1080x1920 window and mobile viewport scale 3; not upscaled small video.",
+    "actualDuration": "00:02:51.52",
+    "webmBytes": 81889799,
+    "mp4Bytes": 65464752,
+    "webmSha256": "e7c14cebe447a5b122507b176083c2dd422e0f715d741b70239ce695efe4d4ce",
+    "mp4Sha256": "c1437d0958cfaef88819770c9499c54a1f5513f9886ac8884d7a98e17c2d0d1c"
+  },
+  {
+    "name": "story-en-desktop",
+    "locale": "en",
+    "output": {
+      "width": 1920,
+      "height": 1080
+    },
+    "layoutViewport": {
+      "width": 1920,
+      "height": 1080,
+      "scale": 1,
+      "devicePixelRatio": 1
+    },
+    "seconds": 176.3647303,
+    "chapters": [
+      {
+        "chapter": "into-the-unknown",
+        "beginSeconds": 1.7104913000000233,
+        "endSeconds": 12.424334400000022
+      },
+      {
+        "chapter": "southbound",
+        "beginSeconds": 12.428056100000017,
+        "endSeconds": 33.24069350000002
+      },
+      {
+        "chapter": "trapped",
+        "beginSeconds": 33.2441833,
+        "endSeconds": 45.065694199999996
+      },
+      {
+        "chapter": "the-long-winter",
+        "beginSeconds": 45.0691495,
+        "endSeconds": 56.10667970000001
+      },
+      {
+        "chapter": "abandon-ship",
+        "beginSeconds": 56.11000050000003,
+        "endSeconds": 67.12541700000001
+      },
+      {
+        "chapter": "survival-on-ice",
+        "beginSeconds": 67.12819200000001,
+        "endSeconds": 78.14415400000001
+      },
+      {
+        "chapter": "patience-camp",
+        "beginSeconds": 78.1488866,
+        "endSeconds": 89.19554720000004
+      },
+      {
+        "chapter": "escape-in-boats",
+        "beginSeconds": 89.1987585,
+        "endSeconds": 100.51616509999998
+      },
+      {
+        "chapter": "elephant-island",
+        "beginSeconds": 100.52091740000003,
+        "endSeconds": 111.59692450000003
+      },
+      {
+        "chapter": "the-impossible-voyage",
+        "beginSeconds": 111.60046890000004,
+        "endSeconds": 133.1189989
+      },
+      {
+        "chapter": "across-south-georgia",
+        "beginSeconds": 133.1237315,
+        "endSeconds": 144.21729340000002
+      },
+      {
+        "chapter": "the-waiting-party",
+        "beginSeconds": 144.22191039999998,
+        "endSeconds": 159.6330542
+      }
+    ],
+    "pageErrors": [],
+    "completeEpilogue": true,
+    "audio": false,
+    "actualBrowserCapture": true,
+    "physicalPhone": false,
+    "method": "Continuous actual browser scrolling within every chapter; brief positioning between sections. Raw real-time WebM, no synthetic frames or retiming. Portrait uses native 1080x1920 window and mobile viewport scale 3; not upscaled small video.",
+    "actualDuration": "00:02:56.20",
+    "webmBytes": 88074519,
+    "mp4Bytes": 69796598,
+    "webmSha256": "2ed3c80a98a6e0ff1d337f07efc87dc2ddcc7324f677277b6af1351974f1e858",
+    "mp4Sha256": "1af2ad2a216a9f647629770502d5a62f2520dbae3c1f1e51692e7eaf03f3f780"
+  },
+  {
+    "name": "story-zh-mobile",
+    "locale": "zh",
+    "output": {
+      "width": 1080,
+      "height": 1920
+    },
+    "layoutViewport": {
+      "width": 360,
+      "height": 640,
+      "scale": 3,
+      "devicePixelRatio": 3
+    },
+    "seconds": 192.30452549999998,
+    "chapters": [
+      {
+        "chapter": "into-the-unknown",
+        "beginSeconds": 2.7624078000000445,
+        "endSeconds": 16.448059600000036
+      },
+      {
+        "chapter": "southbound",
+        "beginSeconds": 16.45121590000001,
+        "endSeconds": 34.836443700000004
+      },
+      {
+        "chapter": "trapped",
+        "beginSeconds": 34.84012460000004,
+        "endSeconds": 48.307413300000015
+      },
+      {
+        "chapter": "the-long-winter",
+        "beginSeconds": 48.31476970000001,
+        "endSeconds": 60.34978900000005
+      },
+      {
+        "chapter": "abandon-ship",
+        "beginSeconds": 60.35241190000001,
+        "endSeconds": 71.36450490000006
+      },
+      {
+        "chapter": "survival-on-ice",
+        "beginSeconds": 71.36767120000005,
+        "endSeconds": 83.02868380000005
+      },
+      {
+        "chapter": "patience-camp",
+        "beginSeconds": 83.03215040000005,
+        "endSeconds": 94.21250140000001
+      },
+      {
+        "chapter": "escape-in-boats",
+        "beginSeconds": 94.21546020000002,
+        "endSeconds": 108.47345580000005
+      },
+      {
+        "chapter": "elephant-island",
+        "beginSeconds": 108.47816410000006,
+        "endSeconds": 121.88406740000006
+      },
+      {
+        "chapter": "the-impossible-voyage",
+        "beginSeconds": 121.88914660000003,
+        "endSeconds": 142.5110687
+      },
+      {
+        "chapter": "across-south-georgia",
+        "beginSeconds": 142.51454250000003,
+        "endSeconds": 156.8239513
+      },
+      {
+        "chapter": "the-waiting-party",
+        "beginSeconds": 156.82786640000006,
+        "endSeconds": 175.47881150000006
+      }
+    ],
+    "pageErrors": [],
+    "completeEpilogue": true,
+    "audio": false,
+    "actualBrowserCapture": true,
+    "physicalPhone": false,
+    "method": "Continuous actual browser scrolling within every chapter; brief positioning between sections. Raw real-time WebM, no synthetic frames or retiming. Portrait uses native 1080x1920 window and mobile viewport scale 3; not upscaled small video.",
+    "actualDuration": "00:03:11.96",
+    "webmBytes": 102849471,
+    "mp4Bytes": 75717744,
+    "webmSha256": "129a164cf0219369576c36ccd7be4d56c8f1f6b009ad3bcb94ca90de5cfbc61b",
+    "mp4Sha256": "8a02282f8f958d9f1159f8f2482713cd032294b2442c305aa6a17f60e6264358"
+  },
+  {
+    "name": "story-en-mobile",
+    "locale": "en",
+    "output": {
+      "width": 1080,
+      "height": 1920
+    },
+    "layoutViewport": {
+      "width": 360,
+      "height": 640,
+      "scale": 3,
+      "devicePixelRatio": 3
+    },
+    "seconds": 223.1354092,
+    "chapters": [
+      {
+        "chapter": "into-the-unknown",
+        "beginSeconds": 2.5534555999999866,
+        "endSeconds": 19.100680799999974
+      },
+      {
+        "chapter": "southbound",
+        "beginSeconds": 19.11421270000003,
+        "endSeconds": 40.37321010000002
+      },
+      {
+        "chapter": "trapped",
+        "beginSeconds": 40.38382680000004,
+        "endSeconds": 56.23709149999998
+      },
+      {
+        "chapter": "the-long-winter",
+        "beginSeconds": 56.24428159999999,
+        "endSeconds": 71.46780149999994
+      },
+      {
+        "chapter": "abandon-ship",
+        "beginSeconds": 71.4731043,
+        "endSeconds": 83.8772156
+      },
+      {
+        "chapter": "survival-on-ice",
+        "beginSeconds": 83.88328639999999,
+        "endSeconds": 98.6951607
+      },
+      {
+        "chapter": "patience-camp",
+        "beginSeconds": 98.7019656,
+        "endSeconds": 112.38397999999998
+      },
+      {
+        "chapter": "escape-in-boats",
+        "beginSeconds": 112.39515980000002,
+        "endSeconds": 129.4878541
+      },
+      {
+        "chapter": "elephant-island",
+        "beginSeconds": 129.5003711,
+        "endSeconds": 145.20301260000002
+      },
+      {
+        "chapter": "the-impossible-voyage",
+        "beginSeconds": 145.2087154,
+        "endSeconds": 166.81121609999997
+      },
+      {
+        "chapter": "across-south-georgia",
+        "beginSeconds": 166.8218628,
+        "endSeconds": 184.58418299999997
+      },
+      {
+        "chapter": "the-waiting-party",
+        "beginSeconds": 184.59078390000005,
+        "endSeconds": 206.2331703
+      }
+    ],
+    "pageErrors": [],
+    "completeEpilogue": true,
+    "audio": false,
+    "actualBrowserCapture": true,
+    "physicalPhone": false,
+    "method": "Continuous actual browser scrolling within every chapter; brief positioning between sections. Raw real-time WebM, no synthetic frames or retiming. Portrait uses native 1080x1920 window and mobile viewport scale 3; not upscaled small video.",
+    "actualDuration": "00:03:42.84",
+    "webmBytes": 119950811,
+    "mp4Bytes": 81348016,
+    "webmSha256": "bb9441c289fb447adf4c6bd773469170cbaf4060320dc4b575431b9b74081330",
+    "mp4Sha256": "5cd9d8e494cfa3512dea465eb61a7411295e45ac645d1114aa6328272bd7b38d"
+  }
+]

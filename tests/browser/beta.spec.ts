@@ -26,7 +26,7 @@ test('depth keyboard endpoints and discovery caption agree at exactly 3008 metre
 test('restricted historical images never ship, load, or hotlink; archive links remain useful',async({page,request})=>{
  const requests:string[]=[];page.on('request',r=>{if(/images\/(historical|documentary)\//.test(r.url()))requests.push(r.url());});
  await page.goto('/zh/archive/');await expect(page.locator('[data-asset-state="external"]')).toHaveCount(6);await expect(page.locator('main img')).toHaveCount(0);await expect(page.getByRole('link',{name:'查看来源档案'})).toHaveCount(6);
- await page.goto('/en/story/');await expect(page.locator('#the-long-winter [data-asset-state="external"]')).toBeAttached();expect(requests).toEqual([]);
+ await page.goto('/en/story/');await expect(page.locator('.editorial-documentary [data-asset-state="external"]')).toHaveCount(0);await expect(page.locator('#the-long-winter [data-editorial-visual="drift"]')).toBeAttached();expect(requests).toEqual([]);
  expect((await request.get('/images/historical/endurance-1400.webp')).status()).toBe(404);
  const robots=await request.get('/robots.txt');expect(robots.ok()).toBe(true);expect(await robots.text()).toContain('Disallow: /');
  const xml=await request.get('/sitemap.xml');expect(xml.ok()).toBe(true);if(!process.env.SITE_URL)expect(await xml.text()).not.toContain('<loc>');

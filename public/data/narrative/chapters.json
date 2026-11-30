@@ -3,240 +3,471 @@
     "id": "into-the-unknown",
     "number": 1,
     "title": {
-      "en": "Into the Unknown",
-      "zh": "驶向未知"
+      "zh": "最后的地理壮举",
+      "en": "The Last Great Crossing"
     },
     "dateLabel": {
-      "en": "AUG–DEC 1914",
-      "zh": "1914年8—12月"
+      "zh": "筹备背景 · 1914年8月起航前",
+      "en": "BACKGROUND · BEFORE AUGUST 1914"
     },
     "lead": {
-      "en": "The plan was a crossing. The story became a return.",
-      "zh": "最初的目标是穿越。最后的目标，是回家。"
+      "zh": "南极点已经抵达。沙克尔顿想做的是横贯整片大陆。",
+      "en": "The pole had been reached. Shackleton wanted to cross the continent."
+    },
+    "beat": {
+      "zh": "在1914年8月起航以前，欧内斯特·沙克尔顿已是有南极经验的探险者。他曾参加斯科特的发现号远征，后来率领宁录号（Nimrod）远征接近南极点。新计划要从威德尔海登陆，经南极点横贯大陆，再到罗斯海；8月8日是本片历史时间轴的英国启航起点，不是这个计划刚刚提出的日期。",
+      "en": "Before the August 1914 departure, Ernest Shackleton was already an experienced polar explorer. He had served on Scott’s Discovery expedition and led the Nimrod expedition close to the South Pole. His new plan was to land beside the Weddell Sea, cross the pole and continue to the Ross Sea. Our calendar begins with the Plymouth departure on 8 August, not with the conception of that plan."
     },
     "paragraphs": {
-      "en": [
-        "In December 1914, Endurance left South Georgia for the Weddell Sea. Ernest Shackleton hoped to land a party on the Antarctic coast and cross the continent. The ship carried twenty-eight men, dogs, equipment and a confidence that the next horizon could be reached.",
-        "This story follows the Endurance party. A separate expedition group worked on the Ross Sea side of Antarctica; their experiences were different. Here, the first threshold is the Southern Ocean. South Georgia falls behind. Ahead lies pack ice: a surface that can open into water, or close around a ship.",
-        "In the next chapter, a map opens onto this wider geography. The islands are modern reference points: a way to understand the scale of the world these men entered, without pretending to show every mile they sailed."
-      ],
       "zh": [
-        "1914 年 12 月，坚忍号从南乔治亚岛驶向威德尔海。沙克尔顿希望在南极海岸登陆，再穿越整片大陆。船上有 28 名成员、雪橇犬、装备，以及对下一片地平线的期待。",
-        "这里讲述的是坚忍号队伍。另一支队伍在罗斯海一侧工作，他们的经历不能与这 28 人混为一谈。南乔治亚岛渐渐落在身后，南大洋在前方展开；再往南，是会开裂、会合拢，也会困住船舶的海冰。",
-        "下一章，地图将展开这片海域。岛屿标记提供现代地理参照，帮助理解远征的尺度，并不假装记录了船航行的每一英里。"
+        "在1914年8月起航以前，欧内斯特·沙克尔顿已是有南极经验的探险者。他曾参加斯科特的发现号远征，后来率领宁录号（Nimrod）远征接近南极点。新计划要从威德尔海登陆，经南极点横贯大陆，再到罗斯海；8月8日是本片历史时间轴的英国启航起点，不是这个计划刚刚提出的日期。",
+        "坚忍号是一艘兼用风帆和蒸汽动力的木船，任务是把登陆队、犬只和物资送到大陆边缘。另一艘船曙光号将在罗斯海一侧协助铺设补给。两支队伍属于同一远征计划，却不是同一群人。这里追踪的是最终从南乔治亚岛出发的坚忍号28人。",
+        "远征必须先找到能安全登陆、卸下物资的海岸。船、补给和犬队只能让横贯计划具备起点，无法保证海冰会让出航道。1914年8月，欧洲战争爆发之际，远征仍获准继续，坚忍号开始南行。"
+      ],
+      "en": [
+        "Before the August 1914 departure, Ernest Shackleton was already an experienced polar explorer. He had served on Scott’s Discovery expedition and led the Nimrod expedition close to the South Pole. His new plan was to land beside the Weddell Sea, cross the pole and continue to the Ross Sea. Our calendar begins with the Plymouth departure on 8 August, not with the conception of that plan.",
+        "Endurance was a wooden expedition ship driven by sail and steam. She would deliver a shore party, dogs and supplies. A second ship, Aurora, would support depot-laying on the Ross Sea side. The two parties belonged to one plan, but their experiences must not be combined. This documentary follows the final twenty-eight members of the Endurance party.",
+        "Everything depended on reaching a coast where the party could land and unload. Equipment could prepare them for the crossing; it could not guarantee access through the ice. In August 1914, as war began in Europe, the expedition was permitted to proceed and Endurance sailed south."
       ]
     },
-    "photoId": "endurance-photo",
+    "details": {
+      "zh": [
+        "横贯计划体现了当时的探索雄心，也依赖对航季、补给和未知地形的判断。本片使用现代地图解释计划的方向，不把白色虚线当成实际勘测过的路线。",
+        "罗斯海支队后来也付出重大代价，且有人遇难。“28人全部生还”仅指坚忍号队伍，不能扩展为整个帝国横贯南极远征无人伤亡。"
+      ],
+      "en": [
+        "The proposed crossing depended on assumptions about access, supplies and unfamiliar terrain. Our modern map explains its direction. The white dashed connection is a concept, not a surveyed itinerary.",
+        "The Ross Sea Party suffered losses of its own. “All twenty-eight survived” applies to the Endurance party, not to everyone involved in the Imperial Trans-Antarctic Expedition."
+      ]
+    },
+    "visual": "overview",
+    "photoId": null,
+    "archivePhotoIds": [],
     "eventId": "expedition-start",
+    "locationId": "plymouth",
+    "camera": {
+      "center": [
+        -30,
+        -5
+      ],
+      "zoom": 0.7,
+      "contextOnly": true
+    },
+    "geography": {
+      "question": {
+        "zh": "为什么先去威德尔海？",
+        "en": "Why approach through the Weddell Sea?"
+      },
+      "answer": {
+        "zh": "那是预定横贯的起点一侧。必须先在大陆边缘登陆，才能开始向南极点的陆上行程。",
+        "en": "It was the intended starting side of the crossing. The overland journey could begin only after a successful coastal landing."
+      }
+    },
+    "sourceIds": [
+      "south-text",
+      "rmg-shackleton"
+    ],
+    "sourceLocators": [
+      {
+        "sourceId": "south-text",
+        "locator": "Chapter Preface"
+      },
+      {
+        "sourceId": "rmg-shackleton",
+        "locator": "Who was Ernest Shackleton? / purpose of the 1914 expedition"
+      }
+    ],
+    "transition": {
+      "zh": "大西洋的停靠结束后，南乔治亚岛成了最后的准备地。",
+      "en": "Beyond the Atlantic lay one last staging point: South Georgia."
+    }
+  },
+  {
+    "id": "southbound",
+    "number": 2,
+    "title": {
+      "zh": "驶向南极",
+      "en": "The Last Port"
+    },
+    "dateLabel": {
+      "zh": "1914年8—12月",
+      "en": "AUG–DEC 1914"
+    },
+    "lead": {
+      "zh": "捕鲸站是最后一个可以补煤、添衣、打听冰情的地方。",
+      "en": "Coal, clothing and the whalers’ ice reports: South Georgia was the last place to prepare."
+    },
+    "beat": {
+      "zh": "1914年8月8日，坚忍号离开普利茅斯。沙克尔顿随后在布宜诺斯艾利斯会合。船只经过大西洋和南美洲的整备，于11月5日抵达南乔治亚岛的古利德维肯捕鲸站。停靠期间补充煤、装备和补给，也听取熟悉南方海域的捕鲸船长的意见。",
+      "en": "Endurance left Plymouth on 8 August 1914. Shackleton joined the expedition in Buenos Aires. After the Atlantic passage and preparations in South America, the ship reached Grytviken on South Georgia on 5 November. Here they took on coal and supplies and consulted whaling captains familiar with the southern waters."
+    },
+    "paragraphs": {
+      "zh": [
+        "1914年8月8日，坚忍号离开普利茅斯。沙克尔顿随后在布宜诺斯艾利斯会合。船只经过大西洋和南美洲的整备，于11月5日抵达南乔治亚岛的古利德维肯捕鲸站。停靠期间补充煤、装备和补给，也听取熟悉南方海域的捕鲸船长的意见。",
+        "捕鲸者报告了严重的海冰。沙克尔顿并非不知道风险；他在《South》中说明，登陆地点和越冬港湾都不确定，若不能找到安全港湾，船甚至可能需要返回南乔治亚岛。他也已意识到第一季横贯的时间可能不足。",
+        "12月5日，坚忍号再次起航，船上是后来共同经历求生的28人。目标仍是威德尔海沿岸的登陆点。南乔治亚岛有船、人和补给；离开它之后，远征必须依靠自己找到下一处安全基地。"
+      ],
+      "en": [
+        "Endurance left Plymouth on 8 August 1914. Shackleton joined the expedition in Buenos Aires. After the Atlantic passage and preparations in South America, the ship reached Grytviken on South Georgia on 5 November. Here they took on coal and supplies and consulted whaling captains familiar with the southern waters.",
+        "The whalers reported difficult ice. Shackleton’s account shows that he understood the uncertainty: a safe landing and winter harbour were not assured, and the ship might have to return to South Georgia. He also doubted whether there was enough time left for a crossing in the first season.",
+        "On 5 December, Endurance sailed again with the twenty-eight people whose survival forms this story. They still hoped to land on the Weddell Sea coast. South Georgia offered people, ships and supplies. Beyond it, the expedition would have to establish a safe base of its own."
+      ]
+    },
+    "details": {
+      "zh": [
+        "南乔治亚岛并不在南极大陆上。捕鲸站与大陆之间还隔着广阔海域；地图上的两处地点不能理解为一段已经安全打通的道路。",
+        "本片不把英国起航时所有乘员与最后的28人名单机械等同；沿途人员有过调整。"
+      ],
+      "en": [
+        "South Georgia is an island, not part of the Antarctic mainland. The ocean between the whaling stations and the intended landing still had to be crossed.",
+        "The final party of twenty-eight should not be treated as an unchanged passenger manifest from the moment the ship left Britain. Personnel changed during the outward passage."
+      ]
+    },
+    "visual": "globe",
+    "photoId": null,
+    "archivePhotoIds": [
+      "endurance-photo"
+    ],
+    "eventId": "grytviken-arrival",
     "locationId": "grytviken",
     "camera": {
       "center": [
-        -36,
-        -62
+        -40,
+        -63
       ],
-      "zoom": 1.6,
+      "zoom": 2.1,
       "contextOnly": true
     },
-    "sourceIds": [
-      "south",
-      "sght",
-      "nasa-bmng"
-    ],
-    "futureModules": [],
-    "beat": {
-      "en": "1914. Shackleton takes Endurance south, with twenty-eight people aboard.",
-      "zh": "1914 年，沙克尔顿率坚忍号驶向南方，船上共有 28 人。"
+    "geography": {
+      "question": {
+        "zh": "最后一座岛意味着什么？",
+        "en": "Why did this last port matter?"
+      },
+      "answer": {
+        "zh": "南乔治亚岛是有人居住的补给点。后来选择向它求援，正是因为队伍知道那里有捕鲸站和能够出海的船。",
+        "en": "They knew South Georgia had inhabited whaling stations and seagoing vessels. That knowledge would later make it a destination for a rescue mission."
+      }
     },
+    "sourceIds": [
+      "south-text",
+      "sght"
+    ],
+    "sourceLocators": [
+      {
+        "sourceId": "south-text",
+        "locator": "Chapter I"
+      },
+      {
+        "sourceId": "sght",
+        "locator": "8 August / 5 November / 5 December 1914"
+      }
+    ],
     "transition": {
-      "en": "After Atlantic stops, South Georgia becomes the final staging point.",
-      "zh": "横渡大西洋后，南乔治亚岛成为最后的整备地点。"
+      "zh": "有水道，不代表有一条通往岸边的路。",
+      "en": "An opening in the ice was not a passage to land."
     }
   },
   {
     "id": "trapped",
-    "number": 2,
+    "number": 3,
     "title": {
-      "en": "Trapped",
-      "zh": "被冰封的世界"
+      "zh": "最后的航道",
+      "en": "The Closing Leads"
     },
     "dateLabel": {
-      "en": "JAN 1915",
-      "zh": "1915 年 1 月"
+      "zh": "1914年12月—1915年1月",
+      "en": "DEC 1914–JAN 1915"
     },
     "lead": {
-      "en": "The ship stopped. The ice did not.",
-      "zh": "船停下了，冰却没有。"
+      "zh": "1915年1月，海岸已经在望，航道却在船旁消失。",
+      "en": "In January 1915, land was in sight. The leads around the ship were closing."
+    },
+    "beat": {
+      "zh": "12月7日，坚忍号已遇到浮冰。接下来的南行依靠寻找冰块之间的水道：能走时开船，封闭时等待，再寻找新的空隙。到了1915年1月，队伍看见了南极海岸，却仍需在船与陆地之间的冰区寻找通路。",
+      "en": "Endurance encountered pack ice on 7 December. Progress depended on leads between the floes: move while an opening lasted, stop when it closed, then search again. By January 1915 the party could see the Antarctic coast, but still had to find a navigable way through the ice separating ship and shore."
     },
     "paragraphs": {
-      "en": [
-        "During January 1915, the pack closed around Endurance. Attempts to find a way through gave way to the recognition that the ship would have to wait. The ice was no longer an obstacle ahead of the bow. It had become the ground beneath their lives.",
-        "Sea ice is frozen seawater, not the Antarctic continent. Wind and ocean motion can carry it across the sea. A ship held in that pack can change position without sailing. That distinction matters: the expedition was moving, while losing the ability to choose its direction.",
-        "Move between the continent and the wider sea using the map. No boundary shown here is a reconstruction of the ice in 1915. The exact course of the drift remains a separate research question."
-      ],
       "zh": [
-        "1915 年 1 月，浮冰在坚忍号周围合拢。寻找通路的努力，逐渐变成等待。海冰不再只是船首前方的一道障碍，而成了他们生活的地面。",
-        "海冰是冻结的海水，并不是南极大陆。风和海洋运动会带着它漂移。困在冰中的船，即使没有航行，也可能不断改变位置。远征仍在移动，却失去了选择方向的能力。",
-        "在地图上比较大陆与海洋。这里没有展示 1915 年海冰边界的重建，也没有将概略地理轮廓冒充当时的实测冰况。逐日漂移轨迹仍属于独立科研路线。"
+        "12月7日，坚忍号已遇到浮冰。接下来的南行依靠寻找冰块之间的水道：能走时开船，封闭时等待，再寻找新的空隙。到了1915年1月，队伍看见了南极海岸，却仍需在船与陆地之间的冰区寻找通路。",
+        "1915年1月19日早晨，海冰已在夜间围住船，甲板上看不到可航行的水面。随后的风继续压紧冰区，发动机和人工破冰未能使船脱困。队伍看得见海岸，却不能把船和物资送到预定登陆点。",
+        "他们没有按计划抵达大陆、卸下陆上基地。停船也不意味着停留在原地：木船被固定在浮冰中，海冰又受风和海流带动。此后真正决定船去向的，不再主要是舵和发动机。"
+      ],
+      "en": [
+        "Endurance encountered pack ice on 7 December. Progress depended on leads between the floes: move while an opening lasted, stop when it closed, then search again. By January 1915 the party could see the Antarctic coast, but still had to find a navigable way through the ice separating ship and shore.",
+        "By the morning of 19 January 1915, ice had closed around the ship overnight. No navigable water could be seen from the deck. Wind pressed the pack tighter; engines and work with tools could not free her. The party could see the coast, but could not deliver ship and supplies to the planned landing.",
+        "They had not landed their planned continental base. Nor did a trapped ship remain in one place. The hull was held by moving sea ice, which responded to wind and currents. The rudder and engines would no longer determine where the expedition went."
       ]
     },
+    "details": {
+      "zh": [
+        "海冰不是冰山。前者是冻结的海水，后者来自陆地冰川。船可以在一段松散冰区中航行，却在风改变后被重新合拢的浮冰困住。",
+        "下方密集程度滑块只解释通道如何减少。画面没有复原1915年具体冰区，不能用它估计当时的冰浓度、压力或船位。",
+        "困冰节点据《South》II章19日早晨的记载；其他机构页面的18日、15 February等差异仍保留在来源审阅中。"
+      ],
+      "en": [
+        "Sea ice forms from seawater; icebergs originate from land ice. A lead that admits a ship can close again as the floes move.",
+        "The density control below illustrates how openings disappear. It is not a reconstruction of the 1915 pack, a pressure calculation or a record of ship positions.",
+        "The beset node follows South II’s morning-of-the-19th account. Conflicting dates in institutional summaries remain documented in the source review."
+      ]
+    },
+    "visual": "ice",
     "photoId": null,
+    "archivePhotoIds": [],
     "eventId": "beset",
     "locationId": "weddell-sea",
     "camera": {
       "center": [
-        -35,
+        -45,
+        -73
+      ],
+      "zoom": 2.6,
+      "contextOnly": true
+    },
+    "geography": {
+      "question": {
+        "zh": "为什么看得见海岸，却不能登陆？",
+        "en": "Why could they see the coast but not land?"
+      },
+      "answer": {
+        "zh": "威德尔海位于南极半岛以东。船要把登陆队送到南部海岸，必须先穿过海冰；风会让水道合拢，陆地在视野里并不等于船已经能靠岸。",
+        "en": "The Weddell Sea lies east of the Antarctic Peninsula. Reaching its southern coast meant crossing the pack first. Wind could close the leads even with land visible ahead."
+      }
+    },
+    "sourceIds": [
+      "south-text",
+      "rmg-shackleton",
+      "nasa-weddell-context"
+    ],
+    "sourceLocators": [
+      {
+        "sourceId": "south-text",
+        "locator": "Chapter II, paragraph beginning “Our position on the morning of the 19th”"
+      },
+      {
+        "sourceId": "rmg-shackleton",
+        "locator": "What happened during this expedition? — 19 January; sinking date on same page is rejected"
+      },
+      {
+        "sourceId": "nasa-weddell-context",
+        "locator": "Geographic position and wind/current context paragraphs; modern explanation, not 1915 ice observations"
+      }
+    ],
+    "transition": {
+      "zh": "破冰没有奏效，船上的生活安排只能为长期困冰重新组织。",
+      "en": "When efforts to free the ship failed, life aboard had to be reorganized for a long stay."
+    }
+  },
+  {
+    "id": "the-long-winter",
+    "number": 4,
+    "title": {
+      "zh": "一艘漂移的船",
+      "en": "A Ship Adrift in Ice"
+    },
+    "dateLabel": {
+      "zh": "1915年2—10月",
+      "en": "FEB–OCT 1915"
+    },
+    "lead": {
+      "zh": "他们把不能航行的船，变成一座越冬基地。",
+      "en": "They turned an immobilised ship into a winter station."
+    },
+    "beat": {
+      "zh": "2月24日，沙克尔顿停止常规航船作息，改以越冬基地的方式安排生活。犬只移到冰上，船内重新布置住处；值守、维护、训练、科学工作和日常杂务仍需继续。进入极夜后，船仍是最重要的遮蔽和物资储藏处。",
+      "en": "On 24 February, Shackleton replaced normal ship routine with the arrangements of a winter station. Dogs moved onto the ice and accommodation was reorganised. Watches, repairs, training, scientific observations and daily chores continued. Through the polar night, the ship remained their principal shelter and storehouse."
+    },
+    "paragraphs": {
+      "zh": [
+        "2月24日，沙克尔顿停止常规航船作息，改以越冬基地的方式安排生活。犬只移到冰上，船内重新布置住处；值守、维护、训练、科学工作和日常杂务仍需继续。进入极夜后，船仍是最重要的遮蔽和物资储藏处。",
+        "漫长等待并不等于什么都没有发生。海豹提供肉和脂肪，队员在条件许可时锻炼、训练犬队；摄影师赫尔利记录船与冰。日常秩序维持生活，而测位和周围冰情不断提醒他们：整片基地仍在漂移。",
+        "冬季过去，更多开水面也没有保证脱困。浮冰会挤压、堆叠，压力带向船移动又退去。到春季，问题逐渐从“何时能重新开船”，变成“船还能承受多久”。"
+      ],
+      "en": [
+        "On 24 February, Shackleton replaced normal ship routine with the arrangements of a winter station. Dogs moved onto the ice and accommodation was reorganised. Watches, repairs, training, scientific observations and daily chores continued. Through the polar night, the ship remained their principal shelter and storehouse.",
+        "Waiting was not inactivity. Seals supplied meat and fat; exercise and dog training continued when conditions allowed. Photographer Frank Hurley recorded the ship and ice. Routine made life manageable, while observations and changing surroundings showed that the entire base was still drifting.",
+        "The return of spring did not guarantee release. Floes pressed against one another and piled into ridges. Pressure approached the ship, receded and returned. The question was becoming less when they could sail again than how long the hull would survive."
+      ]
+    },
+    "details": {
+      "zh": [
+        "“漂移”与“主动航行”必须区分。这里的现代地图只提供威德尔海与南极半岛的地理关系，不把候选研究点连成逐日路线。",
+        "《South》第III—IV章同时记载了生活安排和压力变化。主叙事采用这些具体工作，不用虚构的内心独白解释整个队伍的情绪。"
+      ],
+      "en": [
+        "Drift is different from active navigation. The modern map gives regional context; it does not join research candidates into a day-by-day track.",
+        "Chapters III–IV of South describe both daily work and changing pressure. These recorded activities tell us more than invented dialogue or a single assumed state of mind for the whole party."
+      ]
+    },
+    "visual": "drift",
+    "photoId": null,
+    "archivePhotoIds": [
+      "winter"
+    ],
+    "eventId": "winter",
+    "locationId": "weddell-sea",
+    "camera": {
+      "center": [
+        -45,
         -73
       ],
       "zoom": 2.7,
       "contextOnly": true
     },
-    "sourceIds": [
-      "south",
-      "sght",
-      "nsidc"
-    ],
-    "futureModules": [],
-    "beat": {
-      "en": "January 1915. Weddell Sea pack ice holds the ship; the expedition begins to drift.",
-      "zh": "1915 年 1 月，威德尔海浮冰困住船舶，远征随冰漂移。"
-    },
-    "transition": {
-      "en": "The ice does not release the ship before the southern winter.",
-      "zh": "海冰没有及时松开，南半球的冬季到来了。"
-    }
-  },
-  {
-    "id": "the-long-winter",
-    "number": 3,
-    "title": {
-      "en": "The Long Winter",
-      "zh": "漫长的极夜"
-    },
-    "dateLabel": {
-      "en": "WINTER 1915",
-      "zh": "1915 年冬季"
-    },
-    "lead": {
-      "en": "A world reduced to the reach of a lamp.",
-      "zh": "世界缩小到一盏灯能照见的距离。"
-    },
-    "paragraphs": {
-      "en": [
-        "The southern winter changed the expedition’s rhythm. With the ship immobilised, ordinary tasks became a structure for living: tending the dogs, maintaining equipment, preparing food and observing the world outside. The intended march across a continent had become a long season of waiting.",
-        "Frank Hurley photographed Endurance in darkness with artificial light. The illuminated rigging makes the ship seem almost suspended in the night. It is a made photograph of a real situation, not a view of how the scene would have appeared continuously to the eye.",
-        "The darkness was seasonal; the ice was not still. Under the routines of shipboard life, pressure and drift continued. The same frozen surface that offered a place to stand could begin to move against the hull."
-      ],
-      "zh": [
-        "南半球的冬季改变了远征的节奏。船不能自由移动，照料雪橇犬、维护装备、准备食物、观察外界，便成为生活的秩序。穿越大陆的计划，暂时变成漫长的等待。",
-        "弗兰克·赫尔利用人工照明，在黑暗中拍下坚忍号。被照亮的桅杆与索具仿佛悬在夜里。这是真实处境中的摄影创作，并不意味着人眼始终能看见这样的光线。",
-        "黑暗随季节而来，冰却从未静止。船上日常生活继续的同时，漂移与挤压也在继续。让人能够站立的冰面，同样可能向船体合拢。"
-      ]
-    },
-    "photoId": "winter",
-    "eventId": "winter",
-    "locationId": "weddell-sea",
-    "camera": {
-      "center": [
-        -40,
-        -73
-      ],
-      "zoom": 2.8,
-      "contextOnly": true
+    "geography": {
+      "question": {
+        "zh": "船不航行，为什么还在移动？",
+        "en": "Why was a stationary ship still moving?"
+      },
+      "answer": {
+        "zh": "船被固定在浮冰里，浮冰却仍受风和海流推动。威德尔海是海洋的一部分，不是一片与大陆连成整体的固定冰原；向北漂移也可能被相反方向的风打断。",
+        "en": "The ship was held in ice, but wind and current still moved the floes. The Weddell is an ocean basin, not a fixed extension of the continent. A change of wind could interrupt a northward drift."
+      }
     },
     "sourceIds": [
-      "south",
-      "sght"
+      "south-text",
+      "nasa-weddell-context"
     ],
-    "futureModules": [],
-    "beat": {
-      "en": "The men winter aboard the immobilised ship. Routine becomes a way to endure.",
-      "zh": "队员们在无法自由航行的船上越冬，以日常工作维持生活。"
-    },
+    "sourceLocators": [
+      {
+        "sourceId": "south-text",
+        "locator": "Chapter II–IV"
+      },
+      {
+        "sourceId": "nasa-weddell-context",
+        "locator": "Geographic position and wind/current context paragraphs; modern explanation, not 1915 ice observations"
+      }
+    ],
     "transition": {
-      "en": "As the months pass, pressure begins to destroy the hull.",
-      "zh": "数月过去，冰压开始破坏船体。"
+      "zh": "春季的开水面未能让船脱困，海冰的挤压开始破坏船体。",
+      "en": "Spring openings failed to release the ship. Pressure began breaking the hull."
     }
   },
   {
     "id": "abandon-ship",
-    "number": 4,
+    "number": 5,
     "title": {
-      "en": "Abandon Ship",
-      "zh": "弃船"
+      "zh": "失去坚忍号",
+      "en": "Losing Endurance"
     },
     "dateLabel": {
-      "en": "27 OCT 1915",
-      "zh": "1915 年 10 月 27 日"
+      "zh": "1915年10月24—27日",
+      "en": "24–27 OCT 1915"
     },
     "lead": {
-      "en": "Leave the ship. Carry what keeps you alive.",
-      "zh": "离开船，把能让人活下去的东西带走。"
+      "zh": "首先失去的是船的庇护。沉没还在后面。",
+      "en": "First they lost their shelter. The sinking came later."
+    },
+    "beat": {
+      "zh": "10月24日，严重冰压使船体受损。到27日，破裂和进水已无法控制；抽水与抢修不能恢复一个可居住、可航行的船体。沙克尔顿下令弃船，28人将救生艇、帐篷和可以抢出的补给移上浮冰。",
+      "en": "Severe pressure damaged the hull on 24 October. By the 27th, flooding and structural failure could no longer be controlled. Pumping and repair could not restore a safe vessel. Shackleton ordered the ship abandoned, and the twenty-eight men moved boats, tents and recoverable supplies onto the floe."
     },
     "paragraphs": {
-      "en": [
-        "In late October, pressure in the pack damaged Endurance beyond saving. On 27 October 1915, Shackleton ordered the men onto the ice. Their vessel had been transport, shelter and a connection to the world they had left. Now it could no longer keep them safe.",
-        "The photograph in this chapter shows the damaged ship and dogs in November, after the abandonment. It does not depict the exact moment the order was given. Endurance finally sank on 21 November. A single image and a single date cannot stand in for that whole sequence.",
-        "The expedition’s purpose had changed. Getting across Antarctica was no longer the task. Getting every member of this party home was. Food, boats and the ability to keep working together became more valuable than the plan that had brought them south."
-      ],
       "zh": [
-        "10 月下旬，浮冰的挤压让坚忍号遭到无法挽回的破坏。1915 年 10 月 27 日，沙克尔顿下令弃船。它曾是交通工具、住所，也是通往熟悉世界的联系，如今已无法保证安全。",
-        "本章照片摄于弃船之后的 11 月，画面中的残船与雪橇犬，并不是下令弃船的那个瞬间。坚忍号最终于 11 月 21 日沉没。不能用一张照片、一个日期，代替整个过程。",
-        "远征的目的已经改变。接下来的任务不再是横穿南极，而是让这支队伍的每个人回家。食物、小艇，以及继续共同生活与行动的能力，比原来的计划更重要。"
+        "10月24日，严重冰压使船体受损。到27日，破裂和进水已无法控制；抽水与抢修不能恢复一个可居住、可航行的船体。沙克尔顿下令弃船，28人将救生艇、帐篷和可以抢出的补给移上浮冰。",
+        "他们不只是放弃一项横贯大陆的计划，而是在失去厨房、床铺、储藏室和抵御天气的外壳。物资必须筛选：每增加一件东西，后面拖运的负担就会更重；但丢掉食物、工具或船艇，又可能失去离开冰区的机会。",
+        "弃船日是10月27日，沉没日则是11月21日。二者不能混为同一天。此刻船仍留在冰中，后来还能返回取物；队伍必须先让营地活过眼前的日子，再尝试把小艇拖向可航行的海面。"
+      ],
+      "en": [
+        "Severe pressure damaged the hull on 24 October. By the 27th, flooding and structural failure could no longer be controlled. Pumping and repair could not restore a safe vessel. Shackleton ordered the ship abandoned, and the twenty-eight men moved boats, tents and recoverable supplies onto the floe.",
+        "They were losing more than a crossing expedition. The ship had been kitchen, sleeping quarters, storehouse and protection from weather. Every item saved would add to the weight of a march. Yet leaving food, tools or boats behind could destroy their chance of escape.",
+        "Abandonment on 27 October was not the sinking, which followed on 21 November. The wreck was still accessible for salvage. The immediate task was to make camp, then find out whether the boats could be hauled towards navigable water."
       ]
     },
-    "photoId": "wreck",
+    "details": {
+      "zh": [
+        "木船不是因为普通结冰就立即沉没。运动的冰在船体两侧施力，结构损坏后海水进入；“被困”“受损”“弃船”“沉没”是不同事件。",
+        "下图解释受力关系，未按原船结构、实际压力或损坏位置作工程复原。原始历史照片的来源仍可在Archive查看，未经确认的转载权利没有恢复。"
+      ],
+      "en": [
+        "Being frozen in was not itself the sinking. Moving ice loaded the hull; structural damage admitted water. Entrapment, damage, abandonment and sinking are separate events.",
+        "The diagram explains that relationship. It is not an engineering reconstruction of the hull, forces or fracture locations. Original photographic records remain linked in the Archive; their unconfirmed publication rights have not been restored."
+      ]
+    },
+    "visual": "pressure",
+    "photoId": null,
+    "archivePhotoIds": [
+      "wreck"
+    ],
     "eventId": "abandon",
     "locationId": "weddell-sea",
     "camera": {
       "center": [
-        -48,
-        -69
+        -45,
+        -70
       ],
-      "zoom": 3,
+      "zoom": 2.7,
       "contextOnly": true
     },
-    "sourceIds": [
-      "south",
-      "sght"
-    ],
-    "futureModules": [],
-    "beat": {
-      "en": "27 October 1915: abandon ship. On 21 November, Endurance sinks.",
-      "zh": "1915 年 10 月 27 日弃船。11 月 21 日，坚忍号沉没。"
+    "geography": {
+      "question": {
+        "zh": "为什么必须舍弃仍能看见的船？",
+        "en": "Why leave a ship that was still there?"
+      },
+      "answer": {
+        "zh": "船体已不能可靠地排除海水、保护人员。继续待在舱内比在冰上搭营更危险，而救生艇必须在船沉没前移出。",
+        "en": "The damaged hull could no longer reliably keep water out or protect its occupants. The boats had to be removed before the ship was lost."
+      }
     },
+    "sourceIds": [
+      "south-text"
+    ],
+    "sourceLocators": [
+      {
+        "sourceId": "south-text",
+        "locator": "Chapter IV"
+      }
+    ],
     "transition": {
-      "en": "The damaged ship cannot remain their home; it will sink.",
-      "zh": "残船再也不能作为住所，最终沉入海中。"
+      "zh": "队伍带着船艇和补给踏上浮冰，先试着靠步行找到能下水的地方。",
+      "en": "With boats and supplies on the ice, they tried to march towards water they could navigate."
     }
   },
   {
     "id": "survival-on-ice",
-    "number": 5,
+    "number": 6,
     "title": {
-      "en": "Survival on Ice",
-      "zh": "浮冰上的家园"
+      "zh": "在冰上寻找出路",
+      "en": "The Boats Would Not Go"
     },
     "dateLabel": {
-      "en": "OCT 1915 — APR 1916",
-      "zh": "1915 年 10 月 — 1916 年 4 月"
+      "zh": "1915年10月底—12月",
+      "en": "LATE OCT–DEC 1915"
     },
     "lead": {
-      "en": "A camp with no fixed address.",
-      "zh": "一个没有固定地址的营地。"
+      "zh": "小艇是退路，也是他们必须拖过冰面的重物。",
+      "en": "The boats were their escape—and the heaviest part of the load."
+    },
+    "beat": {
+      "zh": "弃船后的第一次拖运很快受阻。深雪、冰脊和开水道不断迫使队伍绕行、卸载和往返。11月初，他们在较厚的浮冰上建立海洋营地，等待更有利的条件，同时继续从船边取回食物、衣物和材料。",
+      "en": "The first attempt to haul the boats after abandonment soon stalled. Deep snow, pressure ridges and open leads forced detours and repeated handling of the loads. In early November they established Ocean Camp on thicker ice, while continuing to recover food, clothing and materials from the ship."
     },
     "paragraphs": {
-      "en": [
-        "After leaving the ship, the men established camps on the sea ice. Their shelter moved with the floe. Attempts to haul boats and supplies over the broken surface showed how different this was from travelling over stable land. Progress could be painfully small while the ice carried them elsewhere.",
-        "Ocean Camp and later Patience Camp were stages of a changing effort to survive. Hunting supplemented supplies. Clothing, meals and daily work held the group together. They watched for the moment when the boats could offer a better chance than the ice.",
-        "The twenty-eight marks below represent the party as a whole. They are not portraits or individual tracks. Their shared problem was brutally simple: the surface beneath them was temporary, and the open sea would demand an entirely different kind of journey."
-      ],
       "zh": [
-        "离开船后，队员在海冰上扎营。住所随着浮冰移动。拖着小艇和物资穿过破碎冰面，让他们明白这与在稳定陆地上旅行完全不同：辛苦前进了一小段，冰却可能把整支队伍带往别处。",
-        "Ocean Camp 与后来的 Patience Camp，是这场求生努力中的不同阶段。狩猎补充食物；衣物、饭食和每日工作维系着群体。他们等待一个时机：当乘艇航行的机会，终于胜过继续留在冰上。",
-        "下方 28 个符号代表队伍整体，并非人物肖像，也不是每个人的移动轨迹。他们面对同一个问题：脚下的地面不会长久存在，而开阔海面将要求另一种生存方式。"
+        "弃船后的第一次拖运很快受阻。深雪、冰脊和开水道不断迫使队伍绕行、卸载和往返。11月初，他们在较厚的浮冰上建立海洋营地，等待更有利的条件，同时继续从船边取回食物、衣物和材料。",
+        "11月21日，坚忍号终于沉没。此后不可能再从船上补充物资。营地的炉灶依靠海豹脂肪，帐篷代替了船舱，三艘小艇则承担了未来离冰的希望。",
+        "12月23日，队伍再次尝试拖艇前进。软雪使人下陷，冰脊必须清理，裂隙又需要绕过或处理。连续多天的劳动没有换来足够的向陆地推进。29日，他们停止这次行军，建立耐心营地：不再试图用双脚战胜整片漂移的海冰。"
+      ],
+      "en": [
+        "The first attempt to haul the boats after abandonment soon stalled. Deep snow, pressure ridges and open leads forced detours and repeated handling of the loads. In early November they established Ocean Camp on thicker ice, while continuing to recover food, clothing and materials from the ship.",
+        "On 21 November, Endurance sank. The store of recoverable supplies was now finite. Seal blubber fuelled the camp stove, tents replaced cabins, and three boats held the prospect of eventually leaving the ice.",
+        "A second hauling attempt began on 23 December. Soft snow swallowed their feet; ridges needed clearing and cracks interrupted every possible road. Days of work produced too little progress towards land. On the 29th they stopped and established Patience Camp. They would wait for a usable opening rather than try to march across the whole moving pack."
       ]
     },
+    "details": {
+      "zh": [
+        "两次拖运不能合并为一次。第一次发生在弃船后，随后是海洋营地；第二次在12月下旬，随后才是耐心营地。沉没发生在两次尝试之间。",
+        "12月行军时主要拖运James Caird和Dudley Docker两艇；Stancomb Wills后来从海洋营地取回。三艇直到1916年4月才一起承担28人的海上撤离。"
+      ],
+      "en": [
+        "There were two hauling attempts. The first followed abandonment and led to Ocean Camp; the second came in late December and led to Patience Camp. The ship sank between them.",
+        "The December march took the James Caird and Dudley Docker. The Stancomb Wills was later retrieved from Ocean Camp. In April, all three would be needed to carry the party off the ice."
+      ]
+    },
+    "visual": "hauling",
     "photoId": null,
+    "archivePhotoIds": [
+      "wreck"
+    ],
     "eventId": "camp",
     "locationId": "weddell-sea",
     "camera": {
@@ -244,51 +475,373 @@
         -50,
         -66
       ],
+      "zoom": 2.7,
+      "contextOnly": true
+    },
+    "geography": {
+      "question": {
+        "zh": "为什么拖着小艇不能有效前进？",
+        "en": "Why did hauling achieve so little?"
+      },
+      "answer": {
+        "zh": "人在移动的冰上行走，还要反复搬运重物、越过冰脊和水道。走过的路程不等于向目标净前进的距离。",
+        "en": "The ground was moving too. Heavy loads had to be relayed across ridges and leads. Distance walked was not the same as net progress towards the destination."
+      }
+    },
+    "sourceIds": [
+      "south-text",
+      "sght-sinking"
+    ],
+    "sourceLocators": [
+      {
+        "sourceId": "south-text",
+        "locator": "Chapter V–VII"
+      },
+      {
+        "sourceId": "sght-sinking",
+        "locator": "Two marches / 29 December Patience Camp"
+      }
+    ],
+    "transition": {
+      "zh": "离开旧营地后，补给更依赖捕猎；能否生火，也成了能否继续等待的问题。",
+      "en": "Beyond the old camp, hunting mattered more. The fuel needed to cook became as important as the food itself."
+    }
+  },
+  {
+    "id": "patience-camp",
+    "number": 7,
+    "title": {
+      "zh": "耐心营地",
+      "en": "Patience Camp"
+    },
+    "dateLabel": {
+      "zh": "1915年12月29日—1916年4月",
+      "en": "29 DEC 1915–APR 1916"
+    },
+    "lead": {
+      "zh": "肉和燃料都在减少，浮冰却不由他们掌舵。",
+      "en": "Meat and fuel were dwindling. The floe was still beyond their control."
+    },
+    "beat": {
+      "zh": "耐心营地要先把旧营地里的东西取回来。1916年2月2日，怀尔德带队拖着空艇橇返回海洋营地，搬运余下的食物和第三艘艇Stancomb Wills。后来再去时，新水道已切断道路；这条补给线就此关闭。",
+      "en": "At Patience Camp, survival began with retrieving what remained behind. On 2 February 1916, Wild led a party with an empty boat-sledge back to Ocean Camp for the remaining food and the third boat, Stancomb Wills. On a later attempt, newly opened leads stopped the party short. The supply route had closed."
+    },
+    "paragraphs": {
+      "zh": [
+        "耐心营地要先把旧营地里的东西取回来。1916年2月2日，怀尔德带队拖着空艇橇返回海洋营地，搬运余下的食物和第三艘艇Stancomb Wills。后来再去时，新水道已切断道路；这条补给线就此关闭。",
+        "到2月中旬，脂肪已经紧缺，连先前丢弃的海豹头和鳍肢都被挖出，剥取残余脂肪。3月21日盘点时，肉只够约十天，炉灶燃料还撑不到那么久。保留下来的雪橇口粮要尽可能留给离冰后的航行，午间只能分到一块饼干。",
+        "一次，豹海豹爬上浮冰袭击队员，怀尔德闻声赶来将它击毙。队员在剖开它时还找到尚未消化的鱼，便用海豹脂肪煎食。4月5日又捕到两只海豹，配给才稍有增加。每次捕猎同时关系到下一顿肉和能否生火。",
+        "4月8日晚，裂缝出现在James Caird下面，并把另外两艇与帐篷营地隔开；队员在五分钟内把艇移近帐篷。9日，浮冰再次从艇下裂开，裂口穿过沙克尔顿原来的帐篷位置。等到水道重新打开，28人装艇离开：继续留在浮冰上的风险已经大于下海。"
+      ],
+      "en": [
+        "At Patience Camp, survival began with retrieving what remained behind. On 2 February 1916, Wild led a party with an empty boat-sledge back to Ocean Camp for the remaining food and the third boat, Stancomb Wills. On a later attempt, newly opened leads stopped the party short. The supply route had closed.",
+        "By mid-February, discarded seal heads and flippers were being dug up for their remaining blubber. A stocktake on 21 March found only about ten days of meat; the stove fuel would run out sooner. The sledging reserve was being saved for the journey off the ice. At midday, the ration was a single biscuit.",
+        "On one occasion a leopard seal climbed onto the floe and attacked a man. Wild ran out and shot it. Undigested fish found inside it were fried in some of its blubber. Two more seals were killed on 5 April, allowing a small increase in rations. Each hunt provided both food and the means to cook it.",
+        "On the evening of 8 April, a crack opened beneath the James Caird, separating the other boats from the tents. Within five minutes, the boats had been moved close to camp. On the 9th, the floe split again, through the site of Shackleton’s tent. When the channels reopened, twenty-eight people loaded the boats and left: the ice was now the greater danger."
+      ]
+    },
+    "details": {
+      "zh": [
+        "《South》第VII章把食物、脂肪与储备口粮分开记账。“十天”是3月21日那次盘点的记载，不是整个营地阶段始终相同的配给；豹海豹袭击一事没有在段内给出精确日期。",
+        "鲜水需要燃料来取得。周围有海冰不代表随手就有可饮的热水；后来的艇行缺水则还涉及来不及装冰、不能架炉和盐水污染，不能混成同一场危机。"
+      ],
+      "en": [
+        "South VII distinguishes meat, blubber and the reserved sledging food. Ten days refers to the 21 March stocktake, not a fixed allowance throughout the camp. The paragraph about the leopard-seal attack supplies no exact date.",
+        "Fuel was part of the water supply. Ice nearby did not mean readily available drinking water. The later boat passages added different problems: collecting ice, operating a stove and keeping freshwater free of salt."
+      ]
+    },
+    "visual": "provisions",
+    "photoId": null,
+    "archivePhotoIds": [],
+    "eventId": "patience",
+    "locationId": "weddell-sea",
+    "camera": {
+      "center": [
+        -50,
+        -66
+      ],
+      "zoom": 2.7,
+      "contextOnly": true
+    },
+    "geography": {
+      "question": {
+        "zh": "为什么等到冰裂才离开？",
+        "en": "Why wait until the floe broke?"
+      },
+      "answer": {
+        "zh": "此前冰区太破碎，不能行军，却又太拥挤，不能安全开艇。涌浪打开海面，也摧毁了营地的基础，迫使他们转入海上。",
+        "en": "The pack had been too broken for a march yet too congested for safe boating. Swell opened water while destroying the platform beneath the camp."
+      }
+    },
+    "sourceIds": [
+      "south-text",
+      "sght-sinking"
+    ],
+    "sourceLocators": [
+      {
+        "sourceId": "south-text",
+        "locator": "South, Chapter 7, paragraph beginning “The storehouse next the galley had taken on a list of several…”"
+      },
+      {
+        "sourceId": "south-text",
+        "locator": "South, Chapter 7, paragraph beginning “The next day I sent Macklin and Crean back to make a further…”"
+      },
+      {
+        "sourceId": "south-text",
+        "locator": "South, Chapter 7, paragraph beginning “By the middle of February the blubber question was a serious…”"
+      },
+      {
+        "sourceId": "south-text",
+        "locator": "South, Chapter 7, paragraph beginning “Seals and penguins now seemed to studiously avoid us, and on…”"
+      },
+      {
+        "sourceId": "south-text",
+        "locator": "South, Chapter 7, paragraph beginning “Our stock of forty days’ sledging rations remained practically…”"
+      },
+      {
+        "sourceId": "south-text",
+        "locator": "South, Chapter 7, paragraph beginning “Our meals were now practically all seal meat, with one biscuit…”"
+      },
+      {
+        "sourceId": "south-text",
+        "locator": "South, Chapter 7, paragraph beginning “On April 5 we killed two seals, and this, with the sea-leopard…”"
+      },
+      {
+        "sourceId": "south-text",
+        "locator": "South, Chapter 8, paragraph beginning “At 6:30 p.m. a particularly heavy shock went through our floe.…”"
+      },
+      {
+        "sourceId": "south-text",
+        "locator": "South, Chapter 8, paragraph beginning “Soon after breakfast the ice closed again. We were standing by,…”"
+      },
+      {
+        "sourceId": "south-text",
+        "locator": "South, Chapter 8, paragraph beginning “The fragments of our floe came together again a little later,…”"
+      }
+    ],
+    "transition": {
+      "zh": "艇终于能下水，代价是所有人都必须离开还能站立的冰面。",
+      "en": "The boats could finally launch. Everyone now had to leave the ice they could still stand on."
+    }
+  },
+  {
+    "id": "escape-in-boats",
+    "number": 8,
+    "title": {
+      "zh": "六天生死航行",
+      "en": "Six Days to Land"
+    },
+    "dateLabel": {
+      "zh": "1916年4月9—15日",
+      "en": "9–15 APR 1916"
+    },
+    "lead": {
+      "zh": "向西划行，却被水流带向东；他们必须重新选择陆地。",
+      "en": "They rowed west and drifted east. The destination had to change."
+    },
+    "beat": {
+      "zh": "4月9日，James Caird、Dudley Docker和Stancomb Wills载着28人离开浮冰。沙克尔顿最初希望抵达更偏西的迪塞普申岛：航海资料提到那里有遇难者储备，捕鲸船也可能尚未离开。目标是找到外界留下的补给或船只，而不仅是一片可以站立的土地。",
+      "en": "On 9 April, the James Caird, Dudley Docker and Stancomb Wills left the floe with all twenty-eight people. Shackleton initially aimed for Deception Island, farther west. Sailing directions mentioned stores for shipwrecked mariners, and whalers might still be in its harbour. He was seeking supplies or a ship, not simply somewhere to stand."
+    },
+    "paragraphs": {
+      "zh": [
+        "4月9日，James Caird、Dudley Docker和Stancomb Wills载着28人离开浮冰。沙克尔顿最初希望抵达更偏西的迪塞普申岛：航海资料提到那里有遇难者储备，捕鲸船也可能尚未离开。目标是找到外界留下的补给或船只，而不仅是一片可以站立的土地。",
+        "第一晚，他们把艇拖上另一块浮冰扎营。接近午夜，冰从帐篷下面裂开，霍尔尼斯连同睡袋落入水中；沙克尔顿把他拉了上来。营地又被分成两部分，队员拉艇过裂口，怀尔德再派小艇接走落在另一侧的沙克尔顿。那一夜，没有人再睡。",
+        "4月12日，沃斯利扶着Dudley Docker的桅杆取得太阳观测。结果表明，几天向西的划行并未带来预想的进展：他们反而退到了离冰位置以东。迪塞普申岛已难以企及。沙克尔顿与沃斯利、怀尔德商议后，一度把目标改为南极半岛上的希望湾。",
+        "13日，希望湾方向的海冰在夜间合拢，而风转为有利于前往象岛。队员也已越来越虚弱，必须尽快登岸。三艇于是转向象岛；出冰后艇身上的喷溅结冰都要清除，以免艇越来越重。航向随着风、流和可通行的水面改变。",
+        "离开浮冰区太突然，他们来不及装上足够的冰来融水。Dudley Docker仅存的一块冰被分给全队，吮冰略解口渴，却让人更冷。衣服不断被盐水打湿；夜里看不清浮冰，也不敢靠猛划取暖。睡眠被值守、寒冷和防止艇只相撞的工作反复打断。",
+        "最后一夜，沙克尔顿把手放在拖着Stancomb Wills的缆绳上，以便及时知道后艇是否脱开。15日，三艇终于让全部28人登上象岛。要先卸下物资、减轻载重，较重的James Caird才能过礁靠岸；上岸后还得涉过冰冷海水，把补给搬到潮线以上。"
+      ],
+      "en": [
+        "On 9 April, the James Caird, Dudley Docker and Stancomb Wills left the floe with all twenty-eight people. Shackleton initially aimed for Deception Island, farther west. Sailing directions mentioned stores for shipwrecked mariners, and whalers might still be in its harbour. He was seeking supplies or a ship, not simply somewhere to stand.",
+        "That first evening, they hauled out on another floe. Near midnight it split beneath a tent. Holness fell into the water inside his sleeping-bag; Shackleton pulled him out. The camp separated again. The men hauled a boat across the opening, and Wild sent another to collect Shackleton from the far side. Nobody slept again that night.",
+        "On 12 April, Worsley braced himself against the Dudley Docker’s mast to observe the sun. The result overturned their hopes: despite rowing west, they had drifted east of their departure position. Deception Island was slipping beyond reach. After consulting Worsley and Wild, Shackleton briefly turned towards Hope Bay on the Antarctic Peninsula.",
+        "By the 13th, ice had closed the approach to Hope Bay overnight and the wind favoured Elephant Island. The men were weakening; a landing could not wait. The three boats turned towards the island. Freezing spray accumulated on their hulls and gear and had to be chipped away. Wind, current and the remaining channels determined the course.",
+        "They emerged from the pack too abruptly to collect enough ice for drinking water. The Dudley Docker’s remaining lump was shared among them. Sucking it eased thirst but chilled their bodies. Salt water soaked their clothes. In the darkness they could not row hard for warmth without risking a collision. Cold, watchkeeping and the need to keep the boats together repeatedly defeated sleep.",
+        "On the final night, Shackleton kept a hand on the painter towing the Stancomb Wills, ready to feel if she broke away. All twenty-eight landed on Elephant Island on the 15th. Stores first had to be transferred out of the heavier James Caird before she could pass the reef. Ashore, exhausted men waded back into icy water to lift the supplies above the tide."
+      ]
+    },
+    "details": {
+      "zh": [
+        "4月9日至15日相隔六天、跨越七个日历日期。《South》第VIII章后段有“登陆后次日为15日”的日期错位；这里仍采用RGS年表和坎特伯雷博物馆2018年研究支持的15日登陆。",
+        "迪塞普申岛的港湾位于进水火山口内。它在象岛西南方，不是更靠北的一站；希望湾则在半岛上。改航反映的是风、流与冰区通道变化，不是三艇按直线逐段抵达这些地点。"
+      ],
+      "en": [
+        "The interval from 9 to 15 April is six elapsed days across seven calendar dates. South VIII misaligns a later “next day” date. We retain 15 April for the landing, supported by the RGS chronology and Canterbury Museum’s 2018 study.",
+        "Deception’s harbour lies within a flooded volcanic caldera southwest of Elephant Island. Hope Bay lies on the peninsula. Neither was a stop on the passage shown here. The changes of aim followed wind, current and access through the pack."
+      ]
+    },
+    "visual": "lifeboats",
+    "photoId": null,
+    "archivePhotoIds": [],
+    "eventId": "ice-departure",
+    "locationId": "weddell-sea",
+    "camera": {
+      "center": [
+        -52,
+        -63
+      ],
       "zoom": 3,
       "contextOnly": true
     },
-    "sourceIds": [
-      "south",
-      "sght"
-    ],
-    "futureModules": [],
-    "beat": {
-      "en": "Ocean Camp. Patience Camp. Twenty-eight people living on moving ice.",
-      "zh": "Ocean Camp，Patience Camp。28 人住在不断移动的冰面上。"
+    "geography": {
+      "question": {
+        "zh": "为什么放弃迪塞普申岛，转向象岛？",
+        "en": "Why turn from Deception towards Elephant Island?"
+      },
+      "answer": {
+        "zh": "象岛在南极半岛东北方。迪塞普申岛的港湾在象岛西南方，现代地点参照间直线约350公里；那里可能有补给，却需要继续向西。风、流和冰区改变后，较有希望抵达的象岛成了现实选择。这段距离不是三艇的实际航程。",
+        "en": "Elephant Island lies northeast of the peninsula. Deception’s harbour is southwest of it, about 350 km between modern references. Its possible supplies required further westward travel. Changing wind and access through the ice made Elephant Island the more attainable refuge. The distance is not the boats’ sailed track."
+      }
     },
+    "sourceIds": [
+      "south-text",
+      "canterbury-caird",
+      "rgs",
+      "modern-geography",
+      "deception-management"
+    ],
+    "sourceLocators": [
+      {
+        "sourceId": "south-text",
+        "locator": "South, Chapter 8, paragraph beginning “A little later, after reviewing the whole situation in the light…”"
+      },
+      {
+        "sourceId": "south-text",
+        "locator": "South, Chapter 8, paragraph beginning “The following day was Sunday (April 9), but it proved no day of…”"
+      },
+      {
+        "sourceId": "south-text",
+        "locator": "South, Chapter 8, paragraph beginning “I had decided to take the James Caird myself, with Wild and…”"
+      },
+      {
+        "sourceId": "south-text",
+        "locator": "South, Chapter 8, paragraph beginning “We pulled hard for an hour to windward of the berg that lay in…”"
+      },
+      {
+        "sourceId": "south-text",
+        "locator": "South, Chapter 8, paragraph beginning “Some intangible feeling of uneasiness made me leave my tent…”"
+      },
+      {
+        "sourceId": "south-text",
+        "locator": "South, Chapter 8, paragraph beginning ““There are two in the water,” somebody answered. The crack had…”"
+      },
+      {
+        "sourceId": "south-text",
+        "locator": "South, Chapter 8, paragraph beginning “We were now on a piece of flat ice about 200 ft. long and 100…”"
+      },
+      {
+        "sourceId": "south-text",
+        "locator": "South, Chapter 8, paragraph beginning “Early in the morning of April 12 the weather improved and the…”"
+      },
+      {
+        "sourceId": "south-text",
+        "locator": "South, Chapter 8, paragraph beginning “We had been making westward with oars and sails since April 9,…”"
+      },
+      {
+        "sourceId": "south-text",
+        "locator": "South, Chapter 8, paragraph beginning “The question of our course now demanded further consideration.…”"
+      },
+      {
+        "sourceId": "south-text",
+        "locator": "South, Chapter 8, paragraph beginning “The dawn of April 13 came clear and bright, with occasional…”"
+      },
+      {
+        "sourceId": "south-text",
+        "locator": "South, Chapter 8, paragraph beginning “We ran before the wind through the loose pack, a man in the bow…”"
+      },
+      {
+        "sourceId": "south-text",
+        "locator": "South, Chapter 8, paragraph beginning “At last daylight came, and with the dawn the weather cleared and…”"
+      },
+      {
+        "sourceId": "south-text",
+        "locator": "South, Chapter 8, paragraph beginning “At dusk we made fast to a heavy floe, each boat having its…”"
+      },
+      {
+        "sourceId": "south-text",
+        "locator": "South, Chapter 8, paragraph beginning “The boats were bumping so heavily that I had to slack away the…”"
+      },
+      {
+        "sourceId": "south-text",
+        "locator": "South, Chapter 8, paragraph beginning “During the afternoon we had to take a second reef in the sails,…”"
+      },
+      {
+        "sourceId": "south-text",
+        "locator": "South, Chapter 8, paragraph beginning “We were making up for the southeast side of Elephant Island, the…”"
+      },
+      {
+        "sourceId": "south-text",
+        "locator": "South, Chapter 8, paragraph beginning “Rowing carefully and avoiding the blind rollers which showed…”"
+      },
+      {
+        "sourceId": "south-text",
+        "locator": "South, Chapter 8, paragraph beginning “Soon half a dozen of us had the stores ashore. Our strength was…”"
+      },
+      {
+        "sourceId": "canterbury-caird",
+        "locator": "Introduction p.23: 9 April departure; 15 April landing; 17 April relocation"
+      },
+      {
+        "sourceId": "modern-geography",
+        "locator": "Modern reference distances: geography-distances.json; WGS84 ellipsoidal inverse, not a historical route"
+      },
+      {
+        "sourceId": "deception-management",
+        "locator": "Introduction: South Shetland location and flooded caldera harbour"
+      }
+    ],
     "transition": {
-      "en": "When the floe breaks, remaining on it is no longer an option.",
-      "zh": "浮冰开裂后，继续留在冰上已不再安全。"
+      "zh": "土地让他们摆脱了浮冰与海浪，却没有带来能够组织救援的人。",
+      "en": "Land ended the immediate passage. It brought no one who could organize a rescue."
     }
   },
   {
     "id": "elephant-island",
-    "number": 6,
+    "number": 9,
     "title": {
-      "en": "Elephant Island",
-      "zh": "孤岛"
+      "zh": "孤岛并不是终点",
+      "en": "An Island, Not a Rescue"
     },
     "dateLabel": {
-      "en": "15 APR 1916",
-      "zh": "1916 年 4 月 15 日"
+      "zh": "1916年4月15—24日",
+      "en": "15–24 APR 1916"
     },
     "lead": {
-      "en": "Land at last. Rescue still out of reach.",
-      "zh": "终于踏上陆地，救援仍遥不可及。"
+      "zh": "他们终于不再站在漂移的冰上，却仍没有办法通知外界。",
+      "en": "Solid ground ended the drift. It did not bring contact with the world."
+    },
+    "beat": {
+      "zh": "4月15日登陆的海滩只能暂时收容队伍。潮水与风浪可能冲到崖脚，队员又必须从冰冷海水中搬出艇上物资。4月17日，全队移到后来称为Point Wild的一处岬角，为更长的等待寻找营地。",
+      "en": "The beach reached on 15 April was only a temporary refuge. Tide and surf could sweep to the foot of its cliffs, and unloading meant carrying stores through freezing water. On 17 April, the party moved to the headland later known as Point Wild, seeking a camp that might last."
     },
     "paragraphs": {
-      "en": [
-        "On 9 April 1916, the party took to three small boats. After days exposed to the sea, they reached Elephant Island on 15 April. Rock beneath their feet ended one danger, but it did not put them on a regular shipping route or bring a rescue ship over the horizon.",
-        "The group found shelter on a remote shore. They could not simply wait for someone to discover where they were. Shackleton decided that a small party must try to reach South Georgia, where help could be found. Frank Wild would lead those remaining on the island.",
-        "This photograph records life on Elephant Island in May, after the James Caird had departed. It is not a portrait of all twenty-eight men together. The story now divides into two groups, each living through the same uncertainty from a different shore."
-      ],
       "zh": [
-        "1916 年 4 月 9 日，队伍乘三艘小艇离开冰面。经历数日海上暴露与艰难航行后，他们于 4 月 15 日到达象岛。脚下的岩石结束了一种危险，却没有带来常规航线上的船舶。",
-        "他们在偏远海岸寻找庇护，但不能指望有人偶然发现自己。沙克尔顿决定带一小队人前往南乔治亚岛求援，由弗兰克·怀尔德带领留守者。",
-        "这张照片记录的是 5 月的象岛生活，彼时 James Caird 已经出发。它并非 28 人的完整合影。故事从此分为两组人：他们站在不同的海岸，面对同样未知的明天。"
+        "4月15日登陆的海滩只能暂时收容队伍。潮水与风浪可能冲到崖脚，队员又必须从冰冷海水中搬出艇上物资。4月17日，全队移到后来称为Point Wild的一处岬角，为更长的等待寻找营地。",
+        "象岛没有能够立即组织救援的居民点，远征也无法从营地向外发出求救。队员冻伤、湿透、疲惫，一部分人不能再承受长途海上航行。把所有人重新塞进三艇继续远航，并不是安全的答案。",
+        "沙克尔顿决定把较大的James Caird改装后，带5名同伴向南乔治亚岛求援。怀尔德留下领导22人。分开意味着一组人冒险去找到外界，另一组人必须在不知何时有船返回的情况下保存体力、食物和希望。"
+      ],
+      "en": [
+        "The beach reached on 15 April was only a temporary refuge. Tide and surf could sweep to the foot of its cliffs, and unloading meant carrying stores through freezing water. On 17 April, the party moved to the headland later known as Point Wild, seeking a camp that might last.",
+        "There was no local settlement able to organise rescue, and no way to send an effective distress call from the camp. The men were exhausted, soaked and frostbitten; some could not endure another long sea passage. Putting everyone back into the boats was not a safe solution.",
+        "Shackleton chose to adapt the larger James Caird and take five companions to South Georgia. Frank Wild would lead the twenty-two left behind. One group would risk reaching the outside world; the other had to conserve strength and supplies without knowing when a ship could return."
       ]
     },
-    "photoId": "elephant-island-party",
+    "details": {
+      "zh": [
+        "Point Wild的现代摄影用于理解岬角、山壁与海的空间关系。照片拍摄于2011年，不是1916年营地复原；现代游客、企鹅分布和岸线细节也不能当作当年观测。",
+        "首个登陆海滩与迁往的等待营地并非同一处地点。公众地图使用岛级地名参照，未给这两处历史活动补上未经核验的精确坐标。"
+      ],
+      "en": [
+        "The modern photograph of Point Wild helps explain the narrow space between mountain and sea. It dates from 2011, not 1916. Present-day wildlife and shoreline detail are not historical observations.",
+        "The first landing beach and the later waiting camp were different places. Our map uses an island-level reference; it does not assign unverified precise coordinates to the two events."
+      ]
+    },
+    "visual": "island",
+    "photoId": null,
+    "archivePhotoIds": [
+      "elephant-island-party"
+    ],
     "eventId": "landfall",
     "locationId": "elephant-island",
     "camera": {
@@ -296,126 +849,517 @@
         -55.12,
         -61.14
       ],
-      "zoom": 5.2,
+      "zoom": 4,
       "contextOnly": true
     },
-    "sourceIds": [
-      "south",
-      "sght"
-    ],
-    "futureModules": [],
-    "beat": {
-      "en": "15 April 1916. The boats reach Elephant Island. Land is not yet rescue.",
-      "zh": "1916 年 4 月 15 日，小艇抵达象岛。登陆，还不等于获救。"
+    "geography": {
+      "question": {
+        "zh": "为什么选南乔治亚岛，而不是更近的一片陆地？",
+        "en": "Why seek South Georgia rather than simply another island?"
+      },
+      "answer": {
+        "zh": "目的不是再次登上一处无人海岸，而是找到有船的居民点。南乔治亚岛虽远，队伍知道那里有捕鲸站；风流条件也影响这项选择。",
+        "en": "The aim was to find people with ships, not merely another shore. South Georgia was distant but known to have whaling stations; prevailing conditions also shaped the choice."
+      }
     },
+    "sourceIds": [
+      "south-text",
+      "canterbury-caird"
+    ],
+    "sourceLocators": [
+      {
+        "sourceId": "south-text",
+        "locator": "Chapter VIII–IX"
+      },
+      {
+        "sourceId": "canterbury-caird",
+        "locator": "Introduction p.23: island relocation and destination choice"
+      }
+    ],
     "transition": {
-      "en": "South Georgia has whaling stations. A small party must try to reach them.",
-      "zh": "南乔治亚岛有捕鲸站，一小队人必须尝试前去求援。"
+      "zh": "改装一艘艇，把能行动的六人送向有人居住的南乔治亚岛，成了两组人的共同希望。",
+      "en": "A refitted boat and six people would have to reach inhabited South Georgia for both groups to have a way out."
     }
   },
   {
     "id": "the-impossible-voyage",
-    "number": 7,
+    "number": 10,
     "title": {
-      "en": "The Impossible Voyage",
-      "zh": "跨越南大洋"
+      "zh": "一千多公里的海洋",
+      "en": "Across the Southern Ocean"
     },
     "dateLabel": {
-      "en": "24 APR — 10 MAY 1916",
-      "zh": "1916 年 4 月 24 日 — 5 月 10 日"
+      "zh": "1916年4月24日—5月10日",
+      "en": "24 APR–10 MAY 1916"
     },
     "lead": {
-      "en": "Six men. One small boat. An ocean between.",
-      "zh": "六个人，一艘小艇，中间隔着南大洋。"
+      "zh": "六人和一艘改装小艇，要把象岛的求援带到南乔治亚岛。",
+      "en": "Six people in a converted lifeboat had to carry Elephant Island’s call for help to South Georgia."
     },
-    "paragraphs": {
-      "en": [
-        "On 24 April, Shackleton and five companions left Elephant Island in the James Caird. Harry McNish had adapted the boat for the crossing. Frank Worsley navigated toward South Georgia, a small target beyond a wide reach of the Southern Ocean. Those left behind could do little but trust the attempt.",
-        "On 10 May they reached South Georgia. Reaching the island was not the same as reaching help. Shackleton, Worsley and Tom Crean then crossed its mountainous interior to Stromness. The effort linked a boat journey, a land crossing and the people still waiting far to the south.",
-        "The moving line on the map is a schematic connection between islands. It is not Worsley’s day-by-day track and does not measure the distance actually sailed. Compare the two shores, then return to the faces watching the boat leave."
-      ],
-      "zh": [
-        "4 月 24 日，沙克尔顿与五名同伴乘 James Caird 离开象岛。木匠哈里·麦克尼什为渡海改装了小艇，弗兰克·沃斯利负责导航。南乔治亚岛是辽阔海面另一端的一个小目标。留守者能做的，是相信这次尝试。",
-        "他们于 5 月 10 日到达南乔治亚岛，但抵达岛屿，并不等于找到救援。随后沙克尔顿、沃斯利与汤姆·克里恩穿越山区，抵达斯特罗姆内斯。一次小艇航行、一次陆路穿越，与遥远南方仍在等待的人们，由此连接起来。",
-        "地图上的动态线只是两座岛屿之间的示意连接，不是沃斯利逐日航迹，也不用于计算实际航程。比较两岸的尺度，再回到那些目送小艇离去的面孔。"
-      ]
-    },
-    "photoId": "departure",
-    "eventId": "caird",
-    "locationId": "south-georgia",
-    "camera": {
-      "center": [
-        -43,
-        -58
-      ],
-      "zoom": 2.8,
-      "contextOnly": true
-    },
-    "sourceIds": [
-      "south",
-      "sght"
-    ],
-    "futureModules": [],
     "beat": {
-      "en": "Six cross the ocean to South Georgia. Shackleton, Worsley and Crean then cross its mountains for help.",
-      "zh": "六人渡海抵达南乔治亚岛，随后沙克尔顿、沃斯利与克里恩翻越山区求援。"
-    },
-    "transition": {
-      "en": "Reaching South Georgia is only the first part: help is on the other side.",
-      "zh": "抵达南乔治亚岛只是第一步，有人居住的捕鲸站还在岛的另一侧。"
-    }
-  },
-  {
-    "id": "after-a-century",
-    "number": 8,
-    "title": {
-      "en": "Rescue",
-      "zh": "归来"
-    },
-    "dateLabel": {
-      "en": "30 AUG 1916",
-      "zh": "1916年8月30日"
-    },
-    "lead": {
-      "en": "The crossing is over. The return is not.",
-      "zh": "横贯大陆的梦想早已结束，接回所有人的行动仍未停止。"
+      "zh": "出发前，木匠麦克尼什用Stancomb Wills的桅杆加固James Caird，又把橇条和箱盖拼成支撑帆布的框架。木料不够做真正的甲板；冻硬的帆布要先在脂肪炉旁逐段烤软，才能裁缝、钉牢。这个遮盖无法完全挡水，却让艇内保留了做热食的可能。",
+      "en": "Before departure, carpenter Harry McNish used the Stancomb Wills’s mast to strengthen the James Caird. Sledge-runners and box-lids supported a canvas cover. There was too little timber for a proper deck; frozen canvas had to be thawed, section by section, beside the blubber-stove before it could be sewn and fixed. The cover leaked, but made cooking possible."
     },
     "paragraphs": {
-      "en": [
-        "Several rescue attempts were defeated by the ice. On 30 August 1916, the Chilean vessel Yelcho, commanded by Luis Pardo, reached Elephant Island with Shackleton aboard. All twenty-eight members of the Endurance party survived. This outcome belongs to this party; it must not erase the different losses experienced by the Ross Sea group.",
-        "The ship remained below the Weddell Sea. On 5 March 2022, the Endurance22 expedition found the wreck. The official announcement reported a depth of 3,008 metres. The discovery brought the vessel back into view, but the protected wreck was not raised.",
-        "This ending joins two kinds of return: the rescue of people in 1916, and a modern encounter with the place where their ship came to rest. The photograph shows the historical rescue, not the modern wreck. No unlicensed deep-sea images are used here. The voices, objects and uncertain records of the expedition still leave room for careful study."
-      ],
       "zh": [
-        "几次救援尝试都受到海冰阻挡。1916 年 8 月 30 日，由路易斯·帕尔多指挥的智利船 Yelcho 载着沙克尔顿抵达象岛。坚忍号队伍的 28 人全部生还。这个结局属于这支队伍，不能因此抹去罗斯海一侧另一支队伍遭遇的损失。",
-        "船留在了威德尔海深处。2022 年 3 月 5 日，Endurance22 远征发现沉船，官方公告报告深度为 3,008 米。这让坚忍号重新进入人类视野，但受保护的沉船并未被打捞。",
-        "故事在此连接两种归来：1916 年的人员获救，以及现代远征与沉船的重逢。照片展示的是历史救援，并非现代沉船影像；这里没有使用未经授权的深海画面。远征留下的物件、记录与未解之处，仍值得继续研究。"
+        "出发前，木匠麦克尼什用Stancomb Wills的桅杆加固James Caird，又把橇条和箱盖拼成支撑帆布的框架。木料不够做真正的甲板；冻硬的帆布要先在脂肪炉旁逐段烤软，才能裁缝、钉牢。这个遮盖无法完全挡水，却让艇内保留了做热食的可能。",
+        "4月24日，沙克尔顿、沃斯利、克里恩、麦克尼什、文森特和麦卡锡启航，22人留给怀尔德带领。艇上装了计划供六人使用一个月的食物、两桶淡水和一批冰；沙袋与石块充作压舱。转运时一只水桶撞破，混进海水，后来成了严重的饮水问题。",
+        "每班三人，四小时轮换：一人操舵，一人照管帆索，一人排水。交班也要按次序在横座板下爬行，以免挤撞并破坏艇的平衡。想做一顿热食，需要三个人配合，分别稳住炉具、照看炊锅；艇一颠簸，锅就得移开，防止热食泼尽。",
+        "休息的人只能挤在湿睡袋与压舱石之间，睡袋脱下的毛还会堵住抽水泵。风浪拉松了帆布下的木框，水从各处渗入。结冰过重时，他们丢掉冻硬的备用桨和两只湿睡袋，再一点点清掉艇上的冰，才让艇重新轻一些。",
+        "沃斯利趁云隙观测太阳，再把观测与航向、时间和航位推算结合。5月5日晚，一道巨浪被沙克尔顿误看成天边转晴，随后砸下来，使艇内积了大量海水。他们用手边容器不停排水，直到小艇重新浮稳；做出热饮已是后半夜。",
+        "5月6日，淡水配给减至每人每天半品脱。他们已经开始喝到受海水污染的那桶水，又不敢提前用掉次日的份额。8日，麦卡锡先看见南乔治亚岛的黑色山崖；可礁石、陡岸和把艇推向岸边的风暴，使看见陆地仍不能立即登陆。",
+        "5月10日，James Caird终于在哈康国王湾（King Haakon Bay）入口附近的小海湾上岸。六人找到溪水，补水和休整才成为现实。但捕鲸站在岛的另一侧：靠岸解决了眼前的饥渴，尚未让象岛上的22人获得援助。"
+      ],
+      "en": [
+        "Before departure, carpenter Harry McNish used the Stancomb Wills’s mast to strengthen the James Caird. Sledge-runners and box-lids supported a canvas cover. There was too little timber for a proper deck; frozen canvas had to be thawed, section by section, beside the blubber-stove before it could be sewn and fixed. The cover leaked, but made cooking possible.",
+        "On 24 April, Shackleton, Frank Worsley, Tom Crean, McNish, John Vincent and Timothy McCarthy sailed, leaving twenty-two under Wild. They carried food intended to last six men a month, two water-casks and some ice, with sandbags and stones for ballast. One cask was damaged during loading and admitted seawater. The consequences would emerge later.",
+        "Three men formed a watch, working four hours on and four off: one steered, one tended the sail and one bailed. Changing places meant crawling beneath the thwarts in an ordered sequence, mindful of the boat’s trim. Cooking took three men to steady the stove and guard the pot, lifting it clear when the motion threatened to spill the meal.",
+        "Off watch, they lay among wet sleeping-bags and ballast. Shed hairs clogged the pump. Waves loosened the makeshift decking and water trickled through the canvas. When accumulated ice weighed the boat down, they discarded frozen spare oars and two sodden sleeping-bags, then chipped away ice to restore some buoyancy.",
+        "Worsley observed the sun when clouds allowed, combining those sights with course, time and dead reckoning. On the night of 5 May, Shackleton mistook the crest of a huge wave for clearing sky. It broke over them and left the boat heavily flooded. They bailed with every available container until she floated freely again. Hot drinks were not possible until the early hours.",
+        "On 6 May, the water allowance fell to half a pint per person per day. They were using the brackish cask and could not safely borrow from tomorrow’s ration. McCarthy sighted South Georgia’s black cliffs on the 8th. Reefs, sheer shores and a storm driving them towards the coast still prevented a landing.",
+        "On 10 May the James Caird reached a small cove near the entrance to King Haakon Bay. The six found running water and could begin to recover. But the whaling stations lay across the island. A landing had answered their immediate thirst; it had not yet brought help to the twenty-two on Elephant Island."
       ]
     },
-    "photoId": "rescue",
-    "eventId": "rescue",
+    "details": {
+      "zh": [
+        "三人一班、四小时值班制度与原文另述的“两小时换舵”指不同的工作轮换，不能把两者当成互相排斥的作息。半品脱保留历史文本单位，没有改写成一份精确的现代饮水测量。",
+        "天体观测与航位推算不是同一种定位。原文的大浪、结冰和艇上生活是出版回忆录中的描述；这里没有从这些段落推算逐日船位、浪高或气象序列。下方改装图仅解释框架与覆盖物的作用。"
+      ],
+      "en": [
+        "The three-person, four-hour watch and the separately described two-hour spells at the tiller concern different rotations. Half a pint retains the historical unit; it is not presented as a precisely calibrated modern measurement.",
+        "Celestial sights and dead reckoning are different methods. The waves, icing and cramped conditions come from the published account; we derive no daily fixes, wave heights or weather series from them. The boat diagram explains the cover and framing only."
+      ]
+    },
+    "visual": "voyage",
+    "photoId": null,
+    "archivePhotoIds": [
+      "departure"
+    ],
+    "eventId": "caird",
     "locationId": "elephant-island",
     "camera": {
       "center": [
-        -45,
-        -68
+        -43,
+        -59
       ],
-      "zoom": 2.6,
+      "zoom": 2.7,
       "contextOnly": true
     },
-    "sourceIds": [
-      "south",
-      "rgs",
-      "endurance22"
-    ],
-    "futureModules": [],
-    "beat": {
-      "en": "30 August 1916. Luis Pardo brings Yelcho to the waiting party. All twenty-eight survive.",
-      "zh": "1916 年 8 月 30 日，帕尔多指挥 Yelcho 抵达留守队员身边，28 人全部生还。"
+    "geography": {
+      "question": {
+        "zh": "为什么求援要去南乔治亚岛？",
+        "en": "Why seek help in South Georgia?"
+      },
+      "answer": {
+        "zh": "南乔治亚岛在象岛东北方，现代岛级参照间直线约1,300公里；实际航程另当别论。那里有仍在运作的捕鲸站、船舶与通信，比一座无人岛更可能把求援变成真正的救援。",
+        "en": "South Georgia lies northeast of Elephant Island, roughly 1,300 km between modern island references—not a sailed distance. Its working whaling stations offered ships and communication, a way to turn a plea for help into a rescue."
+      }
     },
+    "sourceIds": [
+      "south-text",
+      "canterbury-caird",
+      "modern-geography"
+    ],
+    "sourceLocators": [
+      {
+        "sourceId": "south-text",
+        "locator": "South, Chapter 9, paragraph beginning “There was a lull in the bad weather on April 21, and the…”"
+      },
+      {
+        "sourceId": "south-text",
+        "locator": "South, Chapter 9, paragraph beginning “I had all sails set, and the James Caird quickly dipped the…”"
+      },
+      {
+        "sourceId": "south-text",
+        "locator": "South, Chapter 9, paragraph beginning “The weather was fine on April 23, and we hurried forward our…”"
+      },
+      {
+        "sourceId": "south-text",
+        "locator": "South, Chapter 9, paragraph beginning “Our last night on the solid ground of Elephant Island was cold…”"
+      },
+      {
+        "sourceId": "south-text",
+        "locator": "South, Chapter 9, paragraph beginning “The stores taken in the James Caird, which would last six men…”"
+      },
+      {
+        "sourceId": "south-text",
+        "locator": "South, Chapter 9, paragraph beginning “The James Caird was soon clear of the breakers. We used all the…”"
+      },
+      {
+        "sourceId": "south-text",
+        "locator": "South, Chapter 9, paragraph beginning “By midday the James Caird was ready for the voyage. Vincent and…”"
+      },
+      {
+        "sourceId": "south-text",
+        "locator": "South, Chapter 9, paragraph beginning “The difficulty of movement in the boat would have had its…”"
+      },
+      {
+        "sourceId": "south-text",
+        "locator": "South, Chapter 9, paragraph beginning “The wind came up strong and worked into a gale from the…”"
+      },
+      {
+        "sourceId": "south-text",
+        "locator": "South, Chapter 9, paragraph beginning “While a new watch was shivering in the wind and spray, the men…”"
+      },
+      {
+        "sourceId": "south-text",
+        "locator": "South, Chapter 9, paragraph beginning “When daylight came on the morning of the sixth day out we saw…”"
+      },
+      {
+        "sourceId": "south-text",
+        "locator": "South, Chapter 9, paragraph beginning “On the tenth night Worsley could not straighten his body after…”"
+      },
+      {
+        "sourceId": "south-text",
+        "locator": "South, Chapter 9, paragraph beginning “The conditions in the boat, uncomfortable before, had been made…”"
+      },
+      {
+        "sourceId": "south-text",
+        "locator": "South, Chapter 9, paragraph beginning “The weather was better on the following day (May 6), and we got…”"
+      },
+      {
+        "sourceId": "south-text",
+        "locator": "South, Chapter 9, paragraph beginning “We stood in towards the shore to look for a landing-place, and…”"
+      },
+      {
+        "sourceId": "south-text",
+        "locator": "South, Chapter 9, paragraph beginning “We stood off shore again, tired almost to the point of apathy.…”"
+      },
+      {
+        "sourceId": "south-text",
+        "locator": "South, Chapter 9, paragraph beginning “The final stage of the journey had still to be attempted. I…”"
+      },
+      {
+        "sourceId": "modern-geography",
+        "locator": "Modern reference distances: geography-distances.json; WGS84 ellipsoidal inverse, not a historical route"
+      }
+    ],
     "transition": {
-      "en": "The human rescue story ends in 1916. The ship remains below the sea.",
-      "zh": "人员求生的故事在1916年结束，船却仍留在海底。"
+      "zh": "捕鲸站不在登陆湾。六人必须先休整，再让其中三人穿过山区。",
+      "en": "The stations lay beyond the landing bay. After recovering, three of the six would try the mountains."
+    }
+  },
+  {
+    "id": "across-south-georgia",
+    "number": 11,
+    "title": {
+      "zh": "翻越无人之境",
+      "en": "Across the Interior"
+    },
+    "dateLabel": {
+      "zh": "1916年5月10—20日",
+      "en": "10–20 MAY 1916"
+    },
+    "lead": {
+      "zh": "登陆的一侧没有捕鲸站。求援还隔着山。",
+      "en": "They had landed on the uninhabited side. The stations lay beyond the mountains."
+    },
+    "beat": {
+      "zh": "5月15日，六人把James Caird驶到哈康国王湾更深处，在北岸倒扣小艇，搭起临时住处。南乔治亚岛的南岸与有捕鲸站的北岸，被山脊、雪原和冰川隔开。麦克尼什和文森特还很虚弱，再冒险乘艇绕岛并非稳妥的选择。",
+      "en": "On 15 May the six sailed the James Caird farther into King Haakon Bay and made shelter beneath the overturned boat on its northern shore. Ridges, snowfields and glaciers separated this southern coast from the whaling stations on the northern coast. McNish and Vincent were weak; another exposed passage around the island was too great a risk."
+    },
+    "paragraphs": {
+      "zh": [
+        "5月15日，六人把James Caird驶到哈康国王湾更深处，在北岸倒扣小艇，搭起临时住处。南乔治亚岛的南岸与有捕鲸站的北岸，被山脊、雪原和冰川隔开。麦克尼什和文森特还很虚弱，再冒险乘艇绕岛并非稳妥的选择。",
+        "5月18日试运装备后，他们放弃了笨重雪橇，也留下睡袋，改带三天食物、炉具、木工锛和绳索。麦克尼什把艇上的螺钉旋进靴底，帮助抓住冰面。19日凌晨，沙克尔顿、沃斯利和克里恩出发，麦克尼什、文森特和麦卡锡留守营地。",
+        "他们登上第一道山脊，才发现另一侧是无法下去的绝壁，只得退回、重新找路。白天的日照使雪松软，雾又从山谷升上来。夜里，没有帐篷和睡袋可供扎营；三人最终从一段雪坡滑到较低处，避开了逐渐笼住高处的雾。",
+        "20日清晨，他们听见捕鲸站的汽笛，却仍隔着难走的地形。面对陡峭蓝冰，沙克尔顿用锛凿出台阶，三人依靠绳索逐段下降；这一段耗去两小时。到海湾后还要重新翻上山脊，途中一度陷入覆盖积雪的水面。",
+        "看见斯特罗姆内斯的船和厂房后，最后一道沟谷仍以瀑布收尾。他们沿绳索从流水中下降，丢下无法取回的绳索，终于抵达斯特罗姆内斯捕鲸站。消息可以向外传出，另外三名渡海者也随后被船接走；但这还不是象岛22人的救援终点。"
+      ],
+      "en": [
+        "On 15 May the six sailed the James Caird farther into King Haakon Bay and made shelter beneath the overturned boat on its northern shore. Ridges, snowfields and glaciers separated this southern coast from the whaling stations on the northern coast. McNish and Vincent were weak; another exposed passage around the island was too great a risk.",
+        "After trying their equipment on 18 May, they abandoned the cumbersome sledge and left the sleeping-bags behind. They would carry three days’ food, a stove, a carpenter’s adze and a rope. McNish screwed fastenings from the boat into their boot soles for grip. Before dawn on the 19th, Shackleton, Worsley and Crean set off; McNish, Vincent and McCarthy stayed at camp.",
+        "Their first ridge ended in an impassable precipice. They had to retreat and find another way. Sun softened the snow; fog rose through the valleys. Without tent or sleeping-bags, they could not simply camp high on the mountains. Eventually they slid down a snow-slope to lower ground as mist closed over the ridge behind them.",
+        "At dawn on the 20th, a whaling-station whistle reached them across the hills. Difficult ground remained. On steep blue ice, Shackleton cut steps with the adze while the three descended in stages on their rope. That section took two hours. Beyond the bay they climbed again, at one point breaking through snow into water beneath it.",
+        "Even after the ships and buildings of Stromness came into view, their last gully ended in a waterfall. They descended through it on the rope, which could not be recovered, and reached the whaling station. Messages could now reach the outside world and the other three boatmen were collected later. The twenty-two on Elephant Island still needed a ship."
+      ]
+    },
+    "details": {
+      "zh": [
+        "原文第IX章还记载：三人每人分装自己的三天口粮，带走一盒剩余48根的火柴，把满盒留给营地。这里是一次历史装备选择的记载，不是现代冰川或登山安全指南。",
+        "King Haakon Bay是海湾级地名，不等于10日的小湾登陆点或15日的营地坐标。Stromness与古利德维肯是不同捕鲸站；本片不沿用把穿越终点误写成古利德维肯的简表。现代照片展示岛上山地与海湾，不指认精确的历史脚步。"
+      ],
+      "en": [
+        "South IX records that each man carried his own three-day ration. They took a partly used box containing forty-eight matches and left the full box at camp. These historical equipment choices are not modern glacier-travel advice.",
+        "King Haakon Bay is a bay-scale reference, not an exact fix for either the first cove or the later camp. Stromness and Grytviken are different whaling stations. The modern photographs show terrain and setting, not the party’s precise footsteps."
+      ]
+    },
+    "visual": "crossing",
+    "photoId": null,
+    "archivePhotoIds": [],
+    "eventId": "crossing",
+    "locationId": "stromness",
+    "camera": {
+      "center": [
+        -36.65,
+        -54.2
+      ],
+      "zoom": 4.8,
+      "contextOnly": true
+    },
+    "geography": {
+      "question": {
+        "zh": "为什么已经登陆，还必须翻山？",
+        "en": "Why cross mountains after reaching land?"
+      },
+      "answer": {
+        "zh": "哈康国王湾在南乔治亚岛南岸，斯特罗姆内斯（Stromness）在北岸。现代湾区参照之间直线仅约40公里，却隔着山脊、雪原和冰川。这不是三人的步行里程；实际绕行和上下攀登不能由直线替代。",
+        "en": "King Haakon Bay lies on the southern coast; Stromness is on the northern coast. Their modern references are only about 40 km apart, but ridges, snowfields and glaciers intervene. That straight-line scale is not the distance walked, with its detours and repeated climbs."
+      }
+    },
+    "sourceIds": [
+      "south-text",
+      "sght",
+      "modern-geography",
+      "south-georgia-coasts"
+    ],
+    "sourceLocators": [
+      {
+        "sourceId": "south-text",
+        "locator": "South, Chapter 9, paragraph beginning “The final stage of the journey had still to be attempted. I…”"
+      },
+      {
+        "sourceId": "south-text",
+        "locator": "South, Chapter 9, paragraph beginning “May 15 was a great day. We made our hoosh at 7:30 a.m. Then we…”"
+      },
+      {
+        "sourceId": "south-text",
+        "locator": "South, Chapter 9, paragraph beginning “We overhauled our gear on Thursday, May 18; and hauled our…”"
+      },
+      {
+        "sourceId": "south-text",
+        "locator": "South, Chapter 9, paragraph beginning “We turned out at 2 a.m. on the Friday morning and had our hoosh…”"
+      },
+      {
+        "sourceId": "south-text",
+        "locator": "South, Chapter 10, paragraph beginning “The sun rose in the sky with every appearance of a fine day, and…”"
+      },
+      {
+        "sourceId": "south-text",
+        "locator": "South, Chapter 10, paragraph beginning “Once more we started for the crest. After another weary climb we…”"
+      },
+      {
+        "sourceId": "south-text",
+        "locator": "South, Chapter 10, paragraph beginning “The ridge was studded with peaks, which prevented us getting a…”"
+      },
+      {
+        "sourceId": "south-text",
+        "locator": "South, Chapter 10, paragraph beginning “We went through the gap at 6 a.m. with anxious hearts as well as…”"
+      },
+      {
+        "sourceId": "south-text",
+        "locator": "South, Chapter 10, paragraph beginning “My examination of the country from a higher point had not…”"
+      },
+      {
+        "sourceId": "south-text",
+        "locator": "South, Chapter 10, paragraph beginning “Noon found us well up the slope on the other side of the bay…”"
+      },
+      {
+        "sourceId": "south-text",
+        "locator": "South, Chapter 10, paragraph beginning “At 1:30 p.m. we climbed round a final ridge and saw a little…”"
+      },
+      {
+        "sourceId": "south-text",
+        "locator": "South, Chapter 10, paragraph beginning “Cautiously we started down the slope that led to warmth and…”"
+      },
+      {
+        "sourceId": "south-text",
+        "locator": "South, Chapter 10, paragraph beginning “Mr. Sorlle’s kindness did not end with his personal care for the…”"
+      },
+      {
+        "sourceId": "south-text",
+        "locator": "South, Chapter 10, paragraph beginning “I arranged that Worsley should go with the relief ship to show…”"
+      },
+      {
+        "sourceId": "modern-geography",
+        "locator": "Modern reference distances: geography-distances.json; WGS84 ellipsoidal inverse, not a historical route"
+      },
+      {
+        "sourceId": "south-georgia-coasts",
+        "locator": "2010 expedition report, Introduction: southern King Haakon Bay to northern Stromness Bay; used only for modern coast orientation, not its route or distance"
+      }
+    ],
+    "transition": {
+      "zh": "三人已经找到外界；接下来，还要让船穿过隔在象岛与救援者之间的海冰。",
+      "en": "Three had reached the outside world. A ship still had to cross the ice between help and Elephant Island."
+    }
+  },
+  {
+    "id": "the-waiting-party",
+    "number": 12,
+    "title": {
+      "zh": "他们还在等待",
+      "en": "Still Waiting"
+    },
+    "dateLabel": {
+      "zh": "1916年4—8月 · 两地并行",
+      "en": "APR–AUG 1916 · TWO FRONTS"
+    },
+    "lead": {
+      "zh": "象岛的冬天与海上的四次救援，同时进行。",
+      "en": "A winter on Elephant Island. Four attempts to reach it."
+    },
+    "beat": {
+      "zh": "三人抵达捕鲸站后，故事分成了两条同时进行的线：沙克尔顿四处寻找救援船，象岛上的22人继续由怀尔德带领。岛上这条线要从4月24日求援艇离开后说起——他们无法知道James Caird是否已经到岸。",
+      "en": "After the crossing, the story ran on two fronts. Shackleton searched for a rescue ship while twenty-two people remained under Wild on Elephant Island. Their strand reaches back to the James Caird’s departure on 24 April. They had no way to know whether she had reached South Georgia."
+    },
+    "paragraphs": {
+      "zh": [
+        "三人抵达捕鲸站后，故事分成了两条同时进行的线：沙克尔顿四处寻找救援船，象岛上的22人继续由怀尔德带领。岛上这条线要从4月24日求援艇离开后说起——他们无法知道James Caird是否已经到岸。",
+        "他们把留下的两艘艇倒扣，垒石、覆上帆布，抵御风雪。把炉灶搬进住处后，脂肪燃烧的浓烟又伤了眼睛；队员用饼干箱的铁皮做烟囱。怀尔德把航海钟盒的玻璃盖缝进篷壁，后来又添了窗，才让狭小住处透进些光。",
+        "天气转暖，融水会灌进住处，他们用锅舀水，最后挖出排向海边的沟。食物靠捕猎，淡水靠融化冲上岸的冰川冰；储肉一度因升温变坏，动物也并不总能找到。医生在岛上为布莱克博罗截除坏死脚趾，照料冻伤与疾病，留守并不是安静地等船。",
+        "海上，第一次行动于5月23日开始。Southern Sky沿途遇到新冰和旧浮冰，船体不能承受撞击。它只装得下约十天的煤，出海六天后，已不能继续在冰缘等待开口；沙克尔顿转向福克兰群岛另找船只。",
+        "6月10日，乌拉圭的Instituto de Pesca No. 1从斯坦利港启程，随后已能看见象岛山峰，却再次被密集海冰挡住。试探推进后只能倒车退出，船上只剩约三天的煤，发动机也出了问题。岛上的队员没有看见这次接近。",
+        "第三次换成木帆船Emma。7月21日试入浮冰时，船首支索受损，发动机进水口又被冰堵住；后续尝试仍找不到通路。另一边，22人继续清雪、捕猎，到食物越来越少时，重新煮旧海豹骨头，并到退潮的岩石间捡帽贝。",
+        "8月25日，智利海军Yelcho在船长Luis Pardo指挥下展开第四次行动。它也不适合硬闯厚冰，机会来自风把岛旁海冰暂时移走。对留守者来说，这条通道既看不见，也无法催促；他们仍须守住营地，等待海面出现船影。",
+        "8月30日，Yelcho接近象岛，雾中终于显出营地。海况随时会变，22人和探险记录在一小时内转移上船。六名渡海者此前已脱险，留守者如今也全部获救：坚忍号队伍28人生还。这个结局属于这28人，不能扩展成整个帝国横贯南极远征无人遇难。"
+      ],
+      "en": [
+        "After the crossing, the story ran on two fronts. Shackleton searched for a rescue ship while twenty-two people remained under Wild on Elephant Island. Their strand reaches back to the James Caird’s departure on 24 April. They had no way to know whether she had reached South Georgia.",
+        "They overturned the two remaining boats, built up stone walls and covered the shelter with canvas. Bringing the blubber-stove inside filled it with smoke and injured their eyes; a chimney was made from biscuit-case tin. Wild sewed the glass lid of a chronometer box into the canvas. Later windows finally let some light into the cramped room.",
+        "Thaws sent water through the shelter. They bailed with cooking-pots, then dug a drain towards the sea. Hunting supplied food; glacier ice washed ashore supplied water when melted. Some stored meat spoiled as temperatures rose, and animals could not always be found. The doctors amputated Blackborow’s dead toes and treated frostbite and illness. Waiting required constant work.",
+        "At sea, the first attempt began on 23 May. The Southern Sky met new ice mixed with old floes, beyond what her hull could withstand. She could carry only about ten days’ coal. After six days out, she could not wait indefinitely for an opening. Shackleton turned towards the Falklands to find another vessel.",
+        "The Uruguayan Instituto de Pesca No. 1 sailed from Port Stanley on 10 June. Elephant Island’s peaks came into view, but dense pack stopped the trawler. A tentative push ended in retreat, with only about three days’ coal remaining and engine trouble. The men ashore did not see this approach.",
+        "The third attempt used the wooden schooner Emma. On 21 July, an attempt to enter the pack damaged her bobstay and ice choked the engine’s water inlet. Further efforts found no passage. Meanwhile, the twenty-two cleared snow and hunted. As food diminished, they boiled discarded seal bones again and collected limpets among the exposed shore rocks.",
+        "On 25 August the Chilean navy’s Yelcho, commanded by Luis Pardo, began the fourth attempt. She too was unsuited to forcing thick pack. Her chance came when wind temporarily moved ice away from the island. The men ashore could neither see nor hasten that opening; they still had to maintain the camp and watch the sea.",
+        "On 30 August the Yelcho approached Elephant Island and the camp emerged from the fog. Conditions could change quickly: within an hour the twenty-two and the expedition records were aboard. The six boatmen had already escaped; now the waiting party was safe. All twenty-eight members of the Endurance party survived. That outcome must not be extended to the entire Imperial Trans-Antarctic Expedition."
+      ]
+    },
+    "details": {
+      "zh": [
+        "第XII章的留守叙述是沙克尔顿后来根据队员日记和交谈整理的，并非他亲自在岛上同时观察。这里使用出版记载，不声称逐条核对了日记原件。",
+        "原文说，获救日只剩约两天的海豹和企鹅肉。这是当时一次存量描述，不代表此前四个月都按相同配给生活。Pardo的船长身份另据《South》序言与既有遗产管理计划记录。"
+      ],
+      "en": [
+        "Shackleton states that Chapter XII was compiled afterwards from the men’s diaries and conversations. It is not his simultaneous eyewitness account on the island, and we have not checked each diary manuscript.",
+        "The account says about two days of seal and penguin meat remained on rescue day. That stocktake must not be projected backwards over the whole wait. Pardo’s command is also recorded in South’s preface and the existing heritage management source."
+      ]
+    },
+    "visual": "rescue",
+    "photoId": null,
+    "archivePhotoIds": [
+      "rescue"
+    ],
+    "eventId": "rescue-attempts",
+    "locationId": "elephant-island",
+    "camera": {
+      "center": [
+        -43,
+        -59
+      ],
+      "zoom": 2.7,
+      "contextOnly": true
+    },
+    "geography": {
+      "question": {
+        "zh": "为什么求援成功后还要等几个月？",
+        "en": "Why did rescue take months after contact was restored?"
+      },
+      "answer": {
+        "zh": "找到有人居住的地方，只解决了联系问题。救援船仍要穿过会变化的海冰和风浪，前三次尝试没有抵达营地。",
+        "en": "Contact solved only one problem. A rescue vessel still had to pass changing ice and weather. The first three attempts did not reach the camp."
+      }
+    },
+    "sourceIds": [
+      "south-text"
+    ],
+    "sourceLocators": [
+      {
+        "sourceId": "south-text",
+        "locator": "Chapter XI–XII; Preface, Captain Luis Pardo acknowledgement"
+      },
+      {
+        "sourceId": "south-text",
+        "locator": "South, Chapter 12, paragraph beginning “The twenty-two men who had been left behind on Elephant Island…”"
+      },
+      {
+        "sourceId": "south-text",
+        "locator": "South, Chapter 11, paragraph beginning “The events of the days that followed our arrival at the Falkland…”"
+      },
+      {
+        "sourceId": "south-text",
+        "locator": "South, Chapter 12, paragraph beginning “The first consideration, which was even more important than that…”"
+      },
+      {
+        "sourceId": "south-text",
+        "locator": "South, Chapter 12, paragraph beginning “The floor was at first covered with snow and ice, frozen in…”"
+      },
+      {
+        "sourceId": "south-text",
+        "locator": "South, Chapter 12, paragraph beginning “At first all the cooking was done outside under the lee of some…”"
+      },
+      {
+        "sourceId": "south-text",
+        "locator": "South, Chapter 12, paragraph beginning “A chimney was soon fitted, made by Kerr out of the tin lining of…”"
+      },
+      {
+        "sourceId": "south-text",
+        "locator": "South, Chapter 12, paragraph beginning “Wild was the first to overcome this difficulty by sewing into…”"
+      },
+      {
+        "sourceId": "south-text",
+        "locator": "South, Chapter 12, paragraph beginning “As the floor of the hut had been raised by the addition of loads…”"
+      },
+      {
+        "sourceId": "south-text",
+        "locator": "South, Chapter 12, paragraph beginning “As soon as I had left the island to get help for the rest of the…”"
+      },
+      {
+        "sourceId": "south-text",
+        "locator": "South, Chapter 12, paragraph beginning “There were occasionally very welcome variations from this menu.…”"
+      },
+      {
+        "sourceId": "south-text",
+        "locator": "South, Chapter 12, paragraph beginning “Once they were settled in their hut, the health of the party was…”"
+      },
+      {
+        "sourceId": "south-text",
+        "locator": "South, Chapter 11, paragraph beginning “The early part of the voyage down to Elephant Island in the…”"
+      },
+      {
+        "sourceId": "south-text",
+        "locator": "South, Chapter 11, paragraph beginning “To admit failure at this stage was hard, but the facts had to be…”"
+      },
+      {
+        "sourceId": "south-text",
+        "locator": "South, Chapter 11, paragraph beginning “The British Admiralty informed me that no suitable vessel was…”"
+      },
+      {
+        "sourceId": "south-text",
+        "locator": "South, Chapter 11, paragraph beginning “The weather was bad but the trawler made good progress, steaming…”"
+      },
+      {
+        "sourceId": "south-text",
+        "locator": "South, Chapter 11, paragraph beginning “The Uruguayan Government offered to send the trawler to Punta…”"
+      },
+      {
+        "sourceId": "south-text",
+        "locator": "South, Chapter 11, paragraph beginning “At dawn of Friday, July 21, we were within a hundred miles of…”"
+      },
+      {
+        "sourceId": "south-text",
+        "locator": "South, Chapter 11, paragraph beginning “I took the schooner south at every chance, but always the line…”"
+      },
+      {
+        "sourceId": "south-text",
+        "locator": "South, Chapter 12, paragraph beginning “The penguins and seals which had migrated north at the beginning…”"
+      },
+      {
+        "sourceId": "south-text",
+        "locator": "South, Chapter 11, paragraph beginning “There was no suitable ship to be obtained. The weather was…”"
+      },
+      {
+        "sourceId": "south-text",
+        "locator": "South, Chapter 12, paragraph beginning “Fifteen inches of snow fell in the next twenty-four hours,…”"
+      },
+      {
+        "sourceId": "south-text",
+        "locator": "South, Chapter 12, paragraph beginning “August 30, 1916, is described in their diaries as a “day of…”"
+      }
+    ],
+    "transition": {
+      "zh": "1916年的求生故事到此结束。百余年后，另一次寻找把人们带回威德尔海。",
+      "en": "The survival story ends in 1916. More than a century later, a different search returned to the Weddell Sea."
     }
   }
 ]

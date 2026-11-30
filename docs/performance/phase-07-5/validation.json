@@ -1,0 +1,158 @@
+{
+  "reviewedAt": "2026-11-29",
+  "scope": "local editorial revision; no deployment or push",
+  "head": "5f5b0ec5a12caf4eddeafb48fe57f9a2474b8ea0",
+  "researchFilesChanged": false,
+  "chapters": 12,
+  "events": 20,
+  "epilogueEvents": 1,
+  "mainParagraphsPerLanguage": 38,
+  "furtherParagraphsPerLanguage": 24,
+  "normalNetworkImageElements": 10,
+  "allNormalImagesDecoded": true,
+  "historicalPhotosRestored": false,
+  "heldHistoricalRecords": 6,
+  "fontChineseBytes": 374640,
+  "checks": {
+    "lint": "passed",
+    "strictTypeScript": "passed",
+    "frontendUnit": {
+      "passed": 18,
+      "failed": 0
+    },
+    "pythonUnit": {
+      "passed": 16,
+      "failed": 0
+    },
+    "productionBuild": "passed",
+    "staticPages": 17,
+    "assetGate": {
+      "declaredPaths": 28,
+      "imageFiles": 21,
+      "failures": 0
+    },
+    "browser": {
+      "status": "passed",
+      "expected": 38,
+      "lowCapabilityTargetedRepeat": {
+        "passed": 3,
+        "failed": 0
+      },
+      "priorIntermittentFailure": "One full run: low-capability globe state remained loading; 37/38 passed. Targeted 3 repeats subsequently passed; no speculative runtime workaround applied.",
+      "passed": 38,
+      "failed": 0,
+      "duration": "2.1m",
+      "finalLog": ".tools/editorial-browser-final.log"
+    },
+    "epilogue": "100% reading and official-only sources asserted"
+  },
+  "limits": [
+    "Headless Edge and simulated mobile, not physical phones",
+    "No complete Lansing text accessed; selected South passages read",
+    "No original manuscript/page-by-page verification",
+    "Modern photos and explanatory diagrams are not historical footage",
+    "Full walkthrough video tail remains near-bottom (3005 / 2993); separate actual keyboard endpoint videos show 3008. No replaced frames.",
+    "360x640 CSS phone layout: depth ruler/control crowded; nonblocking.",
+    "One low-capability fallback test transient on a prior run, subsequent targeted 3 and final full 38 passed."
+  ],
+  "recordings": [
+    {
+      "name": "story-zh-desktop",
+      "actualDuration": "00:02:51.52",
+      "output": {
+        "width": 1920,
+        "height": 1080
+      },
+      "mp4Bytes": 65464752,
+      "mp4Sha256": "c1437d0958cfaef88819770c9499c54a1f5513f9886ac8884d7a98e17c2d0d1c",
+      "pageErrors": []
+    },
+    {
+      "name": "story-en-desktop",
+      "actualDuration": "00:02:56.20",
+      "output": {
+        "width": 1920,
+        "height": 1080
+      },
+      "mp4Bytes": 69796598,
+      "mp4Sha256": "1af2ad2a216a9f647629770502d5a62f2520dbae3c1f1e51692e7eaf03f3f780",
+      "pageErrors": []
+    },
+    {
+      "name": "story-zh-mobile",
+      "actualDuration": "00:03:11.96",
+      "output": {
+        "width": 1080,
+        "height": 1920
+      },
+      "mp4Bytes": 75717744,
+      "mp4Sha256": "8a02282f8f958d9f1159f8f2482713cd032294b2442c305aa6a17f60e6264358",
+      "pageErrors": []
+    },
+    {
+      "name": "story-en-mobile",
+      "actualDuration": "00:03:42.84",
+      "output": {
+        "width": 1080,
+        "height": 1920
+      },
+      "mp4Bytes": 81348016,
+      "mp4Sha256": "5cd9d8e494cfa3512dea465eb61a7411295e45ac645d1114aa6328272bd7b38d",
+      "pageErrors": []
+    }
+  ],
+  "endpointSupplements": [
+    {
+      "name": "endpoint-zh-desktop",
+      "actualDuration": "00:00:08.64",
+      "size": {
+        "width": 1920,
+        "height": 1080
+      },
+      "depthMetres": 3008,
+      "mp4Sha256": "6be6b044f4d95f34263449b2405deefbaa0f935475eae1aa46ecdefe6972224b"
+    },
+    {
+      "name": "endpoint-en-desktop",
+      "actualDuration": "00:00:08.64",
+      "size": {
+        "width": 1920,
+        "height": 1080
+      },
+      "depthMetres": 3008,
+      "mp4Sha256": "3c3e660f1e648d68e9131cab46efc9aab309faf3bd0e6012ec25b57aa90b7df9"
+    },
+    {
+      "name": "endpoint-zh-mobile",
+      "actualDuration": "00:00:07.00",
+      "size": {
+        "width": 1080,
+        "height": 1920
+      },
+      "depthMetres": 3008,
+      "mp4Sha256": "dd23267312db72acbb1833ff7b01c13d3bc4aa775bfba805f38d1b2628c32d66"
+    },
+    {
+      "name": "endpoint-en-mobile",
+      "actualDuration": "00:00:06.96",
+      "size": {
+        "width": 1080,
+        "height": 1920
+      },
+      "depthMetres": 3008,
+      "mp4Sha256": "f00c4afa6768e56487b9d3b805bc32991d04763992deb9b74b994444a277ddb7"
+    }
+  ],
+  "captureQa": {
+    "chaptersPerTake": 12,
+    "takes": 4,
+    "separateEpiloguePerTake": true,
+    "actualPngFiles": 56,
+    "fullMp4s": 4,
+    "endpointMp4s": 4,
+    "decodedMidAndTailFrames": true,
+    "endpointTailFramesVisuallyConfirmed3008": true,
+    "rawWalkthroughsPreserved": true,
+    "mediaUploaded": false
+  }
+}

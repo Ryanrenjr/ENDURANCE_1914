@@ -1,5 +1,9 @@
 # 产品需求 · Public Documentary Edition
 
+当前本地为Final Editorial Polish，保留十二章／独立尾声／共享时钟，无新核心功能，科研暂停、未推送或部署；见[FINAL_EDITORIAL_POLISH.md](FINAL_EDITORIAL_POLISH.md)。下方阶段记录保留。
+
+当前本地工作为 **Phase 07.5 Historical Narrative & Editorial Revision**：十二章原创双语故事与独立2022尾声。部署暂停；本轮修改、截图与录屏仅供本地审阅，未推送、未部署。现有线上Beta不因本地修改自动变化。03C科研保持暂停。验收见 [PHASE_07_5_VALIDATION.md](PHASE_07_5_VALIDATION.md)。下文旧阶段均为沿革。
+
 当前为Phase 07 Public Beta Preparation：首页与交互架构冻结，最终局部修复和发布隔离；见PHASE_07_VALIDATION.md、FINAL_COPYRIGHT_REVIEW.md及根目录PUBLIC_BETA_CHECKLIST.md。下方旧阶段保留为历史记录。
 
 ## Phase 06 · 当前发布候选范围
@@ -44,3 +48,7 @@ Scientific Research Edition 独立发展，03C1/03C2/03C3 按项目负责人要�
 ## Phase 07 · 发布候选停止条件
 
 本阶段只准备Public Beta：局部加载／终点／导航修复、逐项版权处置、源码同步与本地RC提交、静态发布配置、真机清单及九个中文横竖屏宣传镜头。取得目标地区许可前不分发受限图片；现代沉船影像、音轨和未经许可研究数据不发布。完成后等待负责人确认部署，不自动推送、创建云项目或开启新功能／科研。
+
+## Phase 07.5 · 当前本地修订
+
+当前本地故事为十二章及独立2022尾声，38主文段落／每语言直接阅读，另24补充段落。必须说明两次小艇航行、两次拖艇、6+22／3+3+22并行状态；保留全部旧深链接。来源面板与Archive分开内容事实和摄影授权。

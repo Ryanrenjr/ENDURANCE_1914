@@ -1,0 +1,82 @@
+{
+  "reviewedAt": "2026-11-29",
+  "edition": "Final Editorial Polish; local unpublished",
+  "tests": {
+    "eslint": "passed",
+    "typescriptStrict": "passed",
+    "node": {
+      "passed": 20,
+      "failed": 0
+    },
+    "python": {
+      "passed": 16,
+      "failed": 0
+    },
+    "playwright": {
+      "passed": 39,
+      "failed": 0,
+      "duration": "2.6m"
+    },
+    "productionBuild": {
+      "passed": true,
+      "staticPages": 17
+    },
+    "assetAudit": {
+      "passed": true,
+      "documentedPaths": 34,
+      "checkedImageFiles": 27,
+      "failures": []
+    }
+  },
+  "reading": {
+    "locales": [
+      "zh",
+      "en"
+    ],
+    "viewports": [
+      [
+        1440,
+        1000
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "chapters": 12,
+    "mainParagraphsPerLocale": 51,
+    "allMainProseOutsideDetails": true,
+    "noHorizontalOverflow": true,
+    "externalAudienceStudy": false
+  },
+  "images": {
+    "observedImgElements": 12,
+    "allDecoded": true,
+    "screenshotFiles": 42,
+    "manuallyReviewed": [
+      "zh-desktop-chapter-10.png",
+      "en-mobile-chapter-11.png",
+      "zh-mobile-chapter-12.png"
+    ]
+  },
+  "evidence": {
+    "newLocatorGroups": 36,
+    "primarySource": "Cached Standard Ebooks South XHTML; paragraph locators, not manuscript or printed-page verification",
+    "lansingFullTextRead": false,
+    "heldHistoricalAssets": 6
+  },
+  "scope": {
+    "homepageRedesigned": false,
+    "researchFilesChanged": false,
+    "interpolationPerformed": false,
+    "deployed": false,
+    "pushed": false,
+    "commitCreated": false
+  },
+  "limits": [
+    "Mobile viewport emulation is not physical-device validation",
+    "Editorial reading review is not an external audience study",
+    "Previous Phase 07.5 recordings describe the previous version; no new full recording in this pass",
+    "Historical manuscripts and original diary pages not newly verified"
+  ]
+}

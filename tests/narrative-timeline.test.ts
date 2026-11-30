@@ -10,10 +10,10 @@ test('historical axis uses actual calendar days and excludes the modern epilogue
   const a = historicalPosition(eventById('landfall')!)!.start, b = historicalPosition(eventById('caird')!)!.start;
   assert.ok(Math.abs((b - a) * 753 - 9) < 1e-9);
   assert.equal(historicalPosition(eventById('rediscovery')!), null);
-  assert.equal(expeditionEvents.length, 13);
+  assert.equal(expeditionEvents.length, 19);
   const winter = historicalPosition(eventById('winter')!)!; assert.ok(winter.end > winter.start);
   assert.equal(calendarDay('1915-01', true) - calendarDay('1915-01'), 30);
-  assert.equal(eventById('beset')!.historicalDateOrRange.precision, 'month');
+  assert.equal(eventById('beset')!.historicalDateOrRange.precision, 'day');
 });
 test('all event snapshots preserve party totals, bilingual context, source and chapter identity', () => {
   const store = useExpeditionStore.getState(); store.setMode('story');

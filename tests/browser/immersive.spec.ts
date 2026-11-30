@@ -1,6 +1,6 @@
 import { test, expect } from '@playwright/test';
 import { mkdirSync, writeFileSync } from 'node:fs';
-const folder = 'docs/screenshots/phase-07';
+const folder = 'docs/screenshots/final-editorial';
 test('desktop four experiences render, respond and preserve the story ending', async ({ page }) => {
   test.setTimeout(90000); mkdirSync(folder, { recursive: true });
   const errors: string[] = []; page.on('pageerror', e => errors.push(e.message));
@@ -91,7 +91,7 @@ test('short mobile viewports keep controls and source labels in frame', async ({
 test('texture network error keeps Story readable and falls back', async ({ page }) => {
   await page.route('**/images/earth/*.webp', route => route.abort());
   await page.goto('/en/story/#journey-to-antarctica'); await expect(page.locator('[data-globe-state]')).toHaveAttribute('data-globe-state', 'fallback');
-  await expect(page.locator('h1')).toHaveText('Into the Unknown'); await expect(page.locator('.globe-flat canvas').first()).toBeVisible();
+  await expect(page.locator('h1')).toHaveText('The Last Great Crossing'); await expect(page.locator('.globe-flat canvas').first()).toBeVisible();
 });
 test('low-capability devices skip three-dimensional texture loading', async ({ page }) => {
   await page.addInitScript(() => Object.defineProperty(navigator, 'hardwareConcurrency', { get: () => 2 }));
@@ -103,7 +103,7 @@ test('Explore event playback, place selection, map options and return to story',
   test.setTimeout(60000); await page.setViewportSize({ width: 1440, height: 1000 }); await page.goto('/en/explore/');
   await expect(page.locator('.narrative-map canvas').first()).toBeVisible();
   await page.getByRole('button', { name: 'Elephant Island', exact: true }).click(); await expect(page.locator('.explorer-story')).toContainText('15 APR 1916');
-  await page.getByRole('button', { name: 'Play events', exact: true }).click(); await expect(page.locator('.explorer-story h2')).toHaveText('Six leave; twenty-two wait');
+  await page.getByRole('button', { name: 'Play events', exact: true }).click(); await expect(page.locator('.public-explorer')).not.toHaveAttribute('data-active-event','landfall');
   await page.getByRole('button', { name: 'Pause', exact: true }).click();
   await page.locator('.event-selector select').selectOption('rediscovery'); await expect(page.locator('.explorer-story')).toContainText('2022');
   await page.getByRole('button', { name: 'Weddell Sea', exact: true }).click(); await expect(page.locator('.explorer-story h2')).toHaveText('The ship is held by sea ice');

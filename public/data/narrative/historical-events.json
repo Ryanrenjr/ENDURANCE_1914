@@ -15,8 +15,8 @@
       }
     },
     "title": {
-      "en": "A crossing is planned",
-      "zh": "计划横贯南极"
+      "zh": "坚忍号从英国启航",
+      "en": "Endurance leaves Plymouth"
     },
     "summary": {
       "en": "Polar explorer Ernest Shackleton aims to cross Antarctica from the Weddell Sea through the South Pole to the Ross Sea. Endurance, a three-masted expedition ship, leaves Plymouth; Shackleton joins later.",
@@ -32,8 +32,8 @@
       "total": 28,
       "status": "assembling",
       "label": {
-        "en": "The final Endurance party: 28",
-        "zh": "最终组成坚忍号队伍的28人"
+        "zh": "本片追踪最终28名成员",
+        "en": "Following the final party of 28"
       },
       "branches": [
         {
@@ -48,22 +48,23 @@
       ]
     },
     "currentObjective": {
-      "en": "Reach the Weddell Sea and make a continental crossing",
-      "zh": "前往威德尔海，准备横贯南极"
+      "zh": "抵达能安全登陆的海岸",
+      "en": "Reach a coast where a safe landing is possible"
     },
     "nextCause": {
-      "en": "After Atlantic stops, South Georgia becomes the final staging point.",
-      "zh": "横渡大西洋后，南乔治亚岛成为最后的整备地点。"
+      "zh": "那是预定横贯的起点一侧。必须先在大陆边缘登陆，才能开始向南极点的陆上行程。",
+      "en": "It was the intended starting side of the crossing. The overland journey could begin only after a successful coastal landing."
     },
     "evidenceType": "Historical record",
     "sourceIds": [
+      "south-text",
       "south",
       "sght",
       "rmg-shackleton"
     ],
     "evidenceNote": {
-      "en": "Published historical account; modern place reference, not a precise ship fix.",
-      "zh": "据历史文献叙述；地名为现代参照，不是精确历史船位。"
+      "zh": "8月8日为普利茅斯起航日。28是本片追踪的最终坚忍号队伍，不是英国起航时所有乘员不变的名单。 章节定位见本章来源面板。",
+      "en": "8 August is the Plymouth departure. Twenty-eight denotes the final Endurance party, not an unchanged British departure manifest. Chapter locators are in the source panel."
     },
     "activeMapRegion": {
       "center": [
@@ -76,8 +77,84 @@
     "spatialMeaning": "regional_or_place_context_not_event_fix"
   },
   {
+    "id": "grytviken-arrival",
+    "chapterId": "southbound",
+    "anchorId": "southbound",
+    "era": "expedition",
+    "date": "1914-11-05",
+    "precision": "day",
+    "historicalDateOrRange": {
+      "start": "1914-11-05",
+      "precision": "day",
+      "label": {
+        "zh": "1914年11月5日",
+        "en": "5 NOV 1914"
+      }
+    },
+    "title": {
+      "zh": "抵达最后的整备地",
+      "en": "At the final staging point"
+    },
+    "summary": {
+      "zh": "坚忍号抵达古利德维肯，补充物资并听取捕鲸者的冰情报告。",
+      "en": "Endurance reaches Grytviken for supplies and reports from the whalers."
+    },
+    "locationId": "grytviken",
+    "locationLabel": {
+      "en": "South Georgia → Weddell Sea",
+      "zh": "南乔治亚岛 → 威德尔海"
+    },
+    "expeditionPhase": "navigation",
+    "groupState": {
+      "total": 28,
+      "status": "together",
+      "label": {
+        "en": "28 aboard Endurance",
+        "zh": "28人在坚忍号上"
+      },
+      "branches": [
+        {
+          "id": "party",
+          "count": 28,
+          "label": {
+            "en": "The Endurance party",
+            "zh": "坚忍号队伍"
+          },
+          "locationId": "weddell-sea"
+        }
+      ]
+    },
+    "currentObjective": {
+      "zh": "抵达能安全登陆的海岸",
+      "en": "Reach a coast where a safe landing is possible"
+    },
+    "nextCause": {
+      "zh": "南乔治亚岛是有人居住的补给点。后来选择向它求援，正是因为队伍知道那里有捕鲸站和能够出海的船。",
+      "en": "They knew South Georgia had inhabited whaling stations and seagoing vessels. That knowledge would later make it a destination for a rescue mission."
+    },
+    "evidenceType": "Historical record",
+    "sourceIds": [
+      "south-text",
+      "south",
+      "sght"
+    ],
+    "evidenceNote": {
+      "zh": "据历史文献叙述；地名为现代参照，不是精确历史船位。 章节定位见本章来源面板。",
+      "en": "Published historical account; modern place reference, not a precise ship fix. Chapter locators are in the source panel."
+    },
+    "activeMapRegion": {
+      "center": [
+        -40,
+        -63
+      ],
+      "zoom": 2.1,
+      "global": false
+    },
+    "spatialMeaning": "regional_or_place_context_not_event_fix"
+  },
+  {
     "id": "departure",
-    "chapterId": "into-the-unknown",
+    "chapterId": "southbound",
     "anchorId": "event-departure",
     "era": "expedition",
     "date": "1914-12-05",
@@ -124,21 +201,22 @@
       ]
     },
     "currentObjective": {
-      "en": "Find a landing place on the Weddell coast",
-      "zh": "寻找威德尔海岸的登陆地点"
+      "zh": "抵达能安全登陆的海岸",
+      "en": "Reach a coast where a safe landing is possible"
     },
     "nextCause": {
-      "en": "Pack ice closes the passages before the landing can happen.",
-      "zh": "尚未登陆，海冰就逐渐封住了通路。"
+      "zh": "南乔治亚岛是有人居住的补给点。后来选择向它求援，正是因为队伍知道那里有捕鲸站和能够出海的船。",
+      "en": "They knew South Georgia had inhabited whaling stations and seagoing vessels. That knowledge would later make it a destination for a rescue mission."
     },
     "evidenceType": "Historical record",
     "sourceIds": [
+      "south-text",
       "south",
       "sght"
     ],
     "evidenceNote": {
-      "en": "Published historical account; modern place reference, not a precise ship fix.",
-      "zh": "据历史文献叙述；地名为现代参照，不是精确历史船位。"
+      "zh": "据历史文献叙述；地名为现代参照，不是精确历史船位。 章节定位见本章来源面板。",
+      "en": "Published historical account; modern place reference, not a precise ship fix. Chapter locators are in the source panel."
     },
     "activeMapRegion": {
       "center": [
@@ -155,14 +233,14 @@
     "chapterId": "trapped",
     "anchorId": "trapped",
     "era": "expedition",
-    "date": "1915-01",
-    "precision": "month",
+    "date": "1915-01-19",
+    "precision": "day",
     "historicalDateOrRange": {
-      "start": "1915-01",
-      "precision": "month",
+      "start": "1915-01-19",
+      "precision": "day",
       "label": {
-        "en": "JAN 1915",
-        "zh": "1915年1月"
+        "zh": "1915年1月19日",
+        "en": "19 JAN 1915"
       }
     },
     "title": {
@@ -199,22 +277,23 @@
       ]
     },
     "currentObjective": {
-      "en": "Keep the ship and party safe; wait for release",
-      "zh": "保住船与队伍，等待冰面松开"
+      "zh": "维持越冬生活并等待脱困",
+      "en": "Maintain the winter station and await release"
     },
     "nextCause": {
-      "en": "The ice does not release the ship before the southern winter.",
-      "zh": "海冰没有及时松开，南半球的冬季到来了。"
+      "zh": "距离近不等于通路存在。船必须穿过浮冰，岸边还可能是陡直冰崖；看见海岸没有解决靠岸和卸载的问题。",
+      "en": "A short apparent distance did not provide a navigable channel. Coastal ice cliffs could also prevent a landing and unloading."
     },
     "evidenceType": "Historical record",
     "sourceIds": [
+      "south-text",
       "south",
       "sght",
       "rmg-shackleton"
     ],
     "evidenceNote": {
-      "en": "Sources differ between 18 and 19 January; month precision is retained.",
-      "zh": "来源对1月18／19日存在差异，本片保留月份精度。"
+      "zh": "South第II章记述1月19日冰已合拢、20日确认牢牢被困；RMG页面也给出19日。SGHT与RGS其他页面有不同日期，分别记录，不机械采纳。章节定位见来源面板。",
+      "en": "South chapter II describes ice closed on 19 January and firm beset on the 20th; RMG also gives the 19th. Conflicting SGHT and RGS dates are recorded separately, not silently adopted. See the source panel for locators."
     },
     "activeMapRegion": {
       "center": [
@@ -276,21 +355,22 @@
       ]
     },
     "currentObjective": {
-      "en": "Endure winter and preserve the shelter",
-      "zh": "度过冬季，保存船舶这处庇护"
+      "zh": "维持越冬生活并等待脱困",
+      "en": "Maintain the winter station and await release"
     },
     "nextCause": {
-      "en": "As the months pass, pressure begins to destroy the hull.",
-      "zh": "数月过去，冰压开始破坏船体。"
+      "zh": "船被冰固定，冰却浮在海上。风和海流推动冰区，也带动船；冰块相互受阻时，局部会发生挤压。",
+      "en": "The hull was held by floating ice. Wind and currents moved the pack and the ship with it; when floes met resistance, pressure could build locally."
     },
     "evidenceType": "Historical record",
     "sourceIds": [
+      "south-text",
       "south",
       "sght"
     ],
     "evidenceNote": {
-      "en": "May–August is an editorial winter interval, not exact polar-night boundaries.",
-      "zh": "5—8月用于概述越冬阶段，不是精确的极夜起止观测。"
+      "zh": "5—8月用于概述越冬阶段，不是精确的极夜起止观测。 章节定位见本章来源面板。",
+      "en": "May–August is an editorial winter interval, not exact polar-night boundaries. Chapter locators are in the source panel."
     },
     "activeMapRegion": {
       "center": [
@@ -351,22 +431,23 @@
       ]
     },
     "currentObjective": {
-      "en": "Save lives, boats and supplies",
-      "zh": "保住人员、小艇与补给"
+      "zh": "保存人员、小艇和必要补给",
+      "en": "Preserve people, boats and essential supplies"
     },
     "nextCause": {
-      "en": "The damaged ship cannot remain their home; it will sink.",
-      "zh": "残船再也不能作为住所，最终沉入海中。"
+      "zh": "船体已不能可靠地排除海水、保护人员。继续待在舱内比在冰上搭营更危险，而救生艇必须在船沉没前移出。",
+      "en": "The damaged hull could no longer reliably keep water out or protect its occupants. The boats had to be removed before the ship was lost."
     },
     "evidenceType": "Historical record",
     "sourceIds": [
+      "south-text",
       "south",
       "nsw-diary",
       "rgs-timeline"
     ],
     "evidenceNote": {
-      "en": "Published historical account; modern place reference, not a precise ship fix.",
-      "zh": "据历史文献叙述；地名为现代参照，不是精确历史船位。"
+      "zh": "据历史文献叙述；地名为现代参照，不是精确历史船位。 章节定位见本章来源面板。",
+      "en": "Published historical account; modern place reference, not a precise ship fix. Chapter locators are in the source panel."
     },
     "activeMapRegion": {
       "center": [
@@ -379,8 +460,84 @@
     "spatialMeaning": "regional_or_place_context_not_event_fix"
   },
   {
+    "id": "camp",
+    "chapterId": "survival-on-ice",
+    "anchorId": "survival-on-ice",
+    "era": "expedition",
+    "date": "1915-11-01",
+    "precision": "day",
+    "historicalDateOrRange": {
+      "start": "1915-11-01",
+      "precision": "day",
+      "label": {
+        "zh": "1915年11月初 · 约1日",
+        "en": "EARLY NOV 1915 · c.1 NOV"
+      }
+    },
+    "title": {
+      "zh": "海洋营地",
+      "en": "Ocean Camp"
+    },
+    "summary": {
+      "zh": "首次拖艇受阻后，全队改在厚浮冰上搭营并继续回船取物。",
+      "en": "After the first hauling attempt, the party camps on thicker ice and continues salvaging stores."
+    },
+    "locationId": "weddell-sea",
+    "locationLabel": {
+      "en": "Drifting ice in the Weddell Sea",
+      "zh": "威德尔海的漂移浮冰"
+    },
+    "expeditionPhase": "ice-camp",
+    "groupState": {
+      "total": 28,
+      "status": "together",
+      "label": {
+        "en": "28 living on the ice",
+        "zh": "28人在冰面求生"
+      },
+      "branches": [
+        {
+          "id": "party",
+          "count": 28,
+          "label": {
+            "en": "Ice camps",
+            "zh": "冰面营地"
+          },
+          "locationId": "weddell-sea"
+        }
+      ]
+    },
+    "currentObjective": {
+      "zh": "保存人员、小艇和必要补给",
+      "en": "Preserve people, boats and essential supplies"
+    },
+    "nextCause": {
+      "zh": "人在移动的冰上行走，还要反复搬运重物、越过冰脊和水道。走过的路程不等于向目标净前进的距离。",
+      "en": "The ground was moving too. Heavy loads had to be relayed across ridges and leads. Distance walked was not the same as net progress towards the destination."
+    },
+    "evidenceType": "Historical record",
+    "sourceIds": [
+      "south-text",
+      "south",
+      "sght"
+    ],
+    "evidenceNote": {
+      "zh": "South第V章支持11月初营地；机构时间表给出11月1日，故公开标签保留“约”，不是精确观测时刻。 章节定位见本章来源面板。",
+      "en": "South chapter V supports early November; institutional chronology gives 1 November. The public label retains circa; this is not an observation time. Chapter locators are in the source panel."
+    },
+    "activeMapRegion": {
+      "center": [
+        -50,
+        -66
+      ],
+      "zoom": 2.7,
+      "global": false
+    },
+    "spatialMeaning": "regional_or_place_context_not_event_fix"
+  },
+  {
     "id": "sinking",
-    "chapterId": "abandon-ship",
+    "chapterId": "survival-on-ice",
     "anchorId": "event-sinking",
     "era": "expedition",
     "date": "1915-11-21",
@@ -427,22 +584,23 @@
       ]
     },
     "currentObjective": {
-      "en": "Bring every member of the party home",
-      "zh": "让队伍的每个人回家"
+      "zh": "保存人员、小艇和必要补给",
+      "en": "Preserve people, boats and essential supplies"
     },
     "nextCause": {
-      "en": "The only shelter left is a camp on moving sea ice.",
-      "zh": "他们只能把营地建在不断移动的海冰上。"
+      "zh": "人在移动的冰上行走，还要反复搬运重物、越过冰脊和水道。走过的路程不等于向目标净前进的距离。",
+      "en": "The ground was moving too. Heavy loads had to be relayed across ridges and leads. Distance walked was not the same as net progress towards the destination."
     },
     "evidenceType": "Historical record",
     "sourceIds": [
+      "south-text",
       "south",
       "sght",
       "rgs-timeline"
     ],
     "evidenceNote": {
-      "en": "Published historical account; modern place reference, not a precise ship fix.",
-      "zh": "据历史文献叙述；地名为现代参照，不是精确历史船位。"
+      "zh": "据历史文献叙述；地名为现代参照，不是精确历史船位。 章节定位见本章来源面板。",
+      "en": "Published historical account; modern place reference, not a precise ship fix. Chapter locators are in the source panel."
     },
     "activeMapRegion": {
       "center": [
@@ -455,28 +613,27 @@
     "spatialMeaning": "regional_or_place_context_not_event_fix"
   },
   {
-    "id": "camp",
+    "id": "second-march",
     "chapterId": "survival-on-ice",
-    "anchorId": "survival-on-ice",
+    "anchorId": "event-second-march",
     "era": "expedition",
-    "date": "1915-11-21",
-    "precision": "day-range",
+    "date": "1915-12-23",
+    "precision": "day",
     "historicalDateOrRange": {
-      "start": "1915-11-21",
-      "end": "1916-04-09",
-      "precision": "day-range",
+      "start": "1915-12-23",
+      "precision": "day",
       "label": {
-        "en": "21 NOV 1915–9 APR 1916",
-        "zh": "1915年11月21日—1916年4月9日"
+        "zh": "1915年12月23日",
+        "en": "23 DEC 1915"
       }
     },
     "title": {
-      "en": "After the sinking, the ice must hold",
-      "zh": "船已沉没，浮冰仍须撑住"
+      "zh": "再次拖艇前进",
+      "en": "A second hauling attempt"
     },
     "summary": {
-      "en": "They have lived on the ice since abandoning ship on 27 October. This chapter follows the period after the sinking on 21 November: Ocean Camp and Patience Camp, until the boats leave on 9 April.",
-      "zh": "他们自10月27日弃船起便已在冰上生活。本章讲述11月21日沉船之后的阶段：先后在海洋营地与耐心营地等待，直到4月9日离冰上艇。"
+      "zh": "队伍重新拖运两艘小艇；软雪、冰脊和水道使净前进极其有限。",
+      "en": "The party hauls two boats again, but snow, ridges and leads defeat useful progress."
     },
     "locationId": "weddell-sea",
     "locationLabel": {
@@ -504,21 +661,174 @@
       ]
     },
     "currentObjective": {
-      "en": "Wait for a chance to launch the boats",
-      "zh": "等待能够乘小艇离开的机会"
+      "zh": "保存人员、小艇和必要补给",
+      "en": "Preserve people, boats and essential supplies"
     },
     "nextCause": {
-      "en": "When the floe breaks, remaining on it is no longer an option.",
-      "zh": "浮冰开裂后，继续留在冰上已不再安全。"
+      "zh": "人在移动的冰上行走，还要反复搬运重物、越过冰脊和水道。走过的路程不等于向目标净前进的距离。",
+      "en": "The ground was moving too. Heavy loads had to be relayed across ridges and leads. Distance walked was not the same as net progress towards the destination."
     },
     "evidenceType": "Historical record",
     "sourceIds": [
+      "south-text",
       "south",
       "sght"
     ],
     "evidenceNote": {
-      "en": "The displayed interval begins at the sinking, not the establishment of a camp. Ice-camp life began with abandonment on 27 October. No exact camp drift track is published.",
-      "zh": "此时间范围从沉船起算，不是营地建立日期；冰面生活始于10月27日弃船。不发布未经核实的营地漂移轨迹。"
+      "zh": "South第V章支持11月初营地；机构时间表给出11月1日，故公开标签保留“约”，不是精确观测时刻。 章节定位见本章来源面板。",
+      "en": "South chapter V supports early November; institutional chronology gives 1 November. The public label retains circa; this is not an observation time. Chapter locators are in the source panel."
+    },
+    "activeMapRegion": {
+      "center": [
+        -50,
+        -66
+      ],
+      "zoom": 2.7,
+      "global": false
+    },
+    "spatialMeaning": "regional_or_place_context_not_event_fix"
+  },
+  {
+    "id": "patience",
+    "chapterId": "patience-camp",
+    "anchorId": "patience-camp",
+    "era": "expedition",
+    "date": "1915-12-29",
+    "precision": "day",
+    "historicalDateOrRange": {
+      "start": "1915-12-29",
+      "precision": "day",
+      "label": {
+        "zh": "1915年12月29日",
+        "en": "29 DEC 1915"
+      }
+    },
+    "title": {
+      "zh": "建立耐心营地",
+      "en": "Patience Camp"
+    },
+    "summary": {
+      "zh": "停止第二次拖运，等待浮冰接近可航行的水面。",
+      "en": "The second march stops; they wait for access to navigable water."
+    },
+    "locationId": "weddell-sea",
+    "locationLabel": {
+      "en": "Drifting ice in the Weddell Sea",
+      "zh": "威德尔海的漂移浮冰"
+    },
+    "expeditionPhase": "ice-camp",
+    "groupState": {
+      "total": 28,
+      "status": "together",
+      "label": {
+        "en": "28 living on the ice",
+        "zh": "28人在冰面求生"
+      },
+      "branches": [
+        {
+          "id": "party",
+          "count": 28,
+          "label": {
+            "en": "Ice camps",
+            "zh": "冰面营地"
+          },
+          "locationId": "weddell-sea"
+        }
+      ]
+    },
+    "currentObjective": {
+      "zh": "保存人员、小艇和必要补给",
+      "en": "Preserve people, boats and essential supplies"
+    },
+    "nextCause": {
+      "zh": "此前冰区太破碎，不能行军，却又太拥挤，不能安全开艇。涌浪打开海面，也摧毁了营地的基础，迫使他们转入海上。",
+      "en": "The pack had been too broken for a march yet too congested for safe boating. Swell opened water while destroying the platform beneath the camp."
+    },
+    "evidenceType": "Historical record",
+    "sourceIds": [
+      "south-text",
+      "south",
+      "sght"
+    ],
+    "evidenceNote": {
+      "zh": "South第V章支持11月初营地；机构时间表给出11月1日，故公开标签保留“约”，不是精确观测时刻。 章节定位见本章来源面板。",
+      "en": "South chapter V supports early November; institutional chronology gives 1 November. The public label retains circa; this is not an observation time. Chapter locators are in the source panel."
+    },
+    "activeMapRegion": {
+      "center": [
+        -50,
+        -66
+      ],
+      "zoom": 2.7,
+      "global": false
+    },
+    "spatialMeaning": "regional_or_place_context_not_event_fix"
+  },
+  {
+    "id": "floe-break",
+    "chapterId": "patience-camp",
+    "anchorId": "event-floe-break",
+    "era": "expedition",
+    "date": "1916-04-08",
+    "precision": "day",
+    "historicalDateOrRange": {
+      "start": "1916-04-08",
+      "precision": "day",
+      "label": {
+        "zh": "1916年4月8日",
+        "en": "8 APR 1916"
+      }
+    },
+    "title": {
+      "zh": "营地浮冰开裂",
+      "en": "The camp floe cracks"
+    },
+    "summary": {
+      "zh": "涌浪作用下，营地浮冰裂开，小艇被移近帐篷。",
+      "en": "Swell fractures the camp floe; the boats are moved close to the tents."
+    },
+    "locationId": "weddell-sea",
+    "locationLabel": {
+      "en": "Drifting ice in the Weddell Sea",
+      "zh": "威德尔海的漂移浮冰"
+    },
+    "expeditionPhase": "ice-camp",
+    "groupState": {
+      "total": 28,
+      "status": "together",
+      "label": {
+        "en": "28 living on the ice",
+        "zh": "28人在冰面求生"
+      },
+      "branches": [
+        {
+          "id": "party",
+          "count": 28,
+          "label": {
+            "en": "Ice camps",
+            "zh": "冰面营地"
+          },
+          "locationId": "weddell-sea"
+        }
+      ]
+    },
+    "currentObjective": {
+      "zh": "保存人员、小艇和必要补给",
+      "en": "Preserve people, boats and essential supplies"
+    },
+    "nextCause": {
+      "zh": "此前冰区太破碎，不能行军，却又太拥挤，不能安全开艇。涌浪打开海面，也摧毁了营地的基础，迫使他们转入海上。",
+      "en": "The pack had been too broken for a march yet too congested for safe boating. Swell opened water while destroying the platform beneath the camp."
+    },
+    "evidenceType": "Historical record",
+    "sourceIds": [
+      "south-text",
+      "south",
+      "sght"
+    ],
+    "evidenceNote": {
+      "zh": "South第V章支持11月初营地；机构时间表给出11月1日，故公开标签保留“约”，不是精确观测时刻。 章节定位见本章来源面板。",
+      "en": "South chapter V supports early November; institutional chronology gives 1 November. The public label retains circa; this is not an observation time. Chapter locators are in the source panel."
     },
     "activeMapRegion": {
       "center": [
@@ -532,7 +842,7 @@
   },
   {
     "id": "ice-departure",
-    "chapterId": "survival-on-ice",
+    "chapterId": "escape-in-boats",
     "anchorId": "event-ice-departure",
     "era": "expedition",
     "date": "1916-04-09",
@@ -579,30 +889,30 @@
       ]
     },
     "currentObjective": {
-      "en": "Reach land before exposure defeats the party",
-      "zh": "在海上暴露耗尽体力前抵达陆地"
+      "zh": "让三艇与28人安全登岸",
+      "en": "Bring all three boats and twenty-eight people ashore"
     },
     "nextCause": {
-      "en": "Six days at sea bring the boats to Elephant Island.",
-      "zh": "六天后，三艘小艇抵达象岛。"
+      "zh": "它不是理想的救援港，而是在不断变化的风、流、冰与队员体力条件下能够争取到的陆地。先登岸，才有条件重新组织求援。",
+      "en": "It was not a rescue port. It was land they could hope to reach under the changing conditions. Getting ashore would make it possible to reorganise and seek help."
     },
     "evidenceType": "Historical record",
     "sourceIds": [
+      "south-text",
       "south",
       "sght",
       "rgs-timeline"
     ],
     "evidenceNote": {
-      "en": "Published historical account; modern place reference, not a precise ship fix.",
-      "zh": "据历史文献叙述；地名为现代参照，不是精确历史船位。"
+      "zh": "据历史文献叙述；地名为现代参照，不是精确历史船位。 章节定位见本章来源面板。",
+      "en": "Published historical account; modern place reference, not a precise ship fix. Chapter locators are in the source panel."
     },
     "activeMapRegion": {
       "center": [
-        -53,
+        -52,
         -63
       ],
-      "zoom": 3,
-      "global": false
+      "zoom": 3
     },
     "spatialMeaning": "regional_or_place_context_not_event_fix"
   },
@@ -655,21 +965,98 @@
       ]
     },
     "currentObjective": {
-      "en": "Find a way to bring outside help",
-      "zh": "设法把外界的救援带回来"
+      "zh": "让三艇与28人安全登岸",
+      "en": "Bring all three boats and twenty-eight people ashore"
     },
     "nextCause": {
-      "en": "South Georgia has whaling stations. A small party must try to reach them.",
-      "zh": "南乔治亚岛有捕鲸站，一小队人必须尝试前去求援。"
+      "zh": "目的不是再次登上一处无人海岸，而是找到有船的居民点。南乔治亚岛虽远，队伍知道那里有捕鲸站；风流条件也影响这项选择。",
+      "en": "The aim was to find people with ships, not merely another shore. South Georgia was distant but known to have whaling stations; prevailing conditions also shaped the choice."
     },
     "evidenceType": "Historical record",
     "sourceIds": [
+      "south-text",
       "south",
       "rgs-timeline"
     ],
     "evidenceNote": {
-      "en": "Published historical account; modern place reference, not a precise ship fix.",
-      "zh": "据历史文献叙述；地名为现代参照，不是精确历史船位。"
+      "zh": "据历史文献叙述；地名为现代参照，不是精确历史船位。 章节定位见本章来源面板。",
+      "en": "Published historical account; modern place reference, not a precise ship fix. Chapter locators are in the source panel."
+    },
+    "activeMapRegion": {
+      "center": [
+        -55.12,
+        -61.14
+      ],
+      "zoom": 4,
+      "global": false
+    },
+    "spatialMeaning": "regional_or_place_context_not_event_fix"
+  },
+  {
+    "id": "island-relocation",
+    "chapterId": "elephant-island",
+    "anchorId": "event-point-wild",
+    "era": "expedition",
+    "date": "1916-04-17",
+    "precision": "day",
+    "historicalDateOrRange": {
+      "start": "1916-04-17",
+      "precision": "day",
+      "label": {
+        "zh": "1916年4月17日",
+        "en": "17 APR 1916"
+      }
+    },
+    "title": {
+      "zh": "迁往Point Wild",
+      "en": "Move to Point Wild"
+    },
+    "summary": {
+      "zh": "首个海滩不适合久留，队伍转移到新的等待营地。",
+      "en": "The first beach is unsafe for a long stay, so the party relocates."
+    },
+    "locationId": "elephant-island",
+    "locationLabel": {
+      "en": "Elephant Island",
+      "zh": "象岛"
+    },
+    "expeditionPhase": "lifeboats",
+    "groupState": {
+      "total": 28,
+      "status": "together",
+      "label": {
+        "en": "28 on Elephant Island",
+        "zh": "28人抵达象岛"
+      },
+      "branches": [
+        {
+          "id": "party",
+          "count": 28,
+          "label": {
+            "en": "On Elephant Island",
+            "zh": "象岛队伍"
+          },
+          "locationId": "elephant-island"
+        }
+      ]
+    },
+    "currentObjective": {
+      "zh": "让三艇与28人安全登岸",
+      "en": "Bring all three boats and twenty-eight people ashore"
+    },
+    "nextCause": {
+      "zh": "目的不是再次登上一处无人海岸，而是找到有船的居民点。南乔治亚岛虽远，队伍知道那里有捕鲸站；风流条件也影响这项选择。",
+      "en": "The aim was to find people with ships, not merely another shore. South Georgia was distant but known to have whaling stations; prevailing conditions also shaped the choice."
+    },
+    "evidenceType": "Historical record",
+    "sourceIds": [
+      "south-text",
+      "south",
+      "rgs-timeline"
+    ],
+    "evidenceNote": {
+      "zh": "据历史文献叙述；地名为现代参照，不是精确历史船位。 章节定位见本章来源面板。",
+      "en": "Published historical account; modern place reference, not a precise ship fix. Chapter locators are in the source panel."
     },
     "activeMapRegion": {
       "center": [
@@ -739,22 +1126,23 @@
       ]
     },
     "currentObjective": {
-      "en": "Reach people who can organise a rescue",
-      "zh": "找到能够组织救援的人"
+      "zh": "到南乔治亚岛找到外界援助",
+      "en": "Find outside help on South Georgia"
     },
     "nextCause": {
-      "en": "Reaching South Georgia is only the first part: help is on the other side.",
-      "zh": "抵达南乔治亚岛只是第一步，有人居住的捕鲸站还在岛的另一侧。"
+      "zh": "小艇必须在风浪允许时穿过礁石与碎浪，找到能上岸的缺口。海岸不是一道连续的安全码头，延误还会继续消耗饮水。",
+      "en": "A boat needed a gap through reefs and surf in conditions that allowed a landing. The coast was not a continuous harbour, and delay consumed the remaining water."
     },
     "evidenceType": "Historical record",
     "sourceIds": [
+      "south-text",
       "south",
       "sght",
       "rgs-timeline"
     ],
     "evidenceNote": {
-      "en": "Published historical account; modern place reference, not a precise ship fix.",
-      "zh": "据历史文献叙述；地名为现代参照，不是精确历史船位。"
+      "zh": "据历史文献叙述；地名为现代参照，不是精确历史船位。 章节定位见本章来源面板。",
+      "en": "Published historical account; modern place reference, not a precise ship fix. Chapter locators are in the source panel."
     },
     "activeMapRegion": {
       "center": [
@@ -824,22 +1212,23 @@
       ]
     },
     "currentObjective": {
-      "en": "Reach a whaling station on the northern side",
-      "zh": "抵达岛屿北侧的捕鲸站"
+      "zh": "到南乔治亚岛找到外界援助",
+      "en": "Find outside help on South Georgia"
     },
     "nextCause": {
-      "en": "Only three are fit enough to attempt the crossing immediately.",
-      "zh": "只有三人能够继续尝试翻越山区。"
+      "zh": "小艇必须在风浪允许时穿过礁石与碎浪，找到能上岸的缺口。海岸不是一道连续的安全码头，延误还会继续消耗饮水。",
+      "en": "A boat needed a gap through reefs and surf in conditions that allowed a landing. The coast was not a continuous harbour, and delay consumed the remaining water."
     },
     "evidenceType": "Historical record",
     "sourceIds": [
+      "south-text",
       "south",
       "sght",
       "rgs-timeline"
     ],
     "evidenceNote": {
-      "en": "Published historical account; modern place reference, not a precise ship fix.",
-      "zh": "据历史文献叙述；地名为现代参照，不是精确历史船位。"
+      "zh": "据历史文献叙述；地名为现代参照，不是精确历史船位。 章节定位见本章来源面板。",
+      "en": "Published historical account; modern place reference, not a precise ship fix. Chapter locators are in the source panel."
     },
     "activeMapRegion": {
       "center": [
@@ -853,7 +1242,7 @@
   },
   {
     "id": "crossing",
-    "chapterId": "the-impossible-voyage",
+    "chapterId": "across-south-georgia",
     "anchorId": "event-crossing",
     "era": "expedition",
     "date": "1916-05-19/1916-05-20",
@@ -919,22 +1308,23 @@
       ]
     },
     "currentObjective": {
-      "en": "Reach help, then return for the islanders",
-      "zh": "找到外界支援，再返回接走留守者"
+      "zh": "越过山区抵达捕鲸站",
+      "en": "Reach a whaling station across the interior"
     },
     "nextCause": {
-      "en": "Several attempts to return are blocked by ice before Yelcho succeeds.",
-      "zh": "几次返回象岛的尝试都被海冰阻挡，直到Yelcho成功抵达。"
+      "zh": "有人居住的捕鲸站在岛的另一侧。海上绕行风险仍高，三人必须在山地、冰川和陡崖之间找到能够通过的陆上出口。",
+      "en": "The inhabited stations were on the other side. With a coastal voyage still dangerous, three men had to find a way through mountains, glaciers and cliffs."
     },
     "evidenceType": "Historical record",
     "sourceIds": [
+      "south-text",
       "south",
       "sght",
       "rgs-timeline"
     ],
     "evidenceNote": {
-      "en": "Published historical account; modern place reference, not a precise ship fix.",
-      "zh": "据历史文献叙述；地名为现代参照，不是精确历史船位。"
+      "zh": "据历史文献叙述；地名为现代参照，不是精确历史船位。 章节定位见本章来源面板。",
+      "en": "Published historical account; modern place reference, not a precise ship fix. Chapter locators are in the source panel."
     },
     "activeMapRegion": {
       "center": [
@@ -947,8 +1337,95 @@
     "spatialMeaning": "regional_or_place_context_not_event_fix"
   },
   {
+    "id": "rescue-attempts",
+    "chapterId": "the-waiting-party",
+    "anchorId": "the-waiting-party",
+    "era": "expedition",
+    "date": "1916-05-23/1916-08-25",
+    "precision": "day-range",
+    "historicalDateOrRange": {
+      "start": "1916-05-23",
+      "precision": "day-range",
+      "label": {
+        "zh": "1916年5月23日—8月25日",
+        "en": "23 MAY–25 AUG 1916"
+      },
+      "end": "1916-08-25"
+    },
+    "title": {
+      "zh": "三次未能抵达的救援",
+      "en": "Three unsuccessful attempts"
+    },
+    "summary": {
+      "zh": "22人在象岛等待；前三次救援被海冰、天气与船只条件阻挡。",
+      "en": "Twenty-two wait on Elephant Island while ice, weather and vessel limits defeat the first three rescue attempts."
+    },
+    "locationId": "elephant-island",
+    "locationLabel": {
+      "en": "Elephant Island → South Georgia",
+      "zh": "象岛 → 南乔治亚岛"
+    },
+    "expeditionPhase": "rescue",
+    "groupState": {
+      "total": 28,
+      "status": "split",
+      "label": {
+        "zh": "6人已联系外界 · 22人仍在象岛",
+        "en": "6 have reached help · 22 remain on Elephant Island"
+      },
+      "branches": [
+        {
+          "id": "caird",
+          "count": 6,
+          "label": {
+            "zh": "6名渡海者已取得外界联系",
+            "en": "Six sailors connected with outside help"
+          },
+          "locationId": null
+        },
+        {
+          "id": "islanders",
+          "count": 22,
+          "label": {
+            "en": "Waiting with Frank Wild",
+            "zh": "由弗兰克·怀尔德带领留守"
+          },
+          "locationId": "elephant-island"
+        }
+      ]
+    },
+    "currentObjective": {
+      "zh": "使救援船抵达象岛",
+      "en": "Reach Elephant Island with a rescue vessel"
+    },
+    "nextCause": {
+      "zh": "找到有人居住的地方，只解决了联系问题。救援船仍要穿过会变化的海冰和风浪，前三次尝试没有抵达营地。",
+      "en": "Contact solved only one problem. A rescue vessel still had to pass changing ice and weather. The first three attempts did not reach the camp."
+    },
+    "evidenceType": "Historical record",
+    "sourceIds": [
+      "south-text",
+      "south",
+      "sght",
+      "rgs-timeline"
+    ],
+    "evidenceNote": {
+      "zh": "据历史文献叙述；地名为现代参照，不是精确历史船位。 章节定位见本章来源面板。",
+      "en": "Published historical account; modern place reference, not a precise ship fix. Chapter locators are in the source panel."
+    },
+    "activeMapRegion": {
+      "center": [
+        -43,
+        -59
+      ],
+      "zoom": 2.7,
+      "global": false
+    },
+    "spatialMeaning": "regional_or_place_context_not_event_fix"
+  },
+  {
     "id": "rescue",
-    "chapterId": "after-a-century",
+    "chapterId": "the-waiting-party",
     "anchorId": "after-a-century",
     "era": "expedition",
     "date": "1916-08-30",
@@ -966,8 +1443,8 @@
       "zh": "象岛留守者获救"
     },
     "summary": {
-      "en": "Luis Pardo commands Yelcho, carrying Shackleton back to Elephant Island. All twenty-two waiting men are rescued; all twenty-eight of the Endurance party survive.",
-      "zh": "帕尔多指挥Yelcho载着沙克尔顿返回象岛，22名留守者全部获救，坚忍号队伍28人全部生还。"
+      "zh": "Yelcho在Luis Pardo指挥下抵达象岛，22名留守者获救；此前脱险的6名渡海者加上他们，坚忍号28人全部生还。",
+      "en": "Yelcho, commanded by Luis Pardo, rescues the twenty-two islanders. Together with the six already safe, all twenty-eight of the Endurance party survive."
     },
     "locationId": "elephant-island",
     "locationLabel": {
@@ -990,7 +1467,7 @@
             "en": "Rescued from Elephant Island",
             "zh": "象岛留守者获救"
           },
-          "locationId": "elephant-island"
+          "locationId": null
         },
         {
           "id": "caird",
@@ -1004,22 +1481,23 @@
       ]
     },
     "currentObjective": {
-      "en": "Bring the waiting party to safety",
-      "zh": "把留守队员接到安全之处"
+      "zh": "使救援船抵达象岛",
+      "en": "Reach Elephant Island with a rescue vessel"
     },
     "nextCause": {
-      "en": "The human rescue story ends in 1916. The ship remains below the sea.",
-      "zh": "人员求生的故事在1916年结束，船却仍留在海底。"
+      "zh": "找到有人居住的地方，只解决了联系问题。救援船仍要穿过会变化的海冰和风浪，前三次尝试没有抵达营地。",
+      "en": "Contact solved only one problem. A rescue vessel still had to pass changing ice and weather. The first three attempts did not reach the camp."
     },
     "evidenceType": "Historical record",
     "sourceIds": [
+      "south-text",
       "south",
       "rgs-timeline",
       "ats-wreck-plan"
     ],
     "evidenceNote": {
-      "en": "Published historical account; modern place reference, not a precise ship fix.",
-      "zh": "据历史文献叙述；地名为现代参照，不是精确历史船位。"
+      "zh": "据历史文献叙述；地名为现代参照，不是精确历史船位。 章节定位见本章来源面板。",
+      "en": "Published historical account; modern place reference, not a precise ship fix. Chapter locators are in the source panel."
     },
     "activeMapRegion": {
       "center": [
@@ -1033,7 +1511,7 @@
   },
   {
     "id": "rediscovery",
-    "chapterId": "after-a-century",
+    "chapterId": "the-waiting-party",
     "anchorId": "epilogue",
     "era": "epilogue",
     "date": "2022-03-05",
@@ -1062,12 +1540,12 @@
     "expeditionPhase": "rediscovery",
     "groupState": null,
     "currentObjective": {
-      "en": "Locate, document and protect the historic wreck",
-      "zh": "寻找、记录并保护历史沉船"
+      "zh": "寻找、记录并保护历史沉船",
+      "en": "Locate, document and protect the historic wreck"
     },
     "nextCause": {
-      "en": "The people returned; the ship was not raised.",
-      "zh": "人们已经归来，沉船没有被打捞。"
+      "zh": "找到有人居住的地方，只解决了联系问题。救援船仍要穿过会变化的海冰和风浪，前三次尝试没有抵达营地。",
+      "en": "Contact solved only one problem. A rescue vessel still had to pass changing ice and weather. The first three attempts did not reach the camp."
     },
     "evidenceType": "Modern Observation",
     "sourceIds": [
@@ -1075,8 +1553,8 @@
       "ats-wreck-plan"
     ],
     "evidenceNote": {
-      "en": "Contemporary discovery report. Modern regional geography, not a precise wreck fix. The 1916 survival story has ended; no live historical party state is assigned to 2022.",
-      "zh": "依据现代发现报告。地图是现代区域参照，不是精确沉船位置。1916年求生故事已经结束，2022年不再分配历史队伍的实时状态。"
+      "zh": "依据现代发现报告。地图是现代区域参照，不是精确沉船位置。1916年求生故事已经结束，2022年不再分配历史队伍的实时状态。 章节定位见本章来源面板。",
+      "en": "Contemporary discovery report. Modern regional geography, not a precise wreck fix. The 1916 survival story has ended; no live historical party state is assigned to 2022. Chapter locators are in the source panel."
     },
     "activeMapRegion": {
       "center": [

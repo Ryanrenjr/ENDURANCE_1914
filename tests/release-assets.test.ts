@@ -12,7 +12,7 @@ test('release terrain and font bytes match provenance manifests and font licence
   assert.deepEqual(terrain.outputs.map(a=>a.projection),['EPSG:3031','EPSG:3857']); assert.match(terrain.authenticity,/not satellite photography, 1915 ice/);
 });
 test('modern visual derivatives preserve credits and historical regional uncertainty is never upgraded to global clearance',()=>{
-  assert.equal(photos.length,3);
-  for(const photo of photos){assert.match(photo.license,/CC BY-SA 2.0/); assert.ok(photo.title); assert.ok(photo.originalSha256); for(const output of photo.outputs) assert.equal(createHash('sha256').update(readFileSync(output.file)).digest('hex'),output.sha256);}
+  assert.equal(photos.length,5);
+  for(const photo of photos){assert.equal(photo.licenseUrl.replace(/\/$/,''),photo.id==='modern-southern-ocean'?'https://creativecommons.org/licenses/by/3.0':'https://creativecommons.org/licenses/by-sa/2.0'); assert.ok(photo.title); assert.ok(photo.originalSha256); for(const output of photo.outputs) assert.equal(createHash('sha256').update(readFileSync(output.file)).digest('hex'),output.sha256);}
   const historical=rights.assets.filter(a=>a.historical);assert.equal(historical.length,6);assert.ok(historical.every(a=>a.globalClearance===false&&a.publicationClearance==='regional-evidence-only'));
 });

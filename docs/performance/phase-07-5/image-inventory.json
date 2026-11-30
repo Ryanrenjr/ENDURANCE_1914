@@ -1,0 +1,108 @@
+{
+  "normalLocalNetwork": true,
+  "observed": [
+    {
+      "page": "/zh/",
+      "src": "http://127.0.0.1:3100/images/cinematic/iceberg-1600.webp",
+      "naturalWidth": 1280,
+      "naturalHeight": 853,
+      "width": 1280,
+      "height": 853.59375,
+      "opacity": "1",
+      "loaded": true
+    },
+    {
+      "page": "/zh/",
+      "src": "http://127.0.0.1:3100/images/satellite/weddell-radar-1000.webp",
+      "naturalWidth": 767,
+      "naturalHeight": 314,
+      "width": 320,
+      "height": 131.1875,
+      "opacity": "1",
+      "loaded": true
+    },
+    {
+      "page": "/zh/story/",
+      "src": "http://127.0.0.1:3100/images/release/pack-ice-800.webp",
+      "naturalWidth": 768,
+      "naturalHeight": 432,
+      "width": 568.265625,
+      "height": 319.640625,
+      "opacity": "1",
+      "loaded": true
+    },
+    {
+      "page": "/zh/story/",
+      "src": "http://127.0.0.1:3100/images/release/elephant-800.webp",
+      "naturalWidth": 768,
+      "naturalHeight": 511,
+      "width": 568.265625,
+      "height": 378.59375,
+      "opacity": "1",
+      "loaded": true
+    },
+    {
+      "page": "/zh/story/",
+      "src": "http://127.0.0.1:3100/images/release/south-georgia-800.webp",
+      "naturalWidth": 768,
+      "naturalHeight": 511,
+      "width": 568.265625,
+      "height": 378.59375,
+      "opacity": "1",
+      "loaded": true
+    },
+    {
+      "page": "/en/",
+      "src": "http://127.0.0.1:3100/images/cinematic/iceberg-1600.webp",
+      "naturalWidth": 1280,
+      "naturalHeight": 853,
+      "width": 1280,
+      "height": 853.59375,
+      "opacity": "1",
+      "loaded": true
+    },
+    {
+      "page": "/en/",
+      "src": "http://127.0.0.1:3100/images/satellite/weddell-radar-1000.webp",
+      "naturalWidth": 767,
+      "naturalHeight": 314,
+      "width": 320,
+      "height": 131.1875,
+      "opacity": "1",
+      "loaded": true
+    },
+    {
+      "page": "/en/story/",
+      "src": "http://127.0.0.1:3100/images/release/pack-ice-800.webp",
+      "naturalWidth": 768,
+      "naturalHeight": 432,
+      "width": 568.265625,
+      "height": 319.640625,
+      "opacity": "1",
+      "loaded": true
+    },
+    {
+      "page": "/en/story/",
+      "src": "http://127.0.0.1:3100/images/release/elephant-800.webp",
+      "naturalWidth": 768,
+      "naturalHeight": 511,
+      "width": 568.265625,
+      "height": 378.59375,
+      "opacity": "1",
+      "loaded": true
+    },
+    {
+      "page": "/en/story/",
+      "src": "http://127.0.0.1:3100/images/release/south-georgia-800.webp",
+      "naturalWidth": 768,
+      "naturalHeight": 511,
+      "width": 568.265625,
+      "height": 378.59375,
+      "opacity": "1",
+      "loaded": true
+    }
+  ],
+  "rightsHeldRecords": 6,
+  "historyImagesRestored": false,
+  "note": "Visible image elements decoded after scrolling. Failure injection is covered separately; this is not a field-network certification."
+}

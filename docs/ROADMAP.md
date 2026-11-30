@@ -1,5 +1,9 @@
 # Roadmap
 
+当前本地为Final Editorial Polish，保留十二章／独立尾声／共享时钟，无新核心功能，科研暂停、未推送或部署；见[FINAL_EDITORIAL_POLISH.md](FINAL_EDITORIAL_POLISH.md)。下方阶段记录保留。
+
+当前本地工作为 **Phase 07.5 Historical Narrative & Editorial Revision**：十二章原创双语故事与独立2022尾声。部署暂停；本轮修改、截图与录屏仅供本地审阅，未推送、未部署。现有线上Beta不因本地修改自动变化。03C科研保持暂停。验收见 [PHASE_07_5_VALIDATION.md](PHASE_07_5_VALIDATION.md)。下文旧阶段均为沿革。
+
 当前为Phase 07 Public Beta Preparation：首页与交互架构冻结，最终局部修复和发布隔离；见PHASE_07_VALIDATION.md、FINAL_COPYRIGHT_REVIEW.md及根目录PUBLIC_BETA_CHECKLIST.md。下方旧阶段保留为历史记录。
 
 当前主线：Phase 06本地Release Candidate收尾，等待Public Beta审查；不自动进入新阶段。当前交付与发布门槛见PHASE_06_VALIDATION.md，下方旧阶段保留为路线记录。
@@ -53,3 +57,7 @@ Stop after Phase 03B and wait for review. No Phase 03C, Cesium installation, dep
 ## Public Beta · 2026-11-29
 
 已批准并完成Vercel生产发布，入口https://endurance-1914.vercel.app。RC89df97c与部署配置修正e738ed3已推送；网站功能冻结。后续仅收集公众反馈、真机／Safari验收、弱网观察及既有公开Git历史风险的负责人决策，不自动开启下一开发阶段或科研路线。部署结果见PUBLIC_BETA_DEPLOYMENT.md。
+
+## Phase 07.5 · 当前本地修订
+
+Phase07.5已实施十二章本地编辑修订与视觉替代，等待负责人历史内容和双语录屏审阅。后续照片授权、真机与编辑审读为建议；未自动授权下一阶段、部署或推送，03C继续暂停。

@@ -1,6 +1,10 @@
 # ENDURANCE 1914 · 冰封之路
 
-EARTH NOTES / Public Documentary Edition。静态数据驱动的南极交互纪录片，当前版本1.0.0-beta.1 Public Beta已上线：[中文](https://endurance-1914.vercel.app/zh/) / [English](https://endurance-1914.vercel.app/en/)。保留完整公众叙事、现代地形与正式字体、最终局部修复和素材隔离。部署报告见[PUBLIC_BETA_DEPLOYMENT.md](docs/PUBLIC_BETA_DEPLOYMENT.md)。
+**当前本地修订为Final Editorial Polish**：保留十二章，深化五个关键历史章节，新增现代地理解释与两张获许可摄影。未发布、未推送；见[修改与验收](docs/FINAL_EDITORIAL_POLISH.md)及[来源增量](docs/HISTORICAL_SOURCE_INCREMENT.md)。下方07.5为上一轮本地记录。
+
+**本地未发布修订：Phase 07.5。** 十二章中英文历史叙事、独立2022尾声及视觉替代已在本工作区实现；部署暂停，本轮未推送。下方线上Public Beta链接仍是前一轮发布，不包含这些本地修订。请按本地运行方式审阅，见[阶段验收](docs/PHASE_07_5_VALIDATION.md)、[叙事大纲](docs/NARRATIVE_OUTLINE.md)与[实际来源审阅](docs/NARRATIVE_SOURCE_REVIEW.md)。
+
+EARTH NOTES / Public Documentary Edition。静态数据驱动的南极交互纪录片。线上上一版1.0.0-beta.1 Public Beta入口：[中文](https://endurance-1914.vercel.app/zh/) / [English](https://endurance-1914.vercel.app/en/)。该已发布版本的部署报告见[PUBLIC_BETA_DEPLOYMENT.md](docs/PUBLIC_BETA_DEPLOYMENT.md)；当前本地十二章修订尚未发布。
 
 当前验收与发布门槛见[PUBLIC_BETA_CHECKLIST.md](PUBLIC_BETA_CHECKLIST.md)及[PHASE_07_VALIDATION.md](docs/PHASE_07_VALIDATION.md)。六份未确认目标地区转载权利的历史影像改为来源档案外链；其图片不进入网站或宣传文件。生产SITE_URL使用Vercel确认分配的https://endurance-1914.vercel.app；未购买域名。Beta默认noindex，未配置origin的本地构建仍不输出虚构canonical或sitemap URL。
 
@@ -19,7 +23,7 @@ npm.cmd run dev
 
 ## 范围
 
-首页电影入口保持冻结。`/zh/story/`、`/en/story/` 提供八章完整叙事、历史影像来源索引与真实现代摄影、关键事件、章节深链接与分享，以及滚动联动的 OpenLayers 地理镜头。Explore 保留投影与图层操作；Science / Archive / About 提供实际科普、档案来源及方法说明。公众地点与显式示意连接独立存放于 `public/data/narrative/`，不使用未获发布许可的科研坐标，不声称重建历史航迹或 1915 年海冰。
+首页电影入口保持冻结。`/zh/story/`、`/en/story/` 提供十二章原创叙事与独立2022尾声、历史影像来源索引与真实现代摄影、关键事件、章节深链接与分享，以及滚动联动的 OpenLayers 地理镜头。Explore 保留投影与图层操作；Science / Archive / About 提供实际科普、档案来源及方法说明。公众地点与显式示意连接独立存放于 `public/data/narrative/`，不使用未获发布许可的科研坐标，不声称重建历史航迹或 1915 年海冰。
 
 四份正式字体已按SIL OFL 1.1自托管；中文使用当前内容子集，新增文字需重建。许可原文在public/licenses/fonts/，没有外部字体请求。
 
@@ -42,7 +46,7 @@ $env:UV_CACHE_DIR = "$PWD\.tools\uv-cache"
 .\.tools\uv\uv.exe pip sync research/requirements.lock --python .venv/Scripts/python.exe
 ```
 
-请先阅读 AGENTS.md 及 docs/。当前主线为 Phase 07 公众测试版准备；独立科研路线的 03C1/03C2/03C3 按负责人要求暂停，所有已有成果保留。原始研究文件不入 Git、不自动发布为航线。
+请先阅读 AGENTS.md 及 docs/。当前主线为 Phase 07.5 本地历史叙事修订；独立科研路线的 03C1/03C2/03C3 按负责人要求暂停，所有已有成果保留。原始研究文件不入 Git、不自动发布为航线。
 
 ## Phase 05
 

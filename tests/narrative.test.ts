@@ -7,8 +7,8 @@ import places from '../public/data/narrative/locations.json';
 import routes from '../public/data/narrative/narrative-route.json';
 import sources from '../public/data/narrative/sources.json';
 import { useExpeditionStore } from '../src/stores/expedition-store';
-test('eight bilingual chapters have valid public evidence and photo references', () => {
-  assert.equal(chapters.length, 8); assert.equal(new Set(chapters.map(c => c.id)).size, 8);
+test('twelve bilingual chapters have valid public evidence and photo references', () => {
+  assert.equal(chapters.length, 12); assert.equal(new Set(chapters.map(c => c.id)).size, 12);
   for (const c of chapters) {
     assert.ok(c.title.en && c.title.zh && c.paragraphs.en.length >= 3 && c.paragraphs.zh.length >= 3);
     assert.ok(events.some(e => e.id === c.eventId));

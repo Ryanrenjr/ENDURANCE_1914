@@ -1,5 +1,7 @@
 # 来源登记
 
+当前本地为Phase 07.5历史叙事修订，部署暂停、科研暂停。实际读取范围与来源差异见[NARRATIVE_SOURCE_REVIEW.md](NARRATIVE_SOURCE_REVIEW.md)，事件对照见[HISTORICAL_EVENT_REGISTER.md](HISTORICAL_EVENT_REGISTER.md)。下文较早阶段状态作为来源沿革保留，不代表本版已经发布。
+
 当前为Phase 07 Public Beta Preparation：首页与交互架构冻结，最终局部修复和发布隔离；见PHASE_07_VALIDATION.md、FINAL_COPYRIGHT_REVIEW.md及根目录PUBLIC_BETA_CHECKLIST.md。下方旧阶段保留为历史记录。
 
 当前Phase 06素材与地区版权审查见PHASE_06_ASSETS.md；现代地形、摄影／遥感、字体与权利分开登记，不能把source verified解释为全球版权清理。下方早期来源记录保留。
@@ -42,3 +44,6 @@ NASA Blue Marble 2004-07 月合成从官方页面核查并下载为本地地球�
 ## Phase 07 · 没有新增科研数据
 
 公众事件和地名沿用既有来源，未生成历史航迹或1915冰况。新增仅为publication-rights.json使用决定、dependency-licenses.json许可声明与发布门禁。历史图片来源记录保留，但不是本站转载授权。科研原始数据、候选坐标、ETL与执行成果仍在本地；无输出Notebook模板用于可复现代码归档，不代表重启研究。
+# Phase 07.5 editorial addendum
+
+本地十二章修订的实际史料访问范围、版本、日期差异及未读资料，统一记录于[NARRATIVE_SOURCE_REVIEW.md](NARRATIVE_SOURCE_REVIEW.md)；逐事件依据见[HISTORICAL_EVENT_REGISTER.md](HISTORICAL_EVENT_REGISTER.md)。用户指定PG入口本轮503，实际使用Standard Ebooks可访问South文本的相关段落；未声称取得Lansing全文或核对原始日志。新增内容为原创公众叙事，不包含research派生坐标。既有来源及科研许可记录保留如下。

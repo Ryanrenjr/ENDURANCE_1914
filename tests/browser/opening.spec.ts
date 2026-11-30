@@ -9,13 +9,13 @@ test('opening remains usable with delayed images and silent media', async ({ pag
   await expect(page.getByText('Photograph unavailable', { exact: false })).toHaveCount(0);
   await page.emulateMedia({ reducedMotion: 'reduce' });
   await page.locator('#scene-2').scrollIntoViewIfNeeded();
-  await page.getByRole('button', { name: '2 / 1916-05-10', exact: false }).click();
-  await expect(page.locator('.historical-montage h2')).toHaveText('Waiting on Elephant Island.');
-  await expect(page.locator('.historical-montage .scene-copy')).toContainText('1916-05-10');
+  await page.getByRole('button', { name: '2 / Island shelter', exact: false }).click();
+  await expect(page.locator('.historical-montage h2')).toHaveText('Two boats became shelter for twenty-two.');
+  await expect(page.locator('.historical-montage .scene-copy')).toContainText('APR–AUG 1916');
   await expect(page.locator('.crew-photograph')).toHaveCount(0);
   await expect(page.locator('.crew-marks i')).toHaveCount(28);
-  await page.getByRole('button', { name: '1 / 1915', exact: false }).click();
-  await expect(page.locator('.historical-montage')).toContainText('Mitchell Library');
+  await page.getByRole('button', { name: '1 / The ship', exact: false }).click();
+  await expect(page.locator('.historical-montage')).toContainText('Original photographic records');
 });
 test('scroll drives world, Antarctic and Weddell views', async ({ page }) => {
   await page.goto('/en/');

@@ -1,0 +1,1120 @@
+{
+  "scope": "Final Editorial Polish; public historical prose only, no research coordinates",
+  "sourceUrl": "https://standardebooks.org/ebooks/ernest-shackleton/south/text/single-page",
+  "sourceFileSha256": "09689bee3841021af0e8a9ff90714ec646f13bfb42cabac743418cf4465a0723",
+  "locatorConvention": "workingParagraph is 1-based in the local paragraph extract; beginning text and sectionId locate the passage in the published HTML; not a printed page or manuscript identifier",
+  "claims": [
+    {
+      "id": "polish-07-01",
+      "chapterId": "patience-camp",
+      "paragraphIndex": 0,
+      "summary": {
+        "zh": "耐心营地要先把旧营地里的东西取回来。1916年2月2日，怀尔德带队拖着空艇橇返回海洋营地，搬运余下的食物和第三艘艇Stancomb Wills。后来再去时，新水道已切断道路；这条补给线就此关闭。",
+        "en": "At Patience Camp, survival began with retrieving what remained behind. On 2 February 1916, Wild led a party with an empty boat-sledge back to Ocean Camp for the remaining food and the third boat, Stancomb Wills. On a later attempt, newly opened leads stopped the party short. The supply route had closed."
+      },
+      "evidenceType": "Historical record",
+      "consultation": "Read selected passages of the 1919 work in the Standard Ebooks digital edition; not manuscript verification",
+      "locators": [
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-7",
+          "workingParagraph": 8,
+          "locator": "South, Chapter 7, paragraph beginning “The storehouse next the galley had taken on a list of several…”",
+          "paragraphSha256": "593a9b0f252a90e205d053a49daa276a57e757a7c72f2da31759f7e54ef664b0"
+        },
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-7",
+          "workingParagraph": 9,
+          "locator": "South, Chapter 7, paragraph beginning “The next day I sent Macklin and Crean back to make a further…”",
+          "paragraphSha256": "30eb2202be1824a2cb5a7de2b0bb9895e9768cc186b1ff760855cc292924176c"
+        }
+      ]
+    },
+    {
+      "id": "polish-07-02",
+      "chapterId": "patience-camp",
+      "paragraphIndex": 1,
+      "summary": {
+        "zh": "到2月中旬，脂肪已经紧缺，连先前丢弃的海豹头和鳍肢都被挖出，剥取残余脂肪。3月21日盘点时，肉只够约十天，炉灶燃料还撑不到那么久。保留下来的雪橇口粮要尽可能留给离冰后的航行，午间只能分到一块饼干。",
+        "en": "By mid-February, discarded seal heads and flippers were being dug up for their remaining blubber. A stocktake on 21 March found only about ten days of meat; the stove fuel would run out sooner. The sledging reserve was being saved for the journey off the ice. At midday, the ration was a single biscuit."
+      },
+      "evidenceType": "Historical record",
+      "consultation": "Read selected passages of the 1919 work in the Standard Ebooks digital edition; not manuscript verification",
+      "locators": [
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-7",
+          "workingParagraph": 10,
+          "locator": "South, Chapter 7, paragraph beginning “By the middle of February the blubber question was a serious…”",
+          "paragraphSha256": "980f9f3261219cc436912b00c9f08399409fed3c87278ba038b5faa2c8239ae7"
+        },
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-7",
+          "workingParagraph": 19,
+          "locator": "South, Chapter 7, paragraph beginning “Seals and penguins now seemed to studiously avoid us, and on…”",
+          "paragraphSha256": "d0a0f94bf79d70a0031359c5df0c306ebf96589a30ca5642e778e3982bc9ae37"
+        },
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-7",
+          "workingParagraph": 23,
+          "locator": "South, Chapter 7, paragraph beginning “Our stock of forty days’ sledging rations remained practically…”",
+          "paragraphSha256": "9910e9007c2687cac2d30189b5acb2733c9ddb17984b5544e3b63784db3384db"
+        }
+      ]
+    },
+    {
+      "id": "polish-07-03",
+      "chapterId": "patience-camp",
+      "paragraphIndex": 2,
+      "summary": {
+        "zh": "一次，豹海豹爬上浮冰袭击队员，怀尔德闻声赶来将它击毙。队员在剖开它时还找到尚未消化的鱼，便用海豹脂肪煎食。4月5日又捕到两只海豹，配给才稍有增加。每次捕猎同时关系到下一顿肉和能否生火。",
+        "en": "On one occasion a leopard seal climbed onto the floe and attacked a man. Wild ran out and shot it. Undigested fish found inside it were fried in some of its blubber. Two more seals were killed on 5 April, allowing a small increase in rations. Each hunt provided both food and the means to cook it."
+      },
+      "evidenceType": "Historical record",
+      "consultation": "Read selected passages of the 1919 work in the Standard Ebooks digital edition; not manuscript verification",
+      "locators": [
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-7",
+          "workingParagraph": 20,
+          "locator": "South, Chapter 7, paragraph beginning “Our meals were now practically all seal meat, with one biscuit…”",
+          "paragraphSha256": "eb1c2ba708d47f3df89c3b12c938ed5a1977094ec41be5c6cd90540f20e6c61a"
+        },
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-7",
+          "workingParagraph": 21,
+          "locator": "South, Chapter 7, paragraph beginning “On April 5 we killed two seals, and this, with the sea-leopard…”",
+          "paragraphSha256": "e735b1eb62cc9a1536035c7b0efedc37ffdc0d2b6ab1fd240edf69d9b07d3d95"
+        }
+      ]
+    },
+    {
+      "id": "polish-07-04",
+      "chapterId": "patience-camp",
+      "paragraphIndex": 3,
+      "summary": {
+        "zh": "4月8日晚，裂缝出现在James Caird下面，并把另外两艇与帐篷营地隔开；队员在五分钟内把艇移近帐篷。9日，浮冰再次从艇下裂开，裂口穿过沙克尔顿原来的帐篷位置。等到水道重新打开，28人装艇离开：继续留在浮冰上的风险已经大于下海。",
+        "en": "On the evening of 8 April, a crack opened beneath the James Caird, separating the other boats from the tents. Within five minutes, the boats had been moved close to camp. On the 9th, the floe split again, through the site of Shackleton’s tent. When the channels reopened, twenty-eight people loaded the boats and left: the ice was now the greater danger."
+      },
+      "evidenceType": "Historical record",
+      "consultation": "Read selected passages of the 1919 work in the Standard Ebooks digital edition; not manuscript verification",
+      "locators": [
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-8",
+          "workingParagraph": 8,
+          "locator": "South, Chapter 8, paragraph beginning “At 6:30 p.m. a particularly heavy shock went through our floe.…”",
+          "paragraphSha256": "ec613519345ff070640b3f2d3ae01a4cde92e3fab9de3e9b9b4b55d7a633257f"
+        },
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-8",
+          "workingParagraph": 11,
+          "locator": "South, Chapter 8, paragraph beginning “Soon after breakfast the ice closed again. We were standing by,…”",
+          "paragraphSha256": "aff02e9b61503a321a53ef73323ff0fafade8a4c7e2b601ebadfe772b99458c5"
+        },
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-8",
+          "workingParagraph": 12,
+          "locator": "South, Chapter 8, paragraph beginning “The fragments of our floe came together again a little later,…”",
+          "paragraphSha256": "fe1a6bca51b008fa793bf4a51c868ad33fb628156c8055529b739a9e6073551b"
+        }
+      ]
+    },
+    {
+      "id": "polish-08-01",
+      "chapterId": "escape-in-boats",
+      "paragraphIndex": 0,
+      "summary": {
+        "zh": "4月9日，James Caird、Dudley Docker和Stancomb Wills载着28人离开浮冰。沙克尔顿最初希望抵达更偏西的迪塞普申岛：航海资料提到那里有遇难者储备，捕鲸船也可能尚未离开。目标是找到外界留下的补给或船只，而不仅是一片可以站立的土地。",
+        "en": "On 9 April, the James Caird, Dudley Docker and Stancomb Wills left the floe with all twenty-eight people. Shackleton initially aimed for Deception Island, farther west. Sailing directions mentioned stores for shipwrecked mariners, and whalers might still be in its harbour. He was seeking supplies or a ship, not simply somewhere to stand."
+      },
+      "evidenceType": "Historical record",
+      "consultation": "Read selected passages of the 1919 work in the Standard Ebooks digital edition; not manuscript verification",
+      "locators": [
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-8",
+          "workingParagraph": 4,
+          "locator": "South, Chapter 8, paragraph beginning “A little later, after reviewing the whole situation in the light…”",
+          "paragraphSha256": "58b9ca03a9f0a11b3cab976cc30b364ee537ae2fca146b5f7bcb38d594d2ca23"
+        },
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-8",
+          "workingParagraph": 9,
+          "locator": "South, Chapter 8, paragraph beginning “The following day was Sunday (April 9), but it proved no day of…”",
+          "paragraphSha256": "7134527416808a1a2943ad5a6e11c28ade1dbab6c82a628c27e7d9c186d6a1b9"
+        },
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-8",
+          "workingParagraph": 10,
+          "locator": "South, Chapter 8, paragraph beginning “I had decided to take the James Caird myself, with Wild and…”",
+          "paragraphSha256": "3b5408c9cc0cda39805d7c94be45ae006db7d620313f987ba32da6e60263cc03"
+        }
+      ]
+    },
+    {
+      "id": "polish-08-02",
+      "chapterId": "escape-in-boats",
+      "paragraphIndex": 1,
+      "summary": {
+        "zh": "第一晚，他们把艇拖上另一块浮冰扎营。接近午夜，冰从帐篷下面裂开，霍尔尼斯连同睡袋落入水中；沙克尔顿把他拉了上来。营地又被分成两部分，队员拉艇过裂口，怀尔德再派小艇接走落在另一侧的沙克尔顿。那一夜，没有人再睡。",
+        "en": "That first evening, they hauled out on another floe. Near midnight it split beneath a tent. Holness fell into the water inside his sleeping-bag; Shackleton pulled him out. The camp separated again. The men hauled a boat across the opening, and Wild sent another to collect Shackleton from the far side. Nobody slept again that night."
+      },
+      "evidenceType": "Historical record",
+      "consultation": "Read selected passages of the 1919 work in the Standard Ebooks digital edition; not manuscript verification",
+      "locators": [
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-8",
+          "workingParagraph": 14,
+          "locator": "South, Chapter 8, paragraph beginning “We pulled hard for an hour to windward of the berg that lay in…”",
+          "paragraphSha256": "013e4a9431cab256236e228810d5e4eb05415f8c3cf40b4ca3c8012317aa7030"
+        },
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-8",
+          "workingParagraph": 15,
+          "locator": "South, Chapter 8, paragraph beginning “Some intangible feeling of uneasiness made me leave my tent…”",
+          "paragraphSha256": "b97be424f8dfa25cfbb26ce6c5cec711e0eaf3ba73e7b1ee8b179cc37218afed"
+        },
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-8",
+          "workingParagraph": 16,
+          "locator": "South, Chapter 8, paragraph beginning ““There are two in the water,” somebody answered. The crack had…”",
+          "paragraphSha256": "a0a06147b8e6a80a7714d16607f26527e49814242fe7c15eb1e85089701cda83"
+        },
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-8",
+          "workingParagraph": 17,
+          "locator": "South, Chapter 8, paragraph beginning “We were now on a piece of flat ice about 200 ft. long and 100…”",
+          "paragraphSha256": "208d1491e478c4f9e525e36e67896dc23990a6c60796b0945ee14c82b9b2690d"
+        }
+      ]
+    },
+    {
+      "id": "polish-08-03",
+      "chapterId": "escape-in-boats",
+      "paragraphIndex": 2,
+      "summary": {
+        "zh": "4月12日，沃斯利扶着Dudley Docker的桅杆取得太阳观测。结果表明，几天向西的划行并未带来预想的进展：他们反而退到了离冰位置以东。迪塞普申岛已难以企及。沙克尔顿与沃斯利、怀尔德商议后，一度把目标改为南极半岛上的希望湾。",
+        "en": "On 12 April, Worsley braced himself against the Dudley Docker’s mast to observe the sun. The result overturned their hopes: despite rowing west, they had drifted east of their departure position. Deception Island was slipping beyond reach. After consulting Worsley and Wild, Shackleton briefly turned towards Hope Bay on the Antarctic Peninsula."
+      },
+      "evidenceType": "Historical record",
+      "consultation": "Read selected passages of the 1919 work in the Standard Ebooks digital edition; not manuscript verification",
+      "locators": [
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-8",
+          "workingParagraph": 22,
+          "locator": "South, Chapter 8, paragraph beginning “Early in the morning of April 12 the weather improved and the…”",
+          "paragraphSha256": "66241164dc200450776601cdac040445f79b718930a742e9f541774eaa680820"
+        },
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-8",
+          "workingParagraph": 23,
+          "locator": "South, Chapter 8, paragraph beginning “We had been making westward with oars and sails since April 9,…”",
+          "paragraphSha256": "1401cae8fd74178eec547e80f31e426757f060cc9d2a825279c46db4e3517ffd"
+        },
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-8",
+          "workingParagraph": 24,
+          "locator": "South, Chapter 8, paragraph beginning “The question of our course now demanded further consideration.…”",
+          "paragraphSha256": "6fdcfaafa9c0c64c6b93ece642a906e2345a2de19b4f3ef53afecafc35117a05"
+        }
+      ]
+    },
+    {
+      "id": "polish-08-04",
+      "chapterId": "escape-in-boats",
+      "paragraphIndex": 3,
+      "summary": {
+        "zh": "13日，希望湾方向的海冰在夜间合拢，而风转为有利于前往象岛。队员也已越来越虚弱，必须尽快登岸。三艇于是转向象岛；出冰后艇身上的喷溅结冰都要清除，以免艇越来越重。航向随着风、流和可通行的水面改变。",
+        "en": "By the 13th, ice had closed the approach to Hope Bay overnight and the wind favoured Elephant Island. The men were weakening; a landing could not wait. The three boats turned towards the island. Freezing spray accumulated on their hulls and gear and had to be chipped away. Wind, current and the remaining channels determined the course."
+      },
+      "evidenceType": "Historical record",
+      "consultation": "Read selected passages of the 1919 work in the Standard Ebooks digital edition; not manuscript verification",
+      "locators": [
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-8",
+          "workingParagraph": 26,
+          "locator": "South, Chapter 8, paragraph beginning “The dawn of April 13 came clear and bright, with occasional…”",
+          "paragraphSha256": "4ef2d1be92cf6c37a858f6cedd6cf7a485928b1852ea68e20503d288c50ec7ba"
+        },
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-8",
+          "workingParagraph": 27,
+          "locator": "South, Chapter 8, paragraph beginning “We ran before the wind through the loose pack, a man in the bow…”",
+          "paragraphSha256": "270a5ba7481cbe86b30e4614ed1d15f02de2311126b2617bbc0d43a38ba8b391"
+        },
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-8",
+          "workingParagraph": 30,
+          "locator": "South, Chapter 8, paragraph beginning “At last daylight came, and with the dawn the weather cleared and…”",
+          "paragraphSha256": "73952dabfdd31d7a7dfe5170501983a8368ff8182377bb6c8d41992396b78914"
+        }
+      ]
+    },
+    {
+      "id": "polish-08-05",
+      "chapterId": "escape-in-boats",
+      "paragraphIndex": 4,
+      "summary": {
+        "zh": "离开浮冰区太突然，他们来不及装上足够的冰来融水。Dudley Docker仅存的一块冰被分给全队，吮冰略解口渴，却让人更冷。衣服不断被盐水打湿；夜里看不清浮冰，也不敢靠猛划取暖。睡眠被值守、寒冷和防止艇只相撞的工作反复打断。",
+        "en": "They emerged from the pack too abruptly to collect enough ice for drinking water. The Dudley Docker’s remaining lump was shared among them. Sucking it eased thirst but chilled their bodies. Salt water soaked their clothes. In the darkness they could not row hard for warmth without risking a collision. Cold, watchkeeping and the need to keep the boats together repeatedly defeated sleep."
+      },
+      "evidenceType": "Historical record",
+      "consultation": "Read selected passages of the 1919 work in the Standard Ebooks digital edition; not manuscript verification",
+      "locators": [
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-8",
+          "workingParagraph": 21,
+          "locator": "South, Chapter 8, paragraph beginning “At dusk we made fast to a heavy floe, each boat having its…”",
+          "paragraphSha256": "3abd5a1064c1c8ac0aea09c3aecd107c3608d8df11d740dc2e98e991fd640a4b"
+        },
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-8",
+          "workingParagraph": 25,
+          "locator": "South, Chapter 8, paragraph beginning “The boats were bumping so heavily that I had to slack away the…”",
+          "paragraphSha256": "a2e61a6e54a40b1e6c6445f50ded730dc6f3613f65d1fdf882a33632b1adcf8b"
+        },
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-8",
+          "workingParagraph": 29,
+          "locator": "South, Chapter 8, paragraph beginning “During the afternoon we had to take a second reef in the sails,…”",
+          "paragraphSha256": "9ae84943e2e16a8196a3c56dac28a390490b1ecdf17d53145220245652e7a78b"
+        }
+      ]
+    },
+    {
+      "id": "polish-08-06",
+      "chapterId": "escape-in-boats",
+      "paragraphIndex": 5,
+      "summary": {
+        "zh": "最后一夜，沙克尔顿把手放在拖着Stancomb Wills的缆绳上，以便及时知道后艇是否脱开。15日，三艇终于让全部28人登上象岛。要先卸下物资、减轻载重，较重的James Caird才能过礁靠岸；上岸后还得涉过冰冷海水，把补给搬到潮线以上。",
+        "en": "On the final night, Shackleton kept a hand on the painter towing the Stancomb Wills, ready to feel if she broke away. All twenty-eight landed on Elephant Island on the 15th. Stores first had to be transferred out of the heavier James Caird before she could pass the reef. Ashore, exhausted men waded back into icy water to lift the supplies above the tide."
+      },
+      "evidenceType": "Historical record",
+      "consultation": "Read selected passages of the 1919 work in the Standard Ebooks digital edition; not manuscript verification",
+      "locators": [
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-8",
+          "workingParagraph": 33,
+          "locator": "South, Chapter 8, paragraph beginning “We were making up for the southeast side of Elephant Island, the…”",
+          "paragraphSha256": "e3fdbc5738abe4b27180b123197d94708794252a49c4a801d88150fccacab970"
+        },
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-8",
+          "workingParagraph": 38,
+          "locator": "South, Chapter 8, paragraph beginning “Rowing carefully and avoiding the blind rollers which showed…”",
+          "paragraphSha256": "89402e788601e4f3a55339ad301891eff13a24475587dc04cc80780bbc19b518"
+        },
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-8",
+          "workingParagraph": 39,
+          "locator": "South, Chapter 8, paragraph beginning “Soon half a dozen of us had the stores ashore. Our strength was…”",
+          "paragraphSha256": "67979690a626e577a8f5bbeec694d5be9d6339f43b9a659079507fde9355252b"
+        }
+      ]
+    },
+    {
+      "id": "polish-10-01",
+      "chapterId": "the-impossible-voyage",
+      "paragraphIndex": 0,
+      "summary": {
+        "zh": "出发前，木匠麦克尼什用Stancomb Wills的桅杆加固James Caird，又把橇条和箱盖拼成支撑帆布的框架。木料不够做真正的甲板；冻硬的帆布要先在脂肪炉旁逐段烤软，才能裁缝、钉牢。这个遮盖无法完全挡水，却让艇内保留了做热食的可能。",
+        "en": "Before departure, carpenter Harry McNish used the Stancomb Wills’s mast to strengthen the James Caird. Sledge-runners and box-lids supported a canvas cover. There was too little timber for a proper deck; frozen canvas had to be thawed, section by section, beside the blubber-stove before it could be sewn and fixed. The cover leaked, but made cooking possible."
+      },
+      "evidenceType": "Historical record",
+      "consultation": "Read selected passages of the 1919 work in the Standard Ebooks digital edition; not manuscript verification",
+      "locators": [
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-9",
+          "workingParagraph": 7,
+          "locator": "South, Chapter 9, paragraph beginning “There was a lull in the bad weather on April 21, and the…”",
+          "paragraphSha256": "aec2cd184bcd5996e953ebac3b16de3a1840e70c6da44128fd6f9f307144bdd9"
+        },
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-9",
+          "workingParagraph": 18,
+          "locator": "South, Chapter 9, paragraph beginning “I had all sails set, and the James Caird quickly dipped the…”",
+          "paragraphSha256": "fcb27a4b68e5d03e77a2fea043267e9d6922bb8af3649a60ce3fbc4d535dff7e"
+        }
+      ]
+    },
+    {
+      "id": "polish-10-02",
+      "chapterId": "the-impossible-voyage",
+      "paragraphIndex": 1,
+      "summary": {
+        "zh": "4月24日，沙克尔顿、沃斯利、克里恩、麦克尼什、文森特和麦卡锡启航，22人留给怀尔德带领。艇上装了计划供六人使用一个月的食物、两桶淡水和一批冰；沙袋与石块充作压舱。转运时一只水桶撞破，混进海水，后来成了严重的饮水问题。",
+        "en": "On 24 April, Shackleton, Frank Worsley, Tom Crean, McNish, John Vincent and Timothy McCarthy sailed, leaving twenty-two under Wild. They carried food intended to last six men a month, two water-casks and some ice, with sandbags and stones for ballast. One cask was damaged during loading and admitted seawater. The consequences would emerge later."
+      },
+      "evidenceType": "Historical record",
+      "consultation": "Read selected passages of the 1919 work in the Standard Ebooks digital edition; not manuscript verification",
+      "locators": [
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-9",
+          "workingParagraph": 9,
+          "locator": "South, Chapter 9, paragraph beginning “The weather was fine on April 23, and we hurried forward our…”",
+          "paragraphSha256": "3b80281b765156b968277ccf5b3684da1df2ed268e028c4c6dc410ef42d42a42"
+        },
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-9",
+          "workingParagraph": 11,
+          "locator": "South, Chapter 9, paragraph beginning “Our last night on the solid ground of Elephant Island was cold…”",
+          "paragraphSha256": "be128f4f9ab63b59aa222d4824a7349abb09bf17ccbfd42c42b9a5daaa22e39e"
+        },
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-9",
+          "workingParagraph": 12,
+          "locator": "South, Chapter 9, paragraph beginning “The stores taken in the James Caird, which would last six men…”",
+          "paragraphSha256": "37de70d48f19abe84c3d626c1bc3db89b3952109abbd0f46fd006967a4e3249d"
+        },
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-9",
+          "workingParagraph": 16,
+          "locator": "South, Chapter 9, paragraph beginning “The James Caird was soon clear of the breakers. We used all the…”",
+          "paragraphSha256": "3b3b1f675183c9257260b3fa872f8e31ee5e4937f2eaa734b47737b593dbfbd7"
+        },
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-9",
+          "workingParagraph": 17,
+          "locator": "South, Chapter 9, paragraph beginning “By midday the James Caird was ready for the voyage. Vincent and…”",
+          "paragraphSha256": "87acd15185aac0a5afa6703b2629805c0b1c77c0d597606db4c534f42baeb1eb"
+        }
+      ]
+    },
+    {
+      "id": "polish-10-03",
+      "chapterId": "the-impossible-voyage",
+      "paragraphIndex": 2,
+      "summary": {
+        "zh": "每班三人，四小时轮换：一人操舵，一人照管帆索，一人排水。交班也要按次序在横座板下爬行，以免挤撞并破坏艇的平衡。想做一顿热食，需要三个人配合，分别稳住炉具、照看炊锅；艇一颠簸，锅就得移开，防止热食泼尽。",
+        "en": "Three men formed a watch, working four hours on and four off: one steered, one tended the sail and one bailed. Changing places meant crawling beneath the thwarts in an ordered sequence, mindful of the boat’s trim. Cooking took three men to steady the stove and guard the pot, lifting it clear when the motion threatened to spill the meal."
+      },
+      "evidenceType": "Historical record",
+      "consultation": "Read selected passages of the 1919 work in the Standard Ebooks digital edition; not manuscript verification",
+      "locators": [
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-9",
+          "workingParagraph": 18,
+          "locator": "South, Chapter 9, paragraph beginning “I had all sails set, and the James Caird quickly dipped the…”",
+          "paragraphSha256": "fcb27a4b68e5d03e77a2fea043267e9d6922bb8af3649a60ce3fbc4d535dff7e"
+        },
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-9",
+          "workingParagraph": 22,
+          "locator": "South, Chapter 9, paragraph beginning “The difficulty of movement in the boat would have had its…”",
+          "paragraphSha256": "dd2d850f0132e5c8d6a0fcb7da2388e10511caa1854d9efc9162c9b660879cc6"
+        }
+      ]
+    },
+    {
+      "id": "polish-10-04",
+      "chapterId": "the-impossible-voyage",
+      "paragraphIndex": 3,
+      "summary": {
+        "zh": "休息的人只能挤在湿睡袋与压舱石之间，睡袋脱下的毛还会堵住抽水泵。风浪拉松了帆布下的木框，水从各处渗入。结冰过重时，他们丢掉冻硬的备用桨和两只湿睡袋，再一点点清掉艇上的冰，才让艇重新轻一些。",
+        "en": "Off watch, they lay among wet sleeping-bags and ballast. Shed hairs clogged the pump. Waves loosened the makeshift decking and water trickled through the canvas. When accumulated ice weighed the boat down, they discarded frozen spare oars and two sodden sleeping-bags, then chipped away ice to restore some buoyancy."
+      },
+      "evidenceType": "Historical record",
+      "consultation": "Read selected passages of the 1919 work in the Standard Ebooks digital edition; not manuscript verification",
+      "locators": [
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-9",
+          "workingParagraph": 21,
+          "locator": "South, Chapter 9, paragraph beginning “The wind came up strong and worked into a gale from the…”",
+          "paragraphSha256": "8eaefff5e531dd191e40c82a37085fd77e65146621d142845dbd130164896096"
+        },
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-9",
+          "workingParagraph": 23,
+          "locator": "South, Chapter 9, paragraph beginning “While a new watch was shivering in the wind and spray, the men…”",
+          "paragraphSha256": "b2a7413e25367b22b98215e8e3e41212640441ef1e1c5218455a9c3fe420f086"
+        },
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-9",
+          "workingParagraph": 26,
+          "locator": "South, Chapter 9, paragraph beginning “When daylight came on the morning of the sixth day out we saw…”",
+          "paragraphSha256": "51abcb62389488b572cc0096c83d4240726b94efffb326767ae5bbdfcbf2ea64"
+        }
+      ]
+    },
+    {
+      "id": "polish-10-05",
+      "chapterId": "the-impossible-voyage",
+      "paragraphIndex": 4,
+      "summary": {
+        "zh": "沃斯利趁云隙观测太阳，再把观测与航向、时间和航位推算结合。5月5日晚，一道巨浪被沙克尔顿误看成天边转晴，随后砸下来，使艇内积了大量海水。他们用手边容器不停排水，直到小艇重新浮稳；做出热饮已是后半夜。",
+        "en": "Worsley observed the sun when clouds allowed, combining those sights with course, time and dead reckoning. On the night of 5 May, Shackleton mistook the crest of a huge wave for clearing sky. It broke over them and left the boat heavily flooded. They bailed with every available container until she floated freely again. Hot drinks were not possible until the early hours."
+      },
+      "evidenceType": "Historical record",
+      "consultation": "Read selected passages of the 1919 work in the Standard Ebooks digital edition; not manuscript verification",
+      "locators": [
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-9",
+          "workingParagraph": 32,
+          "locator": "South, Chapter 9, paragraph beginning “On the tenth night Worsley could not straighten his body after…”",
+          "paragraphSha256": "059bfb0e5cf549a9fac6622801f2167e2ecd47a09cd003b7361b4cf475ddf791"
+        },
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-9",
+          "workingParagraph": 33,
+          "locator": "South, Chapter 9, paragraph beginning “The conditions in the boat, uncomfortable before, had been made…”",
+          "paragraphSha256": "e3f0764545a780aab12d47bc20c718b9d660bdaa5a3c295398f542cca6b59f7a"
+        },
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-9",
+          "workingParagraph": 34,
+          "locator": "South, Chapter 9, paragraph beginning “The weather was better on the following day (May 6), and we got…”",
+          "paragraphSha256": "b6f987edd5de836596e167054b44f537d5a5924ad4d3cab604624bbaf47d0551"
+        }
+      ]
+    },
+    {
+      "id": "polish-10-06",
+      "chapterId": "the-impossible-voyage",
+      "paragraphIndex": 5,
+      "summary": {
+        "zh": "5月6日，淡水配给减至每人每天半品脱。他们已经开始喝到受海水污染的那桶水，又不敢提前用掉次日的份额。8日，麦卡锡先看见南乔治亚岛的黑色山崖；可礁石、陡岸和把艇推向岸边的风暴，使看见陆地仍不能立即登陆。",
+        "en": "On 6 May, the water allowance fell to half a pint per person per day. They were using the brackish cask and could not safely borrow from tomorrow’s ration. McCarthy sighted South Georgia’s black cliffs on the 8th. Reefs, sheer shores and a storm driving them towards the coast still prevented a landing."
+      },
+      "evidenceType": "Historical record",
+      "consultation": "Read selected passages of the 1919 work in the Standard Ebooks digital edition; not manuscript verification",
+      "locators": [
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-9",
+          "workingParagraph": 34,
+          "locator": "South, Chapter 9, paragraph beginning “The weather was better on the following day (May 6), and we got…”",
+          "paragraphSha256": "b6f987edd5de836596e167054b44f537d5a5924ad4d3cab604624bbaf47d0551"
+        },
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-9",
+          "workingParagraph": 35,
+          "locator": "South, Chapter 9, paragraph beginning “We stood in towards the shore to look for a landing-place, and…”",
+          "paragraphSha256": "dbcd8f27bd509a15d02e8e8dd570c6526288a479505b3f9bcaf8d092d4d6e052"
+        }
+      ]
+    },
+    {
+      "id": "polish-10-07",
+      "chapterId": "the-impossible-voyage",
+      "paragraphIndex": 6,
+      "summary": {
+        "zh": "5月10日，James Caird终于在哈康国王湾（King Haakon Bay）入口附近的小海湾上岸。六人找到溪水，补水和休整才成为现实。但捕鲸站在岛的另一侧：靠岸解决了眼前的饥渴，尚未让象岛上的22人获得援助。",
+        "en": "On 10 May the James Caird reached a small cove near the entrance to King Haakon Bay. The six found running water and could begin to recover. But the whaling stations lay across the island. A landing had answered their immediate thirst; it had not yet brought help to the twenty-two on Elephant Island."
+      },
+      "evidenceType": "Historical record",
+      "consultation": "Read selected passages of the 1919 work in the Standard Ebooks digital edition; not manuscript verification",
+      "locators": [
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-9",
+          "workingParagraph": 36,
+          "locator": "South, Chapter 9, paragraph beginning “We stood off shore again, tired almost to the point of apathy.…”",
+          "paragraphSha256": "7e1b8314cf38e82fa99be958ff28afee2f9614c8db460ee007f231465b73c0b4"
+        },
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-9",
+          "workingParagraph": 43,
+          "locator": "South, Chapter 9, paragraph beginning “The final stage of the journey had still to be attempted. I…”",
+          "paragraphSha256": "2cc5116341a55a911a19c74c84abf4a9c2c3bccac9c5f7a143304886d964f6fc"
+        }
+      ]
+    },
+    {
+      "id": "polish-11-01",
+      "chapterId": "across-south-georgia",
+      "paragraphIndex": 0,
+      "summary": {
+        "zh": "5月15日，六人把James Caird驶到哈康国王湾更深处，在北岸倒扣小艇，搭起临时住处。南乔治亚岛的南岸与有捕鲸站的北岸，被山脊、雪原和冰川隔开。麦克尼什和文森特还很虚弱，再冒险乘艇绕岛并非稳妥的选择。",
+        "en": "On 15 May the six sailed the James Caird farther into King Haakon Bay and made shelter beneath the overturned boat on its northern shore. Ridges, snowfields and glaciers separated this southern coast from the whaling stations on the northern coast. McNish and Vincent were weak; another exposed passage around the island was too great a risk."
+      },
+      "evidenceType": "Historical record",
+      "consultation": "Read selected passages of the 1919 work in the Standard Ebooks digital edition; not manuscript verification",
+      "locators": [
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-9",
+          "workingParagraph": 43,
+          "locator": "South, Chapter 9, paragraph beginning “The final stage of the journey had still to be attempted. I…”",
+          "paragraphSha256": "2cc5116341a55a911a19c74c84abf4a9c2c3bccac9c5f7a143304886d964f6fc"
+        },
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-9",
+          "workingParagraph": 49,
+          "locator": "South, Chapter 9, paragraph beginning “May 15 was a great day. We made our hoosh at 7:30 a.m. Then we…”",
+          "paragraphSha256": "f5ecba9742441ecc54e58dd27d66f6eb1c36c7020dc86e67f93af2132ef84cda"
+        }
+      ]
+    },
+    {
+      "id": "polish-11-02",
+      "chapterId": "across-south-georgia",
+      "paragraphIndex": 1,
+      "summary": {
+        "zh": "5月18日试运装备后，他们放弃了笨重雪橇，也留下睡袋，改带三天食物、炉具、木工锛和绳索。麦克尼什把艇上的螺钉旋进靴底，帮助抓住冰面。19日凌晨，沙克尔顿、沃斯利和克里恩出发，麦克尼什、文森特和麦卡锡留守营地。",
+        "en": "After trying their equipment on 18 May, they abandoned the cumbersome sledge and left the sleeping-bags behind. They would carry three days’ food, a stove, a carpenter’s adze and a rope. McNish screwed fastenings from the boat into their boot soles for grip. Before dawn on the 19th, Shackleton, Worsley and Crean set off; McNish, Vincent and McCarthy stayed at camp."
+      },
+      "evidenceType": "Historical record",
+      "consultation": "Read selected passages of the 1919 work in the Standard Ebooks digital edition; not manuscript verification",
+      "locators": [
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-9",
+          "workingParagraph": 53,
+          "locator": "South, Chapter 9, paragraph beginning “We overhauled our gear on Thursday, May 18; and hauled our…”",
+          "paragraphSha256": "ed7defafb634af00b2f1a8ec0850152d878299679968bd024475089784f8b121"
+        },
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-9",
+          "workingParagraph": 55,
+          "locator": "South, Chapter 9, paragraph beginning “We turned out at 2 a.m. on the Friday morning and had our hoosh…”",
+          "paragraphSha256": "78652738517e4b45a3e18afe49e647f338332f086fc341f5ee8962f4697fccf1"
+        }
+      ]
+    },
+    {
+      "id": "polish-11-03",
+      "chapterId": "across-south-georgia",
+      "paragraphIndex": 2,
+      "summary": {
+        "zh": "他们登上第一道山脊，才发现另一侧是无法下去的绝壁，只得退回、重新找路。白天的日照使雪松软，雾又从山谷升上来。夜里，没有帐篷和睡袋可供扎营；三人最终从一段雪坡滑到较低处，避开了逐渐笼住高处的雾。",
+        "en": "Their first ridge ended in an impassable precipice. They had to retreat and find another way. Sun softened the snow; fog rose through the valleys. Without tent or sleeping-bags, they could not simply camp high on the mountains. Eventually they slid down a snow-slope to lower ground as mist closed over the ridge behind them."
+      },
+      "evidenceType": "Historical record",
+      "consultation": "Read selected passages of the 1919 work in the Standard Ebooks digital edition; not manuscript verification",
+      "locators": [
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-10",
+          "workingParagraph": 1,
+          "locator": "South, Chapter 10, paragraph beginning “The sun rose in the sky with every appearance of a fine day, and…”",
+          "paragraphSha256": "c0ac9308c31bcbab94d52611f07b4a8c173e17029e42188fa9d9df692af309c9"
+        },
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-10",
+          "workingParagraph": 2,
+          "locator": "South, Chapter 10, paragraph beginning “Once more we started for the crest. After another weary climb we…”",
+          "paragraphSha256": "98ef328f4c3ec3fb8d2d7d94625adc3493cd9798ff3e82af33b7ae27c7c97ad2"
+        },
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-10",
+          "workingParagraph": 3,
+          "locator": "South, Chapter 10, paragraph beginning “The ridge was studded with peaks, which prevented us getting a…”",
+          "paragraphSha256": "90c125df1ba0d56695db587e54047c2c3002f5095b4d628d05b79fc9f5a8230d"
+        }
+      ]
+    },
+    {
+      "id": "polish-11-04",
+      "chapterId": "across-south-georgia",
+      "paragraphIndex": 3,
+      "summary": {
+        "zh": "20日清晨，他们听见捕鲸站的汽笛，却仍隔着难走的地形。面对陡峭蓝冰，沙克尔顿用锛凿出台阶，三人依靠绳索逐段下降；这一段耗去两小时。到海湾后还要重新翻上山脊，途中一度陷入覆盖积雪的水面。",
+        "en": "At dawn on the 20th, a whaling-station whistle reached them across the hills. Difficult ground remained. On steep blue ice, Shackleton cut steps with the adze while the three descended in stages on their rope. That section took two hours. Beyond the bay they climbed again, at one point breaking through snow into water beneath it."
+      },
+      "evidenceType": "Historical record",
+      "consultation": "Read selected passages of the 1919 work in the Standard Ebooks digital edition; not manuscript verification",
+      "locators": [
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-10",
+          "workingParagraph": 8,
+          "locator": "South, Chapter 10, paragraph beginning “We went through the gap at 6 a.m. with anxious hearts as well as…”",
+          "paragraphSha256": "2e636502b7effe45036bc196b7167ded39037cc6427949f4cf45904bace51cf8"
+        },
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-10",
+          "workingParagraph": 9,
+          "locator": "South, Chapter 10, paragraph beginning “My examination of the country from a higher point had not…”",
+          "paragraphSha256": "6980ea7f0e28afe254a868c13fc9d511ffc29220caa41097561143739369a2f8"
+        },
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-10",
+          "workingParagraph": 11,
+          "locator": "South, Chapter 10, paragraph beginning “Noon found us well up the slope on the other side of the bay…”",
+          "paragraphSha256": "437b0fdd0857ae8213a2f6b19c2d0ef4dc13fa6fc8020e6aaeb10cabe0dd27c5"
+        }
+      ]
+    },
+    {
+      "id": "polish-11-05",
+      "chapterId": "across-south-georgia",
+      "paragraphIndex": 4,
+      "summary": {
+        "zh": "看见斯特罗姆内斯的船和厂房后，最后一道沟谷仍以瀑布收尾。他们沿绳索从流水中下降，丢下无法取回的绳索，终于抵达斯特罗姆内斯捕鲸站。消息可以向外传出，另外三名渡海者也随后被船接走；但这还不是象岛22人的救援终点。",
+        "en": "Even after the ships and buildings of Stromness came into view, their last gully ended in a waterfall. They descended through it on the rope, which could not be recovered, and reached the whaling station. Messages could now reach the outside world and the other three boatmen were collected later. The twenty-two on Elephant Island still needed a ship."
+      },
+      "evidenceType": "Historical record",
+      "consultation": "Read selected passages of the 1919 work in the Standard Ebooks digital edition; not manuscript verification",
+      "locators": [
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-10",
+          "workingParagraph": 12,
+          "locator": "South, Chapter 10, paragraph beginning “At 1:30 p.m. we climbed round a final ridge and saw a little…”",
+          "paragraphSha256": "cd02e0b876f4daf9cf713b729e1a547e40c2bb84c7c4c100632a51c88880dba9"
+        },
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-10",
+          "workingParagraph": 13,
+          "locator": "South, Chapter 10, paragraph beginning “Cautiously we started down the slope that led to warmth and…”",
+          "paragraphSha256": "272e8c687cdeeda33597429f0e32081916e9cc5759583343688218b06887cc7c"
+        },
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-10",
+          "workingParagraph": 29,
+          "locator": "South, Chapter 10, paragraph beginning “Mr. Sorlle’s kindness did not end with his personal care for the…”",
+          "paragraphSha256": "512fc4e5e7ddf67d9a08b0d31556c6fd43a41bcd7e359dfe68c96410f590853a"
+        },
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-10",
+          "workingParagraph": 30,
+          "locator": "South, Chapter 10, paragraph beginning “I arranged that Worsley should go with the relief ship to show…”",
+          "paragraphSha256": "5aff2f5d95bece350b49f7528fd4421c22d1f2aed09118cf6b102d9ee18e0897"
+        }
+      ]
+    },
+    {
+      "id": "polish-12-01",
+      "chapterId": "the-waiting-party",
+      "paragraphIndex": 0,
+      "summary": {
+        "zh": "三人抵达捕鲸站后，故事分成了两条同时进行的线：沙克尔顿四处寻找救援船，象岛上的22人继续由怀尔德带领。岛上这条线要从4月24日求援艇离开后说起——他们无法知道James Caird是否已经到岸。",
+        "en": "After the crossing, the story ran on two fronts. Shackleton searched for a rescue ship while twenty-two people remained under Wild on Elephant Island. Their strand reaches back to the James Caird’s departure on 24 April. They had no way to know whether she had reached South Georgia."
+      },
+      "evidenceType": "Historical record",
+      "consultation": "Read selected passages of the 1919 work in the Standard Ebooks digital edition; not manuscript verification",
+      "locators": [
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-12",
+          "workingParagraph": 1,
+          "locator": "South, Chapter 12, paragraph beginning “The twenty-two men who had been left behind on Elephant Island…”",
+          "paragraphSha256": "bfbe0b74640014fae12dedcb308b8369f1571342d822228a89fe3ca7c5bf89fc"
+        },
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-11",
+          "workingParagraph": 10,
+          "locator": "South, Chapter 11, paragraph beginning “The events of the days that followed our arrival at the Falkland…”",
+          "paragraphSha256": "915c0aed71134834af85f79dd6ab12c2adf393942f6a6acf0289178be977dd76"
+        }
+      ]
+    },
+    {
+      "id": "polish-12-02",
+      "chapterId": "the-waiting-party",
+      "paragraphIndex": 1,
+      "summary": {
+        "zh": "他们把留下的两艘艇倒扣，垒石、覆上帆布，抵御风雪。把炉灶搬进住处后，脂肪燃烧的浓烟又伤了眼睛；队员用饼干箱的铁皮做烟囱。怀尔德把航海钟盒的玻璃盖缝进篷壁，后来又添了窗，才让狭小住处透进些光。",
+        "en": "They overturned the two remaining boats, built up stone walls and covered the shelter with canvas. Bringing the blubber-stove inside filled it with smoke and injured their eyes; a chimney was made from biscuit-case tin. Wild sewed the glass lid of a chronometer box into the canvas. Later windows finally let some light into the cramped room."
+      },
+      "evidenceType": "Historical record",
+      "consultation": "Read selected passages of the 1919 work in the Standard Ebooks digital edition; not manuscript verification",
+      "locators": [
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-12",
+          "workingParagraph": 2,
+          "locator": "South, Chapter 12, paragraph beginning “The first consideration, which was even more important than that…”",
+          "paragraphSha256": "9f2bd3e1e3b1c2644858890f2b3de5c98c3c9c88356b06b171129e2923dbb9b7"
+        },
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-12",
+          "workingParagraph": 4,
+          "locator": "South, Chapter 12, paragraph beginning “The floor was at first covered with snow and ice, frozen in…”",
+          "paragraphSha256": "dce63fe2f82c6d83471ef980d400783c14336ab62901c1c98b6a176c27b9a837"
+        },
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-12",
+          "workingParagraph": 5,
+          "locator": "South, Chapter 12, paragraph beginning “At first all the cooking was done outside under the lee of some…”",
+          "paragraphSha256": "dfe2d7457a4aae4030e68bc6ca8f3204e8c660e74dd1f243813c0874b8b4d86e"
+        },
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-12",
+          "workingParagraph": 6,
+          "locator": "South, Chapter 12, paragraph beginning “A chimney was soon fitted, made by Kerr out of the tin lining of…”",
+          "paragraphSha256": "19d918c5bb7ffc8340bb664ce7772946ea2cbce852772f3ce8b1b6e8afae7bfd"
+        },
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-12",
+          "workingParagraph": 10,
+          "locator": "South, Chapter 12, paragraph beginning “Wild was the first to overcome this difficulty by sewing into…”",
+          "paragraphSha256": "3bffd75795877ae38bff0f19606c6ea3e99ef780c0679cf8bfb707bc8a150a9e"
+        }
+      ]
+    },
+    {
+      "id": "polish-12-03",
+      "chapterId": "the-waiting-party",
+      "paragraphIndex": 2,
+      "summary": {
+        "zh": "天气转暖，融水会灌进住处，他们用锅舀水，最后挖出排向海边的沟。食物靠捕猎，淡水靠融化冲上岸的冰川冰；储肉一度因升温变坏，动物也并不总能找到。医生在岛上为布莱克博罗截除坏死脚趾，照料冻伤与疾病，留守并不是安静地等船。",
+        "en": "Thaws sent water through the shelter. They bailed with cooking-pots, then dug a drain towards the sea. Hunting supplied food; glacier ice washed ashore supplied water when melted. Some stored meat spoiled as temperatures rose, and animals could not always be found. The doctors amputated Blackborow’s dead toes and treated frostbite and illness. Waiting required constant work."
+      },
+      "evidenceType": "Historical record",
+      "consultation": "Read selected passages of the 1919 work in the Standard Ebooks digital edition; not manuscript verification",
+      "locators": [
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-12",
+          "workingParagraph": 11,
+          "locator": "South, Chapter 12, paragraph beginning “As the floor of the hut had been raised by the addition of loads…”",
+          "paragraphSha256": "ac6ca2462ca03665eaedacde7511deb6386a3ca632f2e5fa6f6b299b737e09f9"
+        },
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-12",
+          "workingParagraph": 26,
+          "locator": "South, Chapter 12, paragraph beginning “As soon as I had left the island to get help for the rest of the…”",
+          "paragraphSha256": "45a489600e3e71efd1a89990ac227d0c87db14c872624e98df3f3a428b3e971e"
+        },
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-12",
+          "workingParagraph": 30,
+          "locator": "South, Chapter 12, paragraph beginning “There were occasionally very welcome variations from this menu.…”",
+          "paragraphSha256": "03fb731397697ce70bb13d3ca9d76978a45981f5464f0e2d4d9d27d215196d3b"
+        },
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-12",
+          "workingParagraph": 40,
+          "locator": "South, Chapter 12, paragraph beginning “Once they were settled in their hut, the health of the party was…”",
+          "paragraphSha256": "446d8c0efedec3ec645a63cd3d0fea58f6e659aedb933e1238e8aff9d040ea2c"
+        }
+      ]
+    },
+    {
+      "id": "polish-12-04",
+      "chapterId": "the-waiting-party",
+      "paragraphIndex": 3,
+      "summary": {
+        "zh": "海上，第一次行动于5月23日开始。Southern Sky沿途遇到新冰和旧浮冰，船体不能承受撞击。它只装得下约十天的煤，出海六天后，已不能继续在冰缘等待开口；沙克尔顿转向福克兰群岛另找船只。",
+        "en": "At sea, the first attempt began on 23 May. The Southern Sky met new ice mixed with old floes, beyond what her hull could withstand. She could carry only about ten days’ coal. After six days out, she could not wait indefinitely for an opening. Shackleton turned towards the Falklands to find another vessel."
+      },
+      "evidenceType": "Historical record",
+      "consultation": "Read selected passages of the 1919 work in the Standard Ebooks digital edition; not manuscript verification",
+      "locators": [
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-11",
+          "workingParagraph": 7,
+          "locator": "South, Chapter 11, paragraph beginning “The early part of the voyage down to Elephant Island in the…”",
+          "paragraphSha256": "12f13c259d80ace81a1cb2c8f7dd04d4b18af1d396060d9116cb4f91042352df"
+        },
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-11",
+          "workingParagraph": 8,
+          "locator": "South, Chapter 11, paragraph beginning “To admit failure at this stage was hard, but the facts had to be…”",
+          "paragraphSha256": "cd4191d59b9dc4c23101d16a3e7a5720feeeb46cf7a7e0101852f3bedddbb9a6"
+        }
+      ]
+    },
+    {
+      "id": "polish-12-05",
+      "chapterId": "the-waiting-party",
+      "paragraphIndex": 4,
+      "summary": {
+        "zh": "6月10日，乌拉圭的Instituto de Pesca No. 1从斯坦利港启程，随后已能看见象岛山峰，却再次被密集海冰挡住。试探推进后只能倒车退出，船上只剩约三天的煤，发动机也出了问题。岛上的队员没有看见这次接近。",
+        "en": "The Uruguayan Instituto de Pesca No. 1 sailed from Port Stanley on 10 June. Elephant Island’s peaks came into view, but dense pack stopped the trawler. A tentative push ended in retreat, with only about three days’ coal remaining and engine trouble. The men ashore did not see this approach."
+      },
+      "evidenceType": "Historical record",
+      "consultation": "Read selected passages of the 1919 work in the Standard Ebooks digital edition; not manuscript verification",
+      "locators": [
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-11",
+          "workingParagraph": 11,
+          "locator": "South, Chapter 11, paragraph beginning “The British Admiralty informed me that no suitable vessel was…”",
+          "paragraphSha256": "5cbbe7e3d3db9e123a92f6469d82d754ef980a7657fc31a01bf4ed072c992028"
+        },
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-11",
+          "workingParagraph": 12,
+          "locator": "South, Chapter 11, paragraph beginning “The weather was bad but the trawler made good progress, steaming…”",
+          "paragraphSha256": "9d0759d7387fd6942412501fd2052ce6c384ded878d54745ae0125e535c032c4"
+        },
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-11",
+          "workingParagraph": 13,
+          "locator": "South, Chapter 11, paragraph beginning “The Uruguayan Government offered to send the trawler to Punta…”",
+          "paragraphSha256": "96047b1e88923383127805eabccadaee1dead70877ccd5d0bc8839a0f6161abb"
+        }
+      ]
+    },
+    {
+      "id": "polish-12-06",
+      "chapterId": "the-waiting-party",
+      "paragraphIndex": 5,
+      "summary": {
+        "zh": "第三次换成木帆船Emma。7月21日试入浮冰时，船首支索受损，发动机进水口又被冰堵住；后续尝试仍找不到通路。另一边，22人继续清雪、捕猎，到食物越来越少时，重新煮旧海豹骨头，并到退潮的岩石间捡帽贝。",
+        "en": "The third attempt used the wooden schooner Emma. On 21 July, an attempt to enter the pack damaged her bobstay and ice choked the engine’s water inlet. Further efforts found no passage. Meanwhile, the twenty-two cleared snow and hunted. As food diminished, they boiled discarded seal bones again and collected limpets among the exposed shore rocks."
+      },
+      "evidenceType": "Historical record",
+      "consultation": "Read selected passages of the 1919 work in the Standard Ebooks digital edition; not manuscript verification",
+      "locators": [
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-11",
+          "workingParagraph": 17,
+          "locator": "South, Chapter 11, paragraph beginning “At dawn of Friday, July 21, we were within a hundred miles of…”",
+          "paragraphSha256": "dac5fa47e812cb62bd8ba7953f1ba3a1f5dbd603a0c5d021bb50d7f026caffe6"
+        },
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-11",
+          "workingParagraph": 18,
+          "locator": "South, Chapter 11, paragraph beginning “I took the schooner south at every chance, but always the line…”",
+          "paragraphSha256": "0dfe8377aa39273e1290e77d9ebd7c0f0e906e4c7db53a2549a698ac168bb039"
+        },
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-12",
+          "workingParagraph": 38,
+          "locator": "South, Chapter 12, paragraph beginning “The penguins and seals which had migrated north at the beginning…”",
+          "paragraphSha256": "4e4b96a3c604cdbe1dafceced474ed3d0df247a734a8ff79bea3d9cca36deaad"
+        }
+      ]
+    },
+    {
+      "id": "polish-12-07",
+      "chapterId": "the-waiting-party",
+      "paragraphIndex": 6,
+      "summary": {
+        "zh": "8月25日，智利海军Yelcho在船长Luis Pardo指挥下展开第四次行动。它也不适合硬闯厚冰，机会来自风把岛旁海冰暂时移走。对留守者来说，这条通道既看不见，也无法催促；他们仍须守住营地，等待海面出现船影。",
+        "en": "On 25 August the Chilean navy’s Yelcho, commanded by Luis Pardo, began the fourth attempt. She too was unsuited to forcing thick pack. Her chance came when wind temporarily moved ice away from the island. The men ashore could neither see nor hasten that opening; they still had to maintain the camp and watch the sea."
+      },
+      "evidenceType": "Historical record",
+      "consultation": "Read selected passages of the 1919 work in the Standard Ebooks digital edition; not manuscript verification",
+      "locators": [
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-11",
+          "workingParagraph": 19,
+          "locator": "South, Chapter 11, paragraph beginning “There was no suitable ship to be obtained. The weather was…”",
+          "paragraphSha256": "b9c99d33061d67512425afbb9fe9152340c53ec517d4af8c50a85ab1c8f0fbf4"
+        },
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-12",
+          "workingParagraph": 25,
+          "locator": "South, Chapter 12, paragraph beginning “Fifteen inches of snow fell in the next twenty-four hours,…”",
+          "paragraphSha256": "db59701d816a1ad0d49644bfd2330b1bc454264fddb9357b0ddc2138b6909c7e"
+        }
+      ]
+    },
+    {
+      "id": "polish-12-08",
+      "chapterId": "the-waiting-party",
+      "paragraphIndex": 7,
+      "summary": {
+        "zh": "8月30日，Yelcho接近象岛，雾中终于显出营地。海况随时会变，22人和探险记录在一小时内转移上船。六名渡海者此前已脱险，留守者如今也全部获救：坚忍号队伍28人生还。这个结局属于这28人，不能扩展成整个帝国横贯南极远征无人遇难。",
+        "en": "On 30 August the Yelcho approached Elephant Island and the camp emerged from the fog. Conditions could change quickly: within an hour the twenty-two and the expedition records were aboard. The six boatmen had already escaped; now the waiting party was safe. All twenty-eight members of the Endurance party survived. That outcome must not be extended to the entire Imperial Trans-Antarctic Expedition."
+      },
+      "evidenceType": "Historical record",
+      "consultation": "Read selected passages of the 1919 work in the Standard Ebooks digital edition; not manuscript verification",
+      "locators": [
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-11",
+          "workingParagraph": 19,
+          "locator": "South, Chapter 11, paragraph beginning “There was no suitable ship to be obtained. The weather was…”",
+          "paragraphSha256": "b9c99d33061d67512425afbb9fe9152340c53ec517d4af8c50a85ab1c8f0fbf4"
+        },
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-12",
+          "workingParagraph": 41,
+          "locator": "South, Chapter 12, paragraph beginning “August 30, 1916, is described in their diaries as a “day of…”",
+          "paragraphSha256": "578d46df44381328b4807a31cdd74d087be840cf725c22206f4bc4ec4cd66be8"
+        }
+      ]
+    },
+    {
+      "id": "polish-07-detail-1",
+      "chapterId": "patience-camp",
+      "field": "details",
+      "paragraphIndex": 0,
+      "summary": {
+        "zh": "《South》第VII章把食物、脂肪与储备口粮分开记账。“十天”是3月21日那次盘点的记载，不是整个营地阶段始终相同的配给；豹海豹袭击一事没有在段内给出精确日期。",
+        "en": "South VII distinguishes meat, blubber and the reserved sledging food. Ten days refers to the 21 March stocktake, not a fixed allowance throughout the camp. The paragraph about the leopard-seal attack supplies no exact date."
+      },
+      "evidenceType": "Historical record",
+      "locators": [
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-7",
+          "workingParagraph": 19,
+          "locator": "South, Chapter 7, paragraph beginning “Seals and penguins now seemed to studiously avoid us, and on…”",
+          "paragraphSha256": "d0a0f94bf79d70a0031359c5df0c306ebf96589a30ca5642e778e3982bc9ae37"
+        }
+      ]
+    },
+    {
+      "id": "polish-08-detail-1",
+      "chapterId": "escape-in-boats",
+      "field": "details",
+      "paragraphIndex": 0,
+      "summary": {
+        "zh": "4月9日至15日相隔六天、跨越七个日历日期。《South》第VIII章后段有“登陆后次日为15日”的日期错位；这里仍采用RGS年表和坎特伯雷博物馆2018年研究支持的15日登陆。",
+        "en": "The interval from 9 to 15 April is six elapsed days across seven calendar dates. South VIII misaligns a later “next day” date. We retain 15 April for the landing, supported by the RGS chronology and Canterbury Museum’s 2018 study."
+      },
+      "evidenceType": "Historical record",
+      "locators": [
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-8",
+          "workingParagraph": 43,
+          "locator": "South, Chapter 8, paragraph beginning “Early next morning (April 15) all hands were astir. The sun soon…”",
+          "paragraphSha256": "0128dba07c7f87b3e5e8d4fe683f0f73bfaa226d5fd2a1bfc50aca22929f9a62"
+        }
+      ]
+    },
+    {
+      "id": "polish-10-detail-1",
+      "chapterId": "the-impossible-voyage",
+      "field": "details",
+      "paragraphIndex": 0,
+      "summary": {
+        "zh": "三人一班、四小时值班制度与原文另述的“两小时换舵”指不同的工作轮换，不能把两者当成互相排斥的作息。半品脱保留历史文本单位，没有改写成一份精确的现代饮水测量。",
+        "en": "The three-person, four-hour watch and the separately described two-hour spells at the tiller concern different rotations. Half a pint retains the historical unit; it is not presented as a precisely calibrated modern measurement."
+      },
+      "evidenceType": "Historical record",
+      "locators": [
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-9",
+          "workingParagraph": 19,
+          "locator": "South, Chapter 9, paragraph beginning “The tale of the next sixteen days is one of supreme strife amid…”",
+          "paragraphSha256": "133fee51994ee56028bbf73c833e510aa398695fac0f082ac899ba19a1583ee4"
+        },
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-9",
+          "workingParagraph": 22,
+          "locator": "South, Chapter 9, paragraph beginning “The difficulty of movement in the boat would have had its…”",
+          "paragraphSha256": "dd2d850f0132e5c8d6a0fcb7da2388e10511caa1854d9efc9162c9b660879cc6"
+        }
+      ]
+    },
+    {
+      "id": "polish-11-detail-1",
+      "chapterId": "across-south-georgia",
+      "field": "details",
+      "paragraphIndex": 0,
+      "summary": {
+        "zh": "原文第IX章还记载：三人每人分装自己的三天口粮，带走一盒剩余48根的火柴，把满盒留给营地。这里是一次历史装备选择的记载，不是现代冰川或登山安全指南。",
+        "en": "South IX records that each man carried his own three-day ration. They took a partly used box containing forty-eight matches and left the full box at camp. These historical equipment choices are not modern glacier-travel advice."
+      },
+      "evidenceType": "Historical record",
+      "locators": [
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-9",
+          "workingParagraph": 53,
+          "locator": "South, Chapter 9, paragraph beginning “We overhauled our gear on Thursday, May 18; and hauled our…”",
+          "paragraphSha256": "ed7defafb634af00b2f1a8ec0850152d878299679968bd024475089784f8b121"
+        }
+      ]
+    },
+    {
+      "id": "polish-12-detail-1",
+      "chapterId": "the-waiting-party",
+      "field": "details",
+      "paragraphIndex": 0,
+      "summary": {
+        "zh": "第XII章的留守叙述是沙克尔顿后来根据队员日记和交谈整理的，并非他亲自在岛上同时观察。这里使用出版记载，不声称逐条核对了日记原件。",
+        "en": "Shackleton states that Chapter XII was compiled afterwards from the men’s diaries and conversations. It is not his simultaneous eyewitness account on the island, and we have not checked each diary manuscript."
+      },
+      "evidenceType": "Historical record",
+      "locators": [
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-12",
+          "workingParagraph": 1,
+          "locator": "South, Chapter 12, paragraph beginning “The twenty-two men who had been left behind on Elephant Island…”",
+          "paragraphSha256": "bfbe0b74640014fae12dedcb308b8369f1571342d822228a89fe3ca7c5bf89fc"
+        }
+      ]
+    },
+    {
+      "id": "polish-12-detail-2",
+      "chapterId": "the-waiting-party",
+      "field": "details",
+      "paragraphIndex": 1,
+      "summary": {
+        "zh": "原文说，获救日只剩约两天的海豹和企鹅肉。这是当时一次存量描述，不代表此前四个月都按相同配给生活。Pardo的船长身份另据《South》序言与既有遗产管理计划记录。",
+        "en": "The account says about two days of seal and penguin meat remained on rescue day. That stocktake must not be projected backwards over the whole wait. Pardo’s command is also recorded in South’s preface and the existing heritage management source."
+      },
+      "evidenceType": "Historical record",
+      "locators": [
+        {
+          "sourceId": "south-text",
+          "sectionId": "chapter-12",
+          "workingParagraph": 41,
+          "locator": "South, Chapter 12, paragraph beginning “August 30, 1916, is described in their diaries as a “day of…”",
+          "paragraphSha256": "578d46df44381328b4807a31cdd74d087be840cf725c22206f4bc4ec4cd66be8"
+        }
+      ]
+    }
+  ]
+}

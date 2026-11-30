@@ -1,0 +1,70 @@
+[
+  {
+    "name": "endpoint-zh-desktop",
+    "locale": "zh",
+    "size": {
+      "width": 1920,
+      "height": 1080
+    },
+    "actualBrowserCapture": true,
+    "physicalPhone": false,
+    "input": "Keyboard Home then End; small real wheel input; terminal hold",
+    "depthMetres": 3008,
+    "pageErrors": [],
+    "actualDuration": "00:00:08.64",
+    "mp4Bytes": 1841829,
+    "mp4Sha256": "6be6b044f4d95f34263449b2405deefbaa0f935475eae1aa46ecdefe6972224b",
+    "webmSha256": "4b8024ea02a63af442f1d30350ec567961d4170c36d38dfb0dbec77c57c25695"
+  },
+  {
+    "name": "endpoint-en-desktop",
+    "locale": "en",
+    "size": {
+      "width": 1920,
+      "height": 1080
+    },
+    "actualBrowserCapture": true,
+    "physicalPhone": false,
+    "input": "Keyboard Home then End; small real wheel input; terminal hold",
+    "depthMetres": 3008,
+    "pageErrors": [],
+    "actualDuration": "00:00:08.64",
+    "mp4Bytes": 1893285,
+    "mp4Sha256": "3c3e660f1e648d68e9131cab46efc9aab309faf3bd0e6012ec25b57aa90b7df9",
+    "webmSha256": "f4ac1b22fedc815d5e507c0b9bd9f70a98cb3093c42ba5098c2c8326d4306555"
+  },
+  {
+    "name": "endpoint-zh-mobile",
+    "locale": "zh",
+    "size": {
+      "width": 1080,
+      "height": 1920
+    },
+    "actualBrowserCapture": true,
+    "physicalPhone": false,
+    "input": "Keyboard Home then End; small real wheel input; terminal hold",
+    "depthMetres": 3008,
+    "pageErrors": [],
+    "actualDuration": "00:00:07.00",
+    "mp4Bytes": 739612,
+    "mp4Sha256": "dd23267312db72acbb1833ff7b01c13d3bc4aa775bfba805f38d1b2628c32d66",
+    "webmSha256": "18bc584ea57c85974b89463f9dd6e72b0df1e52b2f172f05f05fa6201b55f7e6"
+  },
+  {
+    "name": "endpoint-en-mobile",
+    "locale": "en",
+    "size": {
+      "width": 1080,
+      "height": 1920
+    },
+    "actualBrowserCapture": true,
+    "physicalPhone": false,
+    "input": "Keyboard Home then End; small real wheel input; terminal hold",
+    "depthMetres": 3008,
+    "pageErrors": [],
+    "actualDuration": "00:00:06.96",
+    "mp4Bytes": 947391,
+    "mp4Sha256": "f00c4afa6768e56487b9d3b805bc32991d04763992deb9b74b994444a277ddb7",
+    "webmSha256": "d9f1481843f35f8cc20c9130136dc72f44e332f8c6a6cb7bc8225863e9eb8bc7"
+  }
+]

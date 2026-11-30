@@ -1,6 +1,6 @@
 # ENDURANCE 1914 · Agent contract
 
-- Scope: Public Beta Deployment, explicitly approved on 2026-11-29. Push the reviewed RC, correct deployment configuration if necessary, publish to the confirmed Vercel-provided test domain, and verify production. Homepage composition and interaction architecture stay frozen. Scientific Research Edition remains paused; preserve all research artifacts and standards.
+- Scope: Final Editorial Polish after Phase 07.5. Preserve twelve chapters, the separate 2022 epilogue, homepage architecture and shared timeline. Deepen chapters 07/08/10/11/12 only from consulted historical passages, improve modern geographic context and reading hierarchy, keep all legacy links. No core feature expansion, deployment, push, remote changes or scientific research. The existing live Beta is unchanged by local editing.
 - Preserve existing work; inspect before editing. Use TypeScript strict, App Router, small typed modules and static data.
 - Map is the primary visual. Use the documented tokens; avoid dashboard cards, neon and gratuitous animation.
 - All historical/scientific records require provenance, evidence category, verification and rights status. Never invent coordinates, quotations or photo credits. Mark unknowns `unverified` or `placeholder`.
@@ -11,7 +11,7 @@
 - Python research is isolated from npm. Do not commit raw large datasets, runtimes, secrets or generated build output.
 - Before finishing run lint, typecheck, tests and production build. Report blocked checks honestly. Record significant choices in docs/ARCHITECTURE.md.
 - Chapter reading progress, historical date/range and local visual controls are separate. Public Story/Explore state is selected by a single event ID. Keep 2022 outside the 1914–1916 calendar axis. Date ranges and absent paths must remain explicit; local ice/depth controls never change history.
-- Deployment approval supersedes the former Phase 07 no-push/no-deploy hold. Authorized target: Ryanrenjr/ENDURANCE_1914 main and Ryan's projects / endurance-1914 on Vercel; use endurance-1914.vercel.app, no domain purchase. Stop after deployment validation; no new core features, scientific work, repository visibility change or Git history rewriting. Retain the existing account-free Three.js globe and OpenLayers fallback. Public schematic connections and ice/depth illustrations must be visibly labelled; never publish uncleared research coordinates. Modern terrain is cartographic context, never 1915 sea ice. The 2022 epilogue has no live 1916 party state. Unconfirmed target-region imagery must not ship in public/ or recordings cleared for promotion; use source links. Keep large captures local and preserve earlier evidence without publishing it.
+- Stop after Final Editorial Polish local validation, continuous reading checks and the historical-source increment report. Prior release approvals do not authorize deployment or push. Preserve rights isolation; never restore unlicensed historical images, invent tracks, or overwrite research. Keep captures local. Modern imagery and original explanatory diagrams must be visibly distinct from expedition-era evidence. Modern geodesic distances between documented place references are not sailed distances or historical tracks.
 
 <!-- BEGIN:nextjs-agent-rules -->
 

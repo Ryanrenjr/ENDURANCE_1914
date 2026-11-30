@@ -1,5 +1,7 @@
 # 设计系统
 
+当前本地工作为 **Phase 07.5 Historical Narrative & Editorial Revision**：十二章原创双语故事与独立2022尾声。部署暂停；本轮修改、截图与录屏仅供本地审阅，未推送、未部署。现有线上Beta不因本地修改自动变化。03C科研保持暂停。验收见 [PHASE_07_5_VALIDATION.md](PHASE_07_5_VALIDATION.md)。下文旧阶段均为沿革。
+
 当前为Phase 07 Public Beta Preparation：首页与交互架构冻结，最终局部修复和发布隔离；见PHASE_07_VALIDATION.md、FINAL_COPYRIGHT_REVIEW.md及根目录PUBLIC_BETA_CHECKLIST.md。下方旧阶段保留为历史记录。
 
 当前Phase 06延续五色tokens，增加现代地形层次、自托管正式字体、紧凑时间栏和最终冰／深海艺术处理；见本文件Phase 06段与PHASE_06_VALIDATION.md。早期阶段描述用于保留设计演进。
@@ -68,3 +70,7 @@ Five scenes: Unknown, Edge, Ship, Human Story, Begin. Slow scroll-scrub zoom, pa
 ## Phase 07 · 版权安全来源卡片
 
 结构与五幕镜头冻结。未确认目标地区许可的历史影像仅显示作者、日期、馆藏与来源入口；首页紧凑卡片避免挤出手机蒙太奇控制，Story／Archive保留完整参考文字。现代真实摄影、地图、字体及关键人数视觉不变。加载提示居中，不被地图视角按钮遮挡；未伪造图片来填空。宣传采集只调整录制视口，不修改公众正文或叙事数据。
+
+## Phase 07.5 · 当前本地修订
+
+重要事实直接可读，正文与补充阅读分层；每章视觉回答具体历史问题，不将空白图片框作为版权处理。移动端图示和主文保持完整；正文对比与原生滚动优先。详见IMAGE_REPAIR_REPORT.md。

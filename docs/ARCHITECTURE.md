@@ -1,5 +1,9 @@
 # 架构与决策记录
 
+当前本地为Final Editorial Polish，保留十二章／独立尾声／共享时钟，无新核心功能，科研暂停、未推送或部署；见[FINAL_EDITORIAL_POLISH.md](FINAL_EDITORIAL_POLISH.md)。下方阶段记录保留。
+
+当前本地工作为 **Phase 07.5 Historical Narrative & Editorial Revision**：十二章原创双语故事与独立2022尾声。部署暂停；本轮修改、截图与录屏仅供本地审阅，未推送、未部署。现有线上Beta不因本地修改自动变化。03C科研保持暂停。验收见 [PHASE_07_5_VALIDATION.md](PHASE_07_5_VALIDATION.md)。下文旧阶段均为沿革。
+
 当前为Phase 07 Public Beta Preparation：首页与交互架构冻结，最终局部修复和发布隔离；见PHASE_07_VALIDATION.md、FINAL_COPYRIGHT_REVIEW.md及根目录PUBLIC_BETA_CHECKLIST.md。下方旧阶段保留为历史记录。
 
 当前实现为Phase 06 Release Candidate，见ADR-011（统一事件时间）与ADR-012（静态地形／字体／发布边界）。下文ADR保留历史决策；早期Caird中间日期等表述已由ADR-011的固定端点范围和局部控制隔离规则取代。
@@ -118,3 +122,13 @@ Node24与静态out固定验收；vercel.json关闭Git自动部署，.vercelignor
 2026-11-29负责人批准推送及Vercel部署。保留Next.js output: export；Vercel Framework选择nextjs时不覆盖Output Directory，内部清单默认在.next，实际静态导出仍为out。首次云端NEXT_NO_ROUTES_MANIFEST证实将Output Directory设为out会误导适配器；只修此配置，不改App Router或静态架构。
 
 Vercel确认的endurance-1914.vercel.app用作Production SITE_URL，Beta仍noindex。标准保护仅限制唯一部署URL和预览，公众主域名匿名开放。Git自动部署保持关闭，只手动部署已核对SHA。GitHub实际可见性为public，旧历史中仍有15份历史影像衍生文件与1份执行Notebook对象；记录风险，不擅自改可见性或历史。
+
+## ADR-015 · 十二章编辑层与版权退出后的有效视觉
+
+保持静态Next／OpenLayers／GSAP／Zustand和三个时钟边界；扩展公众chapters为12、events为20，2022独立。sourceLocators、主文、补充阅读与地理因果说明是可追溯编辑内容，不是科研观测数据。旧hash仍定位保留事件；after-a-century映射救援。段内事件标记保持阅读位置与事件一致。
+
+不恢复版权不明的照片，使用本地现代摄影、近视口地图及十类原生SVG解释机制。没有额外依赖、后端或模型。图示无真实航迹／船体工程精度；research零改动。删除空白固定摄影背景，按章内容自适应高度；GSAP只做克制镜头，核心正文始终可读。完整录屏和图像核查是本地工件，大型视频不入Git。
+
+### ADR-015 编辑收尾补记
+
+新增editorial-evidence.json仅为公众文案的段落来源索引；geography-distances.json仅为既有现代地名的椭球最短距离。二者均不导入科研坐标，不产生轨迹。复用原有图片、details和地图机制；人物、章节与历史时间仍由同一事件状态协调。无新依赖或核心交互。

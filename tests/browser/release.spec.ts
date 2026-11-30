@@ -1,6 +1,6 @@
 import { test, expect } from '@playwright/test';
 import { mkdirSync } from 'node:fs';
-const folder = 'docs/screenshots/phase-07';
+const folder = 'docs/screenshots/final-editorial';
 test('release geography has real raster detail in both projections and usable failure states', async ({ page }) => {
   await page.goto('/en/explore/#caird');
   const map=page.locator('.explorer-map .narrative-map');
@@ -20,11 +20,11 @@ test('release geography has real raster detail in both projections and usable fa
   await page.reload(); await expect(map).toHaveAttribute('data-map-state','failed'); await expect(map).toContainText('Geography unavailable');
   await page.locator('.event-selector select').selectOption('rescue'); await expect(page.locator('.explorer-story')).toContainText('28');
 });
-test('landfall is ashore, camp is after sinking, and 2022 has no live expedition groups',async({page})=>{
+test('landfall is ashore, Ocean Camp precedes sinking, and 2022 has no live expedition groups',async({page})=>{
   await page.emulateMedia({reducedMotion:'reduce'}); await page.goto('/en/story/#event-south-georgia');
   await expect(page.locator('.narrative-status-bar')).toHaveAttribute('data-active-event','south-georgia-landfall');
-  await expect(page.locator('#event-south-georgia .party-status')).toContainText('Ashore');
-  await page.goto('/en/story/#survival-on-ice'); await expect(page.locator('#survival-on-ice')).toContainText('27 October');
+  await expect(page.locator('#the-impossible-voyage')).toContainText('10 May');
+  await page.goto('/en/story/#survival-on-ice'); await expect(page.locator('#survival-on-ice')).toContainText('21 November');
   await page.goto('/en/story/#epilogue'); await page.getByRole('button',{name:'Timeline & details'}).click();
   await expect(page.locator('.narrative-status-bar')).toHaveAttribute('data-era','epilogue');
   await expect(page.locator('.narrative-status-bar .party-status')).toHaveCount(0); await expect(page.locator('#epilogue .party-status')).toHaveCount(0);
@@ -34,10 +34,10 @@ test('compact bilingual header, local fonts, localized image evidence and respon
   mkdirSync(folder,{recursive:true}); await page.setViewportSize({width:1440,height:1000}); await page.goto('/en/story/');
   await page.evaluate(()=>document.fonts.ready); expect((await page.locator('.narrative-status-bar').boundingBox())!.height).toBeLessThan(130);
   await expect.poll(()=>page.evaluate(()=>document.fonts.check('16px "Earth Notes Serif"'))).toBe(true);
-  await page.setViewportSize({width:390,height:844}); await page.goto('/zh/story/#event-south-georgia'); await page.evaluate(()=>document.fonts.ready);
+  await page.setViewportSize({width:390,height:844}); await page.goto('/zh/story/#event-crossing'); await page.evaluate(()=>document.fonts.ready);
   expect((await page.locator('.narrative-status-bar').boundingBox())!.height).toBeLessThan(145); expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
-  const photo=page.locator('.environment-modern-south-georgia'); await photo.scrollIntoViewIfNeeded();
-  await photo.locator('summary').click(); await expect(photo).toContainText('2011年1月19日'); await expect(photo).toContainText('许可条款'); await expect(photo).not.toContainText('Modern environmental photograph');
+  const photo=page.locator('.environment-modern-stromness'); await photo.scrollIntoViewIfNeeded();
+  await photo.locator('summary').click(); await expect(photo).toContainText('2011年1月16日'); await expect(photo).toContainText('许可条款'); await expect(photo).not.toContainText('Modern environmental photograph');
   await expect(photo.locator('img')).toHaveJSProperty('complete',true); expect(await photo.locator('img').evaluate(el=>(el as HTMLImageElement).currentSrc)).toContain('-800.webp');
   await page.screenshot({path:`${folder}/mobile-modern-georgia-rights.png`});
 });

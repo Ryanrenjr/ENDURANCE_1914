@@ -70,5 +70,59 @@
     "title": "Antarctic Treaty — Endurance Conservation Management Plan, 2024",
     "url": "https://documents.ats.aq/ATCM46/att/ATCM46_att010_e.pdf",
     "use": "Rescue party of 22, Pardo and 2022 discovery/depth; no protected wreck imagery copied."
+  },
+  {
+    "id": "south-text",
+    "title": "Ernest Shackleton, South! — Standard Ebooks transcription (1919 work)",
+    "url": "https://standardebooks.org/ebooks/ernest-shackleton/south/text/single-page",
+    "review": "Relevant passages in Preface and chapters I–XII read; not manuscript/log verification. Based on Gutenberg transcription and Internet Archive scan cu31924032382529. Requested Gutenberg endpoint returned 503."
+  },
+  {
+    "id": "sght-sinking",
+    "title": "South Georgia Heritage Trust — Endurance Sinks / camp chronology",
+    "url": "https://sght.org/timeline/endurance-sinks/",
+    "review": "Camp chronology read. Do not adopt psychological speculation or assume all imagery is historical; site warns about AI reconstructions."
+  },
+  {
+    "id": "canterbury-caird",
+    "title": "Bergman et al., Navigation of the James Caird, Records of Canterbury Museum 32 (2018), pp.23–66",
+    "url": "https://cms.canterburymuseum.com/assets/Navigation-of-the-James-Caird-on-the-Shackleton-Expedition.pdf",
+    "review": "Introduction p.23 and navigation discussion pp.24–25 read for public factual chronology only. No coordinate transcription or route data imported."
+  },
+  {
+    "id": "lansing-edition",
+    "title": "Alfred Lansing, Endurance — Basic Books, 2015 paperback, ISBN 9780465062881",
+    "url": "https://www.hachettebookgroup.com/titles/alfred-lansing/endurance/9780465062881/",
+    "review": "Publisher metadata and description read; full book not accessed. Inspiration only, no chapter adaptation."
+  },
+  {
+    "id": "lansing-zh-catalogue",
+    "title": "《熬：极地求生700天》— 2017上海译文／戴刚译，ISBN 9787532773237（书商目录）",
+    "url": "https://www.sanmin.com.tw/product/index/006236274",
+    "review": "Bookseller bibliographic record read; not publisher confirmation or access to the text."
+  },
+  {
+    "id": "modern-geography",
+    "title": "Modern place references and WGS84 distance context",
+    "url": "/data/narrative/geography-distances.json",
+    "use": "Existing CC0 place references plus Q3398350 and Q1742039; reproducible modern distances, not sailed or walked tracks"
+  },
+  {
+    "id": "deception-management",
+    "title": "Deception Island Management Group — geography and flooded caldera",
+    "url": "https://www.deceptionisland.aq/",
+    "use": "Read geographical introduction, no imagery reused"
+  },
+  {
+    "id": "nasa-weddell-context",
+    "title": "NASA Earth Observatory — Enduring Antarctic Sea Ice, 2022",
+    "url": "https://science.nasa.gov/earth/earth-observatory/enduring-antarctic-sea-ice-149567/",
+    "use": "Modern geographical and wind/current context only; no third-party photograph reused"
+  },
+  {
+    "id": "south-georgia-coasts",
+    "title": "South Georgia 2010 expedition report — coast-to-coast geographic context",
+    "url": "https://gov.gs/wp-content/uploads/2022/11/Oceanwide-Expeditions-South-Georgia-Expedition-Report-2010.pdf",
+    "use": "Read Introduction only: King Haakon Bay south coast / Stromness Bay north coast. No modern expedition track, distances, map artwork or images reused."
   }
 ]

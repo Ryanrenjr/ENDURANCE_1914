@@ -17,9 +17,9 @@ test('five cinematic scenes, responsive layout and motion preferences', async ({
     await expect(page.locator('.chapter-progress a[aria-current="step"]')).toHaveAttribute('href', `#scene-${i}`);
     await page.locator(`#scene-${i} img`).evaluateAll(async images => { await Promise.all(images.map(image => (image as HTMLImageElement).decode().catch(() => {}))); });
     await page.waitForTimeout(900);
-    await page.screenshot({ path: `docs/screenshots/phase-07/home-regression/desktop-scene-${i}.png`, animations: 'disabled' });
+    await page.screenshot({ path: `docs/screenshots/final-editorial/home-regression/desktop-scene-${i}.png`, animations: 'disabled' });
   }
-  await page.screenshot({ path: 'docs/screenshots/phase-07/home-regression/desktop-native-full.png', fullPage: true });
+  await page.screenshot({ path: 'docs/screenshots/final-editorial/home-regression/desktop-native-full.png', fullPage: true });
   await page.emulateMedia({ reducedMotion: 'reduce' });
   // Let OpenLayers resize and finish its raster pass after sticky/reduced-motion layout changes.
   await page.locator('#scene-3').scrollIntoViewIfNeeded();
@@ -27,7 +27,7 @@ test('five cinematic scenes, responsive layout and motion preferences', async ({
   await page.waitForTimeout(600);
   await page.evaluate(() => scrollTo(0, 0));
   await page.waitForTimeout(250);
-  await page.screenshot({ path: 'docs/screenshots/phase-07/home-regression/desktop-full.png', fullPage: true });
+  await page.screenshot({ path: 'docs/screenshots/final-editorial/home-regression/desktop-full.png', fullPage: true });
   await page.emulateMedia({ reducedMotion: 'no-preference' });
   await expect(page.getByRole('link', { name: 'Enter the story', exact: false })).toBeVisible();
   await expect(page.locator('#polar-map .map-toolbar')).toHaveCount(0);
@@ -47,9 +47,9 @@ test('five cinematic scenes, responsive layout and motion preferences', async ({
     await expect(page.locator('.chapter-progress a[aria-current="step"]')).toHaveAttribute('href', `#scene-${i}`);
     await page.locator(`#scene-${i} img`).evaluateAll(async images => { await Promise.all(images.map(image => (image as HTMLImageElement).decode().catch(() => {}))); });
     await page.waitForTimeout(900);
-    await page.screenshot({ path: `docs/screenshots/phase-07/home-regression/mobile-scene-${i}.png`, animations: 'disabled' });
+    await page.screenshot({ path: `docs/screenshots/final-editorial/home-regression/mobile-scene-${i}.png`, animations: 'disabled' });
   }
-  await page.screenshot({ path: 'docs/screenshots/phase-07/home-regression/mobile-full.png', fullPage: true });
+  await page.screenshot({ path: 'docs/screenshots/final-editorial/home-regression/mobile-full.png', fullPage: true });
   expect(await page.locator('.camera-plane').first().evaluate(el => getComputedStyle(el).transform)).toBe('none');
   expect(errors).toEqual([]);
 });

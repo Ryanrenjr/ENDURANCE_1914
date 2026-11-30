@@ -1,7 +1,7 @@
 import { test, expect } from '@playwright/test';
 import { mkdirSync } from 'node:fs';
 import events from '../../public/data/narrative/historical-events.json';
-const folder = 'docs/screenshots/phase-07';
+const folder = 'docs/screenshots/final-editorial';
 async function choose(page: import('@playwright/test').Page, id: string) {
   const expand = page.getByRole('button', { name: 'Timeline & details' });
   if (await expand.isVisible() && await expand.getAttribute('aria-expanded') === 'false') await expand.click();
@@ -41,8 +41,13 @@ test('event links preserve history, precise language context and Story–Explore
 });
 test('local visual controls never advance historical time; overview explains the plan and gaps', async ({ page }) => {
   await page.goto('/en/story/#trapped-in-ice'); await expect(page.locator('.narrative-status-bar')).toHaveAttribute('data-active-event','beset');
-  await page.locator('#ice-density').fill('95'); await expect(page.locator('.doc-current-event')).toContainText('JAN 1915');
-  await page.goto('/en/story/#impossible-crossing'); await page.locator('#voyage-progress').fill('95'); await expect(page.locator('.narrative-status-bar')).toHaveAttribute('data-active-event','caird');
+  await page.locator('#ice-density').fill('95'); await expect(page.locator('.doc-current-event')).toContainText('19 JAN 1915');
+  await page.goto('/en/story/#impossible-crossing');
+  // Bringing a local control into view can cross a real event marker. Once at
+  // that reading position, changing its visual progress must not change time.
+  await page.locator('#voyage-progress').scrollIntoViewIfNeeded();
+  await expect(page.locator('.narrative-status-bar')).toHaveAttribute('data-active-event','south-georgia-landfall');
+  await page.locator('#voyage-progress').fill('95'); await expect(page.locator('.narrative-status-bar')).toHaveAttribute('data-active-event','south-georgia-landfall');
   await expect(page.locator('.voyage-date')).toContainText('does not advance historical time');
   await page.goto('/en/story/#the-descent'); await page.locator('#descent-depth').fill('3008'); await expect(page.locator('.narrative-status-bar')).toHaveAttribute('data-active-event','rediscovery');
   await page.goto('/en/story/'); await expect(page.locator('.overview-intro')).toContainText('Ernest Shackleton'); await expect(page.locator('.overview-intro')).toContainText('South Pole');
@@ -59,5 +64,5 @@ test('mobile compact timeline expands, keyboard chapter menu works, and no event
   }
   await choose(page,'caird'); await page.screenshot({path:`${folder}/mobile-party-6-and-22.png`});
   await page.getByRole('button',{name:'Timeline & details'}).click(); await page.screenshot({path:`${folder}/mobile-expanded-timeline.png`});
-  await page.getByRole('button',{name:'Eight chapters'}).click(); await page.locator('.doc-controls a[href="#trapped"]').focus(); await page.keyboard.press('Enter'); await expect(page.locator('.narrative-status-bar')).toHaveAttribute('data-active-event','beset');
+  await page.getByRole('button',{name:'Twelve chapters'}).click(); await page.locator('.doc-controls a[href="#trapped"]').focus(); await page.keyboard.press('Enter'); await expect(page.locator('.narrative-status-bar')).toHaveAttribute('data-active-event','beset');
 });

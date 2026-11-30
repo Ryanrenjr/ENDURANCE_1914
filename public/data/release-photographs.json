@@ -157,5 +157,111 @@
     "processing": "Proportional WebP derivatives, original content/colour retained; responsive cover crops are presentation only. No AI alteration.",
     "publicReleaseRights": "CC BY-SA 2.0 worldwide grant; attribution, source, licence and modification notice retained",
     "title": "Weddell Sea, Antartica"
+  },
+  {
+    "id": "modern-southern-ocean",
+    "category": "cinematic",
+    "src": "/images/editorial/southern-ocean-2048.webp",
+    "mobileSrc": "/images/editorial/southern-ocean-800.webp",
+    "srcSet": "/images/editorial/southern-ocean-800.webp 800w, /images/editorial/southern-ocean-1600.webp 1600w, /images/editorial/southern-ocean-2048.webp 2048w",
+    "alt": "Modern Southern Ocean waves; source tags Drake Passage, not the 1916 James Caird voyage",
+    "author": "Christopher Michel",
+    "title": "The Southern Ocean (139653147)",
+    "collection": "500px / Archive Team / Wikimedia Commons",
+    "date": "2016-02-04",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Southern_Ocean_(139653147).jpeg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d7/The_Southern_Ocean_%28139653147%29.jpeg",
+    "license": "CC BY 3.0; proportional WebP derivatives, credit and licence retained",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "authenticity": "Modern environmental photograph, not expedition-era evidence",
+    "verification": "verified",
+    "width": 2048,
+    "height": 1366,
+    "originalSha256": "fd55b22a4aa97689eece1a6bca4bc6385f804a9fe1e9d416b8f7e857ebab95d0",
+    "retrievedAt": "2026-11-29",
+    "processing": "Proportional downsampling and WebP encoding only; full original composition and colour retained, no AI repair or content replacement",
+    "outputs": [
+      {
+        "file": "public/images/editorial/southern-ocean-800.webp",
+        "dimensions": [
+          800,
+          534
+        ],
+        "bytes": 101116,
+        "sha256": "c147c3ec86d6fbf8d362cc858e49fb5c5e285c2abfe91425e8eaa325c4bf528d"
+      },
+      {
+        "file": "public/images/editorial/southern-ocean-1600.webp",
+        "dimensions": [
+          1600,
+          1067
+        ],
+        "bytes": 346256,
+        "sha256": "de316dd315fd004252fd37193e5d87a631ef311b850abda98373d002b81b616a"
+      },
+      {
+        "file": "public/images/editorial/southern-ocean-2048.webp",
+        "dimensions": [
+          2048,
+          1366
+        ],
+        "bytes": 542732,
+        "sha256": "c8a7df09ec1ab063f5b1951bf8f711b13f6ca335599ff33de54ad00cc79340a3"
+      }
+    ],
+    "publicReleaseRights": "CC BY 3.0 grant subject to attribution and stated conditions"
+  },
+  {
+    "id": "modern-stromness",
+    "category": "cinematic",
+    "src": "/images/editorial/stromness-2400.webp",
+    "mobileSrc": "/images/editorial/stromness-800.webp",
+    "srcSet": "/images/editorial/stromness-800.webp 800w, /images/editorial/stromness-1600.webp 1600w, /images/editorial/stromness-2400.webp 2400w",
+    "alt": "Modern mountains and water at Stromness Bay, not a reconstruction of the 1916 crossing",
+    "author": "Liam Quinn from Canada",
+    "title": "Stromness Bay, South Georgia (5717914200)",
+    "collection": "Photographer’s original / Wikimedia Commons",
+    "date": "2011-01-16",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stromness_Bay,_South_Georgia_(5717914200).jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Stromness_Bay%2C_South_Georgia_%285717914200%29.jpg",
+    "license": "CC BY-SA 2.0; proportional WebP derivatives, credit and licence retained",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "authenticity": "Modern environmental photograph, not expedition-era evidence",
+    "verification": "verified",
+    "width": 5616,
+    "height": 3744,
+    "originalSha256": "3a7affe36418bf28bf7f20525643a48116d996643b116afcc6937fef27b85e22",
+    "retrievedAt": "2026-11-29",
+    "processing": "Proportional downsampling and WebP encoding only; full original composition and colour retained, no AI repair or content replacement",
+    "outputs": [
+      {
+        "file": "public/images/editorial/stromness-800.webp",
+        "dimensions": [
+          800,
+          533
+        ],
+        "bytes": 31554,
+        "sha256": "28481f9289cd4c592cb46ebf603dc9fff68221aaa44539d9fde0530c5e074232"
+      },
+      {
+        "file": "public/images/editorial/stromness-1600.webp",
+        "dimensions": [
+          1600,
+          1067
+        ],
+        "bytes": 90882,
+        "sha256": "8caf14d0ddf76256087aba57313c21281f0ac8cd33f675d1f375dfe57a350cbd"
+      },
+      {
+        "file": "public/images/editorial/stromness-2400.webp",
+        "dimensions": [
+          2400,
+          1600
+        ],
+        "bytes": 173524,
+        "sha256": "d5f48fb138069006edd8df363c665e7bd561c1e6d6cccfab4abd74233554ad85"
+      }
+    ],
+    "publicReleaseRights": "CC BY-SA 2.0 grant subject to attribution and stated conditions"
   }
 ]

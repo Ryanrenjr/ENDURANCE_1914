@@ -79,5 +79,19 @@
     "authenticity": "现代遥感影像，非1915年观测",
     "collection": "CBERS-4 / Oton Barros / INPE",
     "license": "CC BY-SA 2.0；保留署名与来源，缩放及WebP衍生图沿用同一许可"
+  },
+  "modern-southern-ocean": {
+    "alt": "现代南大洋风浪，来源标注德雷克海峡；不是1916年James Caird航行的影像",
+    "date": "2016年2月4日（据来源）",
+    "authenticity": "现代环境摄影，非探险时期影像",
+    "collection": "500px / Archive Team / Wikimedia Commons",
+    "license": "CC BY 3.0；等比例缩放与WebP衍生，保留署名、来源及许可"
+  },
+  "modern-stromness": {
+    "alt": "现代斯特罗姆内斯湾（Stromness Bay）的山地与海湾，非1916年穿越现场或精确路径复原",
+    "date": "2011年1月16日（据来源）",
+    "authenticity": "现代环境摄影，非探险时期影像",
+    "collection": "Photographer’s original / Wikimedia Commons",
+    "license": "CC BY-SA 2.0；等比例缩放与WebP衍生，保留署名、来源及许可"
   }
 }

@@ -1,5 +1,7 @@
 # ENDURANCE 1914 · Public Beta Checklist
 
+> Phase 07.5本地编辑修订：部署暂停，本轮未推送。当前验收见docs/PHASE_07_5_VALIDATION.md；下方保留上次发布记录，不自动批准本地十二章版本。
+
 版本：1.0.0-beta.1 Public Beta。日期：2026-11-29。RC与必要的部署配置修正已推送，已在https://endurance-1914.vercel.app上线；科研路线继续暂停。首页与现有交互架构不再扩大。
 
 ## 代码与素材
